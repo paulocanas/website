@@ -7,6 +7,7 @@ listing:
   template: news/news.ejs
   sort: "date desc"
   max-items: 9
+  page-size: 500
   date-format: "MMM YYYY"
   sort-ui: false
   filter-ui: false
@@ -21,7 +22,7 @@ listing:
 <img src="images/paulo.jpg" alt="Photo of Paulo Canas Rodrigues" class="home-photo">
 <h1 class="home-name">Paulo Canas Rodrigues</h1>
 <p class="home-sub">Professor of Statistics and Data Science<br>Federal University of Bahia, Brazil</p>
-<div class="home-links"><a class="about-link" href="https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en"><i class="bi bi-mortarboard-fill"></i> Google Scholar</a><a class="about-link" href="https://orcid.org/0000-0002-1248-9910">ORCID</a><a class="about-link" href="http://lattes.cnpq.br/0029960374321970">Lattes</a><a class="about-link" href="https://www.scopus.com/authid/detail.uri?authorId=7102639673">Scopus</a><a class="about-link" href="https://www.linkedin.com/in/paulocanas/"><i class="bi bi-linkedin"></i> LinkedIn</a><a class="about-link" href="https://github.com/paulocanas"><i class="bi bi-github"></i> GitHub</a><a class="about-link" href="files/CV_Paulo_Canas_Rodrigues.pdf"><i class="bi bi-file-earmark-pdf"></i> CV (PDF)</a></div>
+<div class="home-links"><a class="about-link" href="https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en"><i class="bi bi-mortarboard-fill"></i> Google Scholar</a><a class="about-link" href="https://orcid.org/0000-0002-1248-9910">ORCID</a><a class="about-link" href="https://lattes.cnpq.br/0029960374321970">Lattes</a><a class="about-link" href="https://www.scopus.com/authid/detail.uri?authorId=7102639673">Scopus</a><a class="about-link" href="https://www.linkedin.com/in/paulocanas/"><i class="bi bi-linkedin"></i> LinkedIn</a><a class="about-link" href="https://github.com/paulocanas"><i class="bi bi-github"></i> GitHub</a><a class="about-link" href="files/CV_Paulo_Canas_Rodrigues.pdf"><i class="bi bi-file-earmark-pdf"></i> CV (PDF)</a></div>
 </div>
 ```
 

@@ -42,7 +42,7 @@ website:
         href: https://www.linkedin.com/in/paulocanas/
         aria-label: LinkedIn
       - text: Lattes
-        href: http://lattes.cnpq.br/0029960374321970
+        href: https://lattes.cnpq.br/0029960374321970
         aria-label: Lattes CV
       - icon: envelope-fill
         href: mailto:paulocanas@gmail.com
@@ -62,6 +62,7 @@ format:
     link-external-newwindow: true
     include-after-body: _newtab.html
     lang: en
+    html-math-method: plain
     grid:
       body-width: 1050px
       margin-width: 150px

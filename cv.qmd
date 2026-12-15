@@ -4,7 +4,7 @@ title: "Curriculum vitae"
 
 ::: {.callout-note appearance="simple" icon=false}
 [Download the full CV (PDF)](files/CV_Paulo_Canas_Rodrigues.pdf){.btn .btn-primary}
-&nbsp; Also on [Lattes](http://lattes.cnpq.br/0029960374321970).
+&nbsp; Also on [Lattes](https://lattes.cnpq.br/0029960374321970).
 :::
 
 ![](images/paulo-full.jpg){.float-md-end .rounded .ms-md-4 .mb-3 width="230" fig-alt="Paulo Canas Rodrigues"}
@@ -43,7 +43,7 @@ Research stays are listed on the [Research](research.qmd#research-stays-and-visi
 ## In numbers
 
 <dl class="timeline">
-<dt>Publications</dt><dd>152 journal articles, 3 books, 7 book chapters and 25 refereed proceedings papers, with 240 co-authors from 105 institutions in 31 countries ([list](publications/index.qmd))</dd>
+<dt>Publications</dt><dd>155 journal articles, 3 books, 7 book chapters and 25 refereed proceedings papers, with 240 co-authors from 105 institutions in 31 countries ([list](publications/index.qmd))</dd>
 <dt>Talks</dt><dd>136 invited conference talks, 91 invited seminars and 23 invited courses, in 43 countries and territories ([talks](talks.qmd))</dd>
 <dt>Supervision</dt><dd>6 post-docs, 6 PhD and 27 MSc students, 8 specialization students, 14 final undergraduate theses (TCC) and 23 undergraduate research (PIBIC/PIBITI) students ([supervision](teaching.qmd#supervision))</dd>
 <dt>Grants</dt><dd>Principal investigator or member of 35 research projects funded in Brazil, Portugal, Chile, Poland and the European Union</dd>
@@ -59,4 +59,4 @@ The complete list of awards, prizes, fellowships and grants is on the [Awards](a
 [ORCID](https://orcid.org/0000-0002-1248-9910) ·
 [Scopus](https://www.scopus.com/authid/detail.uri?authorId=7102639673) ·
 [Web of Science](https://www.webofscience.com/wos/author/record/D-5067-2009) ·
-[Lattes](http://lattes.cnpq.br/0029960374321970)
+[Lattes](https://lattes.cnpq.br/0029960374321970)
