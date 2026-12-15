@@ -102,3 +102,9 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 .home-left h3 { font-size: 1.25rem; margin-top: 0 !important; padding-top: 3.5rem; }
 .home-right h3 { margin-top: 0 !important; padding-top: 4rem; }
 .home-visitors { text-align: center; margin: 3rem auto 1rem; }
+
+/* Roomier header */
+.navbar { padding-top: 1.1rem; padding-bottom: 1.1rem; }
+.navbar .navbar-brand .navbar-title { font-size: 1.6rem; font-weight: 600; letter-spacing: .01em; }
+.navbar .nav-link { font-size: 1.05rem; }
+@media (max-width: 991px) { .navbar { padding-top: .5rem; padding-bottom: .5rem; } .navbar .navbar-brand .navbar-title { font-size: 1.3rem; } }
