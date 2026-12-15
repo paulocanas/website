@@ -60,8 +60,31 @@ listing:
 
 :::
 
+## Where my co-authors are based
+
+Number of papers with at least one author affiliated with an institution in each country (my own affiliations included):
+
+```{=html}
+<div class="bars">
+<div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">134</span></div>
+<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:30%"></span></span><span class="bar-n">40</span></div>
+<div class="bar-row"><span class="bar-label">Portugal</span><span class="bar"><span style="width:20%"></span></span><span class="bar-n">27</span></div>
+<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:19%"></span></span><span class="bar-n">26</span></div>
+<div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">23</span></div>
+<div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">23</span></div>
+<div class="bar-row"><span class="bar-label">Finland</span><span class="bar"><span style="width:15%"></span></span><span class="bar-n">20</span></div>
+<div class="bar-row"><span class="bar-label">South Africa</span><span class="bar"><span style="width:14%"></span></span><span class="bar-n">19</span></div>
+<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">12</span></div>
+<div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:8%"></span></span><span class="bar-n">11</span></div>
+<div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:8%"></span></span><span class="bar-n">11</span></div>
+<div class="bar-row"><span class="bar-label">Poland</span><span class="bar"><span style="width:7%"></span></span><span class="bar-n">10</span></div>
+</div>
+```
+
+Also: the Netherlands, Australia, Cameroon, Italy, Malaysia, United Kingdom, Nigeria, Switzerland, Colombia, France, India, Mauritius, Turkey, Belgium, Canada, China, Germany, Spain, Greece, Hungary, Kenya.
+
 ::: {.pub-note}
-**How the list is built.** It contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and other outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. The co-author count is the number of distinct names in the list. The institution and country figures for co-authors come from my own records, because the CV does not list co-author affiliations. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. The co-author count is the number of distinct names in the list. Co-author institutions and countries come from [OpenAlex](https://openalex.org), from the 167 works it links to my ORCID record (checked on 15 December 2026). They cover 140 of the 145 publications here that have a DOI. The 45 items without a DOI (mostly older proceedings papers) and 5 other items (edited books, a dataset and an editorial) are not covered. Research centres inside a university can count as separate institutions. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
 :::
 
 ```{=html}
@@ -126,7 +149,7 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
     if (!filtered) {
       if (coauthors) stats.push([coauthors, "co-authors"]);
-      stats.push([95, "co-author institutions"], [31, "co-author countries"]);
+      stats.push([140, "co-author institutions"], [33, "co-author countries"]);
     }
     document.getElementById("pub-stats").innerHTML = stats
       .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
