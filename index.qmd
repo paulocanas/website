@@ -6,7 +6,7 @@ listing:
   contents: news/news.yml
   template: news/news.ejs
   sort: "date desc"
-  max-items: 6
+  max-items: 8
   date-format: "MMM YYYY"
   sort-ui: false
   filter-ui: false
