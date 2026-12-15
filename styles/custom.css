@@ -85,3 +85,4 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 /* Lattes logo in the navbar (icon from Academicons, SIL OFL 1.1) */
 .navbar a.nav-link[href*="lattes.cnpq.br"] .menu-text { display: inline-block; width: 1.05em; height: 1.2em; vertical-align: -0.3em; overflow: hidden; text-indent: 200%; white-space: nowrap;
   background-color: currentColor; -webkit-mask: url(../images/lattes.svg) center / contain no-repeat; mask: url(../images/lattes.svg) center / contain no-repeat; }
+.flag-counter { max-width: 100%; height: auto; border: 0; }
