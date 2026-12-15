@@ -38,32 +38,6 @@ listing:
 
 :::
 
-```{=html}
-<details class="map-list"><summary>Co-authors by country, as a list</summary>
-```
-
-```{=html}
-<div class="bars">
-<div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">58</span></div>
-<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:53%"></span></span><span class="bar-n">31</span></div>
-<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:36%"></span></span><span class="bar-n">21</span></div>
-<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:29%"></span></span><span class="bar-n">17</span></div>
-<div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:26%"></span></span><span class="bar-n">15</span></div>
-<div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:24%"></span></span><span class="bar-n">14</span></div>
-<div class="bar-row"><span class="bar-label">The Netherlands</span><span class="bar"><span style="width:22%"></span></span><span class="bar-n">13</span></div>
-<div class="bar-row"><span class="bar-label">Portugal</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">10</span></div>
-<div class="bar-row"><span class="bar-label">Poland</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
-<div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
-<div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
-<div class="bar-row"><span class="bar-label">Cameroon</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
-</div>
-```
-
-Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, India, Italy, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
-
-```{=html}
-</details>
-```
 
 :::
 
@@ -112,6 +86,29 @@ Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hun
 :::
 
 :::
+
+## Number of co-authors by country
+
+Number of co-authors by the country of their institution:
+
+```{=html}
+<div class="bars">
+<div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">58</span></div>
+<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:53%"></span></span><span class="bar-n">31</span></div>
+<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:36%"></span></span><span class="bar-n">21</span></div>
+<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:29%"></span></span><span class="bar-n">17</span></div>
+<div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:26%"></span></span><span class="bar-n">15</span></div>
+<div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:24%"></span></span><span class="bar-n">14</span></div>
+<div class="bar-row"><span class="bar-label">The Netherlands</span><span class="bar"><span style="width:22%"></span></span><span class="bar-n">13</span></div>
+<div class="bar-row"><span class="bar-label">Portugal</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">10</span></div>
+<div class="bar-row"><span class="bar-label">Poland</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
+<div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
+<div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+<div class="bar-row"><span class="bar-label">Cameroon</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+</div>
+```
+
+Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, India, Italy, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
 
 ::: {.pub-note}
 **How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (December 2026). Each person is counted once, with their main institution. That gives 240 co-authors from 105 institutions (92 universities and colleges, plus 13 research centres, agencies and companies) in 82 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).

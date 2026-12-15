@@ -54,10 +54,10 @@ I have given 23 invited courses and workshops in 8 countries: Brazil, Cameroon, 
 
 <dl class="timeline">
 <dt>2026</dt><dd>Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics. Short course, International Biometric Conference, Seoul, South Korea</dd>
-<dt>2025</dt><dd>Time Series Forecasting in the Age of AI: From ARIMA to Neural Networks (20 h). Surigao del Norte State University, the Philippines</dd>
+<dt>2025</dt><dd>Time Series Forecasting in the Age of AI: From ARIMA to Neural Networks (20 h). [Surigao del Norte State University](https://www.snsu.edu.ph), the Philippines</dd>
 <dt>2025</dt><dd>From Data to Intelligence: Foundations and Frontiers in Machine Learning and AI (20 h). [Caraga State University](https://www.carsu.edu.ph), the Philippines</dd>
-<dt>2024, 2025</dt><dd>High-dimensional Data Analysis (30 h). [African Institute for Mathematical Sciences (AIMS) Cameroon](https://aims-cameroon.org)</dd>
-<dt>2024</dt><dd>Statistical Methods; Trending Topics in Statistics; Writing Scientific Papers. [Universitas Islam Indonesia](https://www.uii.ac.id)</dd>
+<dt>2024, 2025</dt><dd>High-dimensional Data Analysis (30 h). [African Institute for Mathematical Sciences (AIMS) Cameroon](https://aims-cameroon.org), Cameroon</dd>
+<dt>2024</dt><dd>Statistical Methods; Trending Topics in Statistics; Writing Scientific Papers. [Universitas Islam Indonesia](https://www.uii.ac.id), Indonesia</dd>
 <dt>2024</dt><dd>Advanced Time Series Forecasting. [Universitas Sebelas Maret](https://uns.ac.id), Indonesia</dd>
 </dl>
 
@@ -68,18 +68,18 @@ I have supervised students at 15 institutions in 8 countries: Brazil, Cameroon, 
 ### Post-docs
 
 <dl class="timeline">
-<dt>2023–2024</dt><dd>Zeinab Jannoo, SaLLy, UFBA: models for longitudinal count data</dd>
-<dt>2023–2024</dt><dd>Yuvraj Sunecher, SaLLy, UFBA: bivariate integer-valued autoregressive models</dd>
-<dt>2023–2024</dt><dd>Mauricio Lordêlo, [Nova University of Lisbon](https://www.unl.pt) (co-supervisor): robust modelling of groundwater</dd>
-<dt>2020–2021</dt><dd>Olawale Awe, UFBA</dd>
-<dt>2014–2018</dt><dd>Rahim Mahmoudvand, UFBA (CNPq Young Talent fellowship)</dd>
-<dt>2014–2015</dt><dd>Miguel Fonseca, Nova University of Lisbon (co-supervisor)</dd>
+<dt>2023–2024</dt><dd>Zeinab Jannoo, [SaLLy](https://www.sally.ufba.br), [UFBA](https://www.ufba.br), Brazil: models for longitudinal count data</dd>
+<dt>2023–2024</dt><dd>Yuvraj Sunecher, [SaLLy](https://www.sally.ufba.br), [UFBA](https://www.ufba.br), Brazil: bivariate integer-valued autoregressive models</dd>
+<dt>2023–2024</dt><dd>Mauricio Lordêlo, [Nova University of Lisbon](https://www.unl.pt), Portugal (co-supervisor): robust modelling of groundwater</dd>
+<dt>2020–2021</dt><dd>Olawale Awe, [UFBA](https://www.ufba.br), Brazil</dd>
+<dt>2014–2018</dt><dd>Rahim Mahmoudvand, [UFBA](https://www.ufba.br), Brazil (CNPq Young Talent fellowship)</dd>
+<dt>2014–2015</dt><dd>Miguel Fonseca, [Nova University of Lisbon](https://www.unl.pt), Portugal (co-supervisor)</dd>
 </dl>
 
 ### PhD students
 
 <dl class="timeline">
-<dt>2025–</dt><dd>Luana Lúcia Alves de Azevêdo, UFBA</dd>
+<dt>2025–</dt><dd>Luana Lúcia Alves de Azevêdo, [UFBA](https://www.ufba.br), Brazil</dd>
 <dt>2024–</dt><dd>Meiyu Dong, [University of Pretoria](https://www.up.ac.za), South Africa (co-supervisor)</dd>
 <dt>2024–</dt><dd>Bongani Nzuza, [North-West University](https://www.nwu.ac.za), South Africa (co-supervisor)</dd>
 <dt>2022</dt><dd>Carlo Solci, [Federal University of Espírito Santo](https://www.ufes.br), Brazil (co-supervisor): local bootstrap for incomplete time series with atypical observations</dd>
@@ -90,41 +90,41 @@ I have supervised students at 15 institutions in 8 countries: Brazil, Cameroon, 
 ### MSc students
 
 <dl class="timeline">
-<dt>2025–</dt><dd>Caio Olubini, UFBA</dd>
-<dt>2026</dt><dd>Matheus Meirelles, UFBA: bootstrap prediction intervals for transformer-based models</dd>
-<dt>2026</dt><dd>Abdelhakim Moustapha Mahamat, [AIMS Rwanda](https://aims.ac.rw): hybrid statistical and transformer models for stock market forecasting (distinction)</dd>
-<dt>2026</dt><dd>Ayanda Khumalo, AIMS Cameroon: neural networks for multivariate time series (distinction)</dd>
-<dt>2026</dt><dd>Carlos André Silva, UFBA (co-supervisor): outlier detection and robust estimation in circular regression</dd>
-<dt>2026</dt><dd>Yezbalem Molla Bazezew, AIMS Cameroon: AI-driven forecasting of land-surface temperature (distinction)</dd>
-<dt>2025</dt><dd>Diego Santos Souza, UFBA: domain adaptation for machine learning under covariate shift</dd>
-<dt>2025</dt><dd>Charles Loick Bahoken, AIMS Cameroon: singular value decomposition, a review and tutorial</dd>
-<dt>2025</dt><dd>Grace Kevine Tadaha Goufo, AIMS Cameroon: forecasting financial time series with multimodal data (distinction)</dd>
-<dt>2024, 2025</dt><dd>Rommel Djeudjo Tchinda, AIMS Cameroon: interval forecasting with recurrent neural networks, and an enterprise thesis on customer satisfaction in banking (both with distinction)</dd>
-<dt>2024</dt><dd>Kim Leone Silva, UFBA: forecasting particulate matter in Minas Gerais (honourable mention, UFBA Best MSc Thesis Award)</dd>
-<dt>2024</dt><dd>Jackson Ndoto Munyao, AIMS Cameroon: hierarchical forecasting of S&P 500 market value</dd>
-<dt>2024</dt><dd>Armand Dsonwa Diffo, AIMS Cameroon: robust hybrid forecasting models (distinction)</dd>
-<dt>2024</dt><dd>Tecla Mutave Kyalo, AIMS Cameroon: recurrent neural networks for PM10 forecasting (distinction)</dd>
-<dt>2024</dt><dd>Michael Kevin Ntako Koungn, AIMS Cameroon: crime-rate analysis and forecasting in Douala</dd>
-<dt>2023</dt><dd>Nayguel Costa, UFBA: deep active learning for seismic facies (1st place, UFBA Best MSc Thesis Award)</dd>
-<dt>2023</dt><dd>Steve Takouan Tchounga, AIMS Cameroon: hybrid multivariate forecasting (distinction)</dd>
-<dt>2023</dt><dd>Loic Sitchedio Kouokam, AIMS Cameroon: hybrid time series forecasting</dd>
-<dt>2022</dt><dd>Josue Nguinabe, AIMS Cameroon: bootstrap prediction intervals for LSTM forecasts</dd>
-<dt>2022</dt><dd>Ariane Meli Chrisko, AIMS Cameroon: hierarchical forecasting of Brazilian wildfires (distinction)</dd>
-<dt>2021</dt><dd>Kady Sako, AIMS Cameroon: neural networks for stock market forecasting</dd>
-<dt>2018</dt><dd>Felipe Barletta, [State University of Maringá](https://www.uem.br) (co-supervisor): joint models for longitudinal and multi-state data</dd>
-<dt>2016</dt><dd>Cristiane Souza, UFBA: dimension reduction in AMMI models</dd>
+<dt>2025–</dt><dd>Caio Olubini, [UFBA](https://www.ufba.br), Brazil</dd>
+<dt>2026</dt><dd>Matheus Meirelles, [UFBA](https://www.ufba.br), Brazil: bootstrap prediction intervals for transformer-based models</dd>
+<dt>2026</dt><dd>Abdelhakim Moustapha Mahamat, [AIMS Rwanda](https://aims.ac.rw), Rwanda: hybrid statistical and transformer models for stock market forecasting (distinction)</dd>
+<dt>2026</dt><dd>Ayanda Khumalo, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: neural networks for multivariate time series (distinction)</dd>
+<dt>2026</dt><dd>Carlos André Silva, [UFBA](https://www.ufba.br), Brazil (co-supervisor): outlier detection and robust estimation in circular regression</dd>
+<dt>2026</dt><dd>Yezbalem Molla Bazezew, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: AI-driven forecasting of land-surface temperature (distinction)</dd>
+<dt>2025</dt><dd>Diego Santos Souza, [UFBA](https://www.ufba.br), Brazil: domain adaptation for machine learning under covariate shift</dd>
+<dt>2025</dt><dd>Charles Loick Bahoken, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: singular value decomposition, a review and tutorial</dd>
+<dt>2025</dt><dd>Grace Kevine Tadaha Goufo, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: forecasting financial time series with multimodal data (distinction)</dd>
+<dt>2024, 2025</dt><dd>Rommel Djeudjo Tchinda, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: interval forecasting with recurrent neural networks, and an enterprise thesis on customer satisfaction in banking (both with distinction)</dd>
+<dt>2024</dt><dd>Kim Leone Silva, [UFBA](https://www.ufba.br), Brazil: forecasting particulate matter in Minas Gerais (honourable mention, [UFBA](https://www.ufba.br) Best MSc Thesis Award)</dd>
+<dt>2024</dt><dd>Jackson Ndoto Munyao, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: hierarchical forecasting of S&P 500 market value</dd>
+<dt>2024</dt><dd>Armand Dsonwa Diffo, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: robust hybrid forecasting models (distinction)</dd>
+<dt>2024</dt><dd>Tecla Mutave Kyalo, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: recurrent neural networks for PM10 forecasting (distinction)</dd>
+<dt>2024</dt><dd>Michael Kevin Ntako Koungn, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: crime-rate analysis and forecasting in Douala</dd>
+<dt>2023</dt><dd>Nayguel Costa, [UFBA](https://www.ufba.br), Brazil: deep active learning for seismic facies (1st place, [UFBA](https://www.ufba.br) Best MSc Thesis Award)</dd>
+<dt>2023</dt><dd>Steve Takouan Tchounga, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: hybrid multivariate forecasting (distinction)</dd>
+<dt>2023</dt><dd>Loic Sitchedio Kouokam, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: hybrid time series forecasting</dd>
+<dt>2022</dt><dd>Josue Nguinabe, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: bootstrap prediction intervals for LSTM forecasts</dd>
+<dt>2022</dt><dd>Ariane Meli Chrisko, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: hierarchical forecasting of Brazilian wildfires (distinction)</dd>
+<dt>2021</dt><dd>Kady Sako, [AIMS Cameroon](https://aims-cameroon.org), Cameroon: neural networks for stock market forecasting</dd>
+<dt>2018</dt><dd>Felipe Barletta, [State University of Maringá](https://www.uem.br), Brazil (co-supervisor): joint models for longitudinal and multi-state data</dd>
+<dt>2016</dt><dd>Cristiane Souza, [UFBA](https://www.ufba.br), Brazil: dimension reduction in AMMI models</dd>
 <dt>2016</dt><dd>Jorge Xavier, [Universidade Aberta](https://portal.uab.pt), Portugal (co-supervisor): ARIMA and singular spectrum analysis</dd>
-<dt>2015</dt><dd>Tatiana Assis, ESALQ, University of São Paulo (co-supervisor): AMMI and weighted AMMI models</dd>
-<dt>2014</dt><dd>Andreia Forte, Nova University of Lisbon (co-supervisor)</dd>
+<dt>2015</dt><dd>Tatiana Assis, [ESALQ, University of São Paulo](https://www.esalq.usp.br), Brazil (co-supervisor): AMMI and weighted AMMI models</dd>
+<dt>2014</dt><dd>Andreia Forte, [Nova University of Lisbon](https://www.unl.pt), Portugal (co-supervisor)</dd>
 </dl>
 
 ### Specialization and undergraduate students
 
 <dl class="timeline">
-<dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in UFBA's Specialization in Data Science and Big Data.</dd>
-<dt>14</dt><dd>**Final undergraduate theses (TCC)**: 11 at UFBA and 3 co-supervised in Indonesia, at [Universitas Islam Indonesia](https://www.uii.ac.id) and [Universitas Sebelas Maret](https://uns.ac.id). I also supervised several final projects at ISLA Campus Lisbon.</dd>
-<dt>23</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at UFBA, who held 36 one-year scholarships between them.</dd>
-<dt>4</dt><dd>**Other undergraduate projects** at UFBA (teaching assistantships and PERMANECER scholarships).</dd>
+<dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in [UFBA](https://www.ufba.br)'s Specialization in Data Science and Big Data.</dd>
+<dt>14</dt><dd>**Final undergraduate theses (TCC)**: 11 at [UFBA](https://www.ufba.br) and 3 co-supervised in Indonesia, at [Universitas Islam Indonesia](https://www.uii.ac.id) and [Universitas Sebelas Maret](https://uns.ac.id). I also supervised several final projects at ISLA Campus Lisbon.</dd>
+<dt>23</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at [UFBA](https://www.ufba.br), who held 36 one-year scholarships between them.</dd>
+<dt>4</dt><dd>**Other undergraduate projects** at [UFBA](https://www.ufba.br) (teaching assistantships and PERMANECER scholarships).</dd>
 </dl>
 
 My undergraduate students' awards include first place in the Multidisciplinary category of the 2026 UFBA Undergraduate Research Award and several best-poster awards. The full list is in my [CV](files/CV_Paulo_Canas_Rodrigues.pdf).

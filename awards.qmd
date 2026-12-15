@@ -23,7 +23,7 @@ This is the complete list from my CV, with the most notable distinctions first.
 <dt>2025</dt><dd>**Highly Cited Paper**, Web of Science: [Forecasting day-ahead Brent crude oil prices using hybrid combinations of time series models](https://doi.org/10.3390/math11163548), *Mathematics* 11, 3548.</dd>
 <dt>2022</dt><dd>**Outstanding Paper in Crop Breeding and Genetics**, [Crop Science Society of America](https://www.crops.org), for [Rodrigues et al., *Crop Science* 61:1826–1842 (2021)](https://doi.org/10.1002/csc2.20476).</dd>
 <dt>2021</dt><dd>**1st place, IASC Data Analysis Competition**, [International Association for Statistical Computing](https://iasc-isi.org), with J.S. Pimentel, R. Bulhões and V. Mesquita: *Spatio-temporal modelling of Brazilian wildfires*.</dd>
-<dt>2011</dt><dd>**Elected Member**, International Statistical Institute.</dd>
+<dt>2011</dt><dd>**Elected Member**, [International Statistical Institute](https://www.isi-web.org).</dd>
 <dt>2008</dt><dd>**ERS-IASC Young Researcher Award**, European Regional Section of the IASC, for the best paper by a young statistician at COMPSTAT 2008, Porto (*Monitoring calibration of the singular spectrum analysis method*, with M. de Carvalho).</dd>
 </dl>
 

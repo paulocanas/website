@@ -51,9 +51,3 @@ The complete list of projects is in my [CV](cv.qmd).
 <dt>2009</dt><dd>Visiting Fellow, Department of Crop and Soil Sciences, [Cornell University](https://www.cornell.edu), Ithaca, USA (five months)</dd>
 <dt>2008</dt><dd>Visiting Fellow, Faculty of Geosciences, [Utrecht University](https://www.uu.nl), The Netherlands</dd>
 </dl>
-
-## Software
-
-- [**ssa.hts**](https://github.com/paulocanas/ssa.hts) – hierarchical time series forecasting using singular spectrum analysis (R, in development).
-- **DFA** – detrended fluctuation analysis (registered software, INPI Brazil, 2020).
-- **wammi** – weighted AMMI models for genotype-by-environment data (R).

@@ -12,10 +12,10 @@ title: "Curriculum vitae"
 ## Education
 
 <dl class="timeline">
-<dt>2019</dt><dd>Habilitation (Doctor habilitatus) in Mathematics, specialization in Statistics and Stochastic Processes, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), University of Lisbon, Portugal</dd>
+<dt>2019</dt><dd>Habilitation (Doctor habilitatus) in Mathematics, specialization in Statistics and Stochastic Processes, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), [University of Lisbon](https://www.ulisboa.pt), Portugal</dd>
 <dt>2012</dt><dd>PhD in Statistics, [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
-<dt>2007</dt><dd>MSc in Statistics, Instituto Superior Técnico, Technical University of Lisbon, Portugal</dd>
-<dt>2003</dt><dd>BSc in Applied Mathematics (Statistics), Nova University of Lisbon, with honours</dd>
+<dt>2007</dt><dd>MSc in Statistics, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), Technical University of Lisbon (now [University of Lisbon](https://www.ulisboa.pt)), Portugal</dd>
+<dt>2003</dt><dd>BSc in Applied Mathematics (Statistics), [NOVA School of Science and Technology](https://www.fct.unl.pt), [Nova University of Lisbon](https://www.unl.pt), Portugal, with honours</dd>
 </dl>
 
 ## Academic positions
@@ -24,17 +24,17 @@ title: "Curriculum vitae"
 <dt>2013–</dt><dd>Professor, Department of Statistics, [Federal University of Bahia](https://www.ufba.br), Brazil</dd>
 <dt>2025–2028</dt><dd>Extraordinary Professor, [University of Pretoria](https://www.up.ac.za), South Africa</dd>
 <dt>2026</dt><dd>Adjunct Professor, [Universitas Airlangga](https://unair.ac.id), Indonesia</dd>
-<dt>Sep–Nov 2026</dt><dd>Visiting Professor, Institute for Mathematical Sciences, [National University of Singapore](https://ims.nus.edu.sg)</dd>
-<dt>Jun–Dec 2024</dt><dd>Visiting Professor, [Universitas Islam Indonesia](https://www.uii.ac.id)</dd>
+<dt>Sep–Nov 2026</dt><dd>Visiting Professor, [Institute for Mathematical Sciences](https://ims.nus.edu.sg), [National University of Singapore](https://nus.edu.sg), Singapore</dd>
+<dt>Jun–Dec 2024</dt><dd>Visiting Professor, [Universitas Islam Indonesia](https://www.uii.ac.id), Indonesia</dd>
 <dt>2023–2024</dt><dd>Visiting Professor, [Monash University](https://www.monash.edu), Australia</dd>
-<dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), [University of Tampere](https://www.tuni.fi), Finland; Visiting Professor in 2015 and lecturer in 2017–2019</dd>
-<dt>2013–2014</dt><dd>Research Associate, Universidade Europeia, Lisbon, Portugal</dd>
-<dt>2012–2015</dt><dd>Research Associate, Center for Mathematics and Applications (CMA), Nova University of Lisbon</dd>
+<dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), [University of Tampere](https://www.tuni.fi) (now Tampere University), Finland; Visiting Professor in 2015 and lecturer in 2017–2019</dd>
+<dt>2013–2014</dt><dd>Research Associate, [Universidade Europeia](https://www.europeia.pt), Lisbon, Portugal</dd>
+<dt>2012–2015</dt><dd>Research Associate, [Center for Mathematics and Applications (NOVA Math)](https://novamath.fct.unl.pt), [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
 <dt>2012–2013</dt><dd>Assistant Professor, ISLA Campus Lisbon, Portugal</dd>
-<dt>2011–2012</dt><dd>Lecturer, [Wageningen University](https://www.wur.nl), The Netherlands</dd>
-<dt>2009–2012</dt><dd>Research Assistant, Biometris, Wageningen University & Research; Teaching Assistant 2009–2010</dd>
-<dt>2003–2007</dt><dd>Teaching Assistant, Faculty of Sciences and Technology, Nova University of Lisbon</dd>
-<dt>2003–2006</dt><dd>Teaching Assistant, Instituto Superior Técnico, Technical University of Lisbon</dd>
+<dt>2011–2012</dt><dd>Lecturer, [Wageningen University & Research](https://www.wur.nl), The Netherlands</dd>
+<dt>2009–2012</dt><dd>Research Assistant, Biometris, [Wageningen University & Research](https://www.wur.nl), The Netherlands; Teaching Assistant 2009–2010</dd>
+<dt>2003–2007</dt><dd>Teaching Assistant, [NOVA School of Science and Technology](https://www.fct.unl.pt), [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
+<dt>2003–2006</dt><dd>Teaching Assistant, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), Technical University of Lisbon, Portugal</dd>
 </dl>
 
 Research stays are listed on the [Research](research.qmd#research-stays-and-visiting-positions) page.

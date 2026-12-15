@@ -14,7 +14,7 @@ title: "Service"
 <dt>2020–2024</dt><dd>Council Member, [Brazilian Statistical Association](https://www.redeabe.org.br) (ABE)</dd>
 <dt>2017–2019</dt><dd>Co-founder and Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
 <dt>2013–2017</dt><dd>Chair, ISI Young Statisticians Committee</dd>
-<dt>2025–</dt><dd>Country representative (Brazil), Society of Algorithmic Intelligence (SoAI)</dd>
+<dt>2025–</dt><dd>Country representative (Brazil), [Society of Algorithmic Intelligence](https://www.soc-ai.org) (SoAI)</dd>
 </dl>
 
 I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
@@ -22,16 +22,16 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 ## Editorial work
 
 <dl class="timeline">
-<dt>2021–</dt><dd>Co-Editor, *Computational Statistics* (Associate Editor 2018–2020)</dd>
-<dt>2021–</dt><dd>Co-Editor, *Brazilian Journal of Biometrics*</dd>
-<dt>2013–</dt><dd>Co-Editor, *Biometrical Letters*</dd>
-<dt>2013–</dt><dd>Managing Editor, *Statistics, Optimization and Information Computing*</dd>
-<dt>2021–</dt><dd>Associate Editor, *Brazilian Journal of Probability and Statistics*</dd>
-<dt>2024–</dt><dd>Associate Editor, *Journal of Data Science, Statistics, and Visualisation*</dd>
-<dt>2020–</dt><dd>Editorial board member of *Stats*, *Journal of Applied Statistics: Environmental Statistics and Data Science* and several other journals</dd>
+<dt>2021–</dt><dd>Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180) (Associate Editor 2018–2020)</dd>
+<dt>2021–</dt><dd>Co-Editor, [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ)</dd>
+<dt>2013–</dt><dd>Co-Editor, [*Biometrical Letters*](https://reference-global.com/journal/BILE)</dd>
+<dt>2013–</dt><dd>Managing Editor, [*Statistics, Optimization and Information Computing*](http://www.iapress.org/index.php/soic)</dd>
+<dt>2021–</dt><dd>Associate Editor, [*Brazilian Journal of Probability and Statistics*](https://imstat.org/journals-and-publications/brazilian-journal-of-probability-and-statistics/)</dd>
+<dt>2024–</dt><dd>Associate Editor, [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org)</dd>
+<dt>2020–</dt><dd>Editorial board member of [*Stats*](https://www.mdpi.com/journal/stats), [*Journal of Applied Statistics: Environmental Statistics and Data Science*](https://www.tandfonline.com/tjes) and several other journals</dd>
 </dl>
 
-Guest editor of special issues of *Entropy*, *Stats*, *JDSSV*, *Applied Stochastic Models in Business and Industry* and the *Brazilian Journal of Biometrics*.
+Guest editor of special issues of [*Entropy*](https://www.mdpi.com/journal/entropy), [*Stats*](https://www.mdpi.com/journal/stats), [*JDSSV*](https://jdssv.org), [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025) and the [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ).
 
 ## Academic leadership at UFBA
 
@@ -42,7 +42,3 @@ Guest editor of special issues of *Entropy*, *Stats*, *JDSSV*, *Applied Stochast
 <dt>2022–2023</dt><dd>Head of the Department of Statistics</dd>
 <dt>2019–2023</dt><dd>Coordinator of the proposal for the MSc and PhD program in Statistics and Data Science, the first of its kind in Brazil</dd>
 </dl>
-
-## Awards
-
-The full list of awards and honours is on the [Awards](awards.qmd) page.
