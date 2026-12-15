@@ -126,3 +126,19 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 .news-year:hover { border-color: var(--bs-primary); color: var(--bs-primary); }
 .news-year.active { background: var(--bs-primary); border-color: var(--bs-primary); color: #fff; }
 .news-year.active span { opacity: .85; }
+
+/* Home on phones and small tablets: profile, bio, roles, SaLLy, news */
+@media (max-width: 900px) {
+  .home-grid { display: flex; flex-direction: column; gap: 0; }
+  .home-left, .home-right { display: contents; }
+  .home-profile { order: 1; }
+  .home-right > p { order: 2; }
+  #current-roles { order: 3; }
+  #sally-statistical-learning-laboratory { order: 4; }
+  #recent-news { order: 5; }
+  .home-left h3, .home-right h3 { padding-top: 2.25rem; }
+}
+@media (max-width: 576px) {
+  .news-item { flex-direction: column; gap: .15rem; }
+  .news-date { flex: none; font-size: .9em; }
+}
