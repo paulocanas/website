@@ -2,57 +2,133 @@
 title: "Teaching & supervision"
 ---
 
-## Teaching
-
-At the Federal University of Bahia I teach in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics. Recent courses include *Computational Statistics*, *Time Series Analysis*, *Data Analysis*, *Project in Data Science* and *LLMs: Foundations and Inference*. I co-founded, and am vice-coordinator of, the **Specialization in Data Science and Big Data** at UFBA, and I coordinated the proposal that created UFBA's MSc and PhD program in Statistics and Data Science (approved in 2023).
-
-I have also taught at the University of Tampere (Finland), Wageningen University (The Netherlands), Nova University of Lisbon and Instituto Superior Técnico (Portugal).
-
-### Recent invited courses
-
-<dl class="timeline">
-<dt>2026</dt><dd>Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics. Short course, International Biometric Conference, Seoul, South Korea.</dd>
-<dt>2025</dt><dd>Time Series Forecasting in the Age of AI: From ARIMA to Neural Networks. Surigao del Norte State University, The Philippines.</dd>
-<dt>2025</dt><dd>From Data to Intelligence: Foundations and Frontiers in Machine Learning and AI. Caraga State University, The Philippines.</dd>
-<dt>2024, 2025</dt><dd>High-dimensional Data Analysis. African Institute for Mathematical Sciences (AIMS), Cameroon.</dd>
-<dt>2024</dt><dd>Statistical Methods, Trending Topics in Statistics (neural networks to transformers) and Scientific Writing. Islamic University of Indonesia.</dd>
-</dl>
-
-## Supervision
-
 ```{=html}
 <div class="stat-row">
   <div><div class="n">6</div><div class="l">post-docs</div></div>
   <div><div class="n">6</div><div class="l">PhD students</div></div>
   <div><div class="n">27</div><div class="l">MSc students</div></div>
-  <div><div class="n">50+</div><div class="l">undergraduate &amp; specialization</div></div>
+  <div><div class="n">8</div><div class="l">specialization students</div></div>
+  <div><div class="n">14</div><div class="l">undergraduate theses (TCC)</div></div>
+  <div><div class="n">23</div><div class="l">undergraduate research students</div></div>
 </div>
 ```
+
+## Teaching at UFBA
+
+I have taught in the Department of Statistics of the [Federal University of Bahia](https://www.ufba.br) since 2013, in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics, as well as statistics courses for other degree programs. I co-founded, and am vice-coordinator of, the **Specialization in Data Science and Big Data**, and I coordinated the proposal that created UFBA's **MSc and PhD program in Statistics and Data Science** (approved in 2023).
+
+**Graduate courses**
+
+- LLMs: Foundations and Inference (MSc/PhD in Statistics and Data Science)
+- Computational Statistics (MSc in Mathematics)
+- Applied Statistics and Statistical Methods (MSc in Mathematics)
+
+**BSc in Statistics**
+
+- Time Series Analysis
+- Computational Statistics
+- Multivariate Statistics
+- Data Analysis
+- Project in Data Science
+- Basic Statistics
+
+**Statistics for other programs**
+
+- Statistics I and II, for Accounting and Business Administration
+- Statistics IV and V, for Nutrition, Pharmacy and Nursing
+- Statistics in Psychology
+
+## Teaching elsewhere
+
+<dl class="timeline">
+<dt>2017–2019</dt><dd>[University of Tampere](https://www.tuni.fi), Finland: Introduction to Statistics; Visualization of Quantitative Data (MSc and PhD)</dd>
+<dt>2012–2013</dt><dd>ISLA Campus Lisbon, Portugal: Statistics; Data Analysis (BSc and MSc)</dd>
+<dt>2009–2012</dt><dd>[Wageningen University](https://www.wur.nl), The Netherlands: Basic Statistics; Advanced Statistics; Modern Statistics for the Life Sciences (MSc and PhD)</dd>
+<dt>2003–2007</dt><dd>[Nova University of Lisbon](https://www.unl.pt), Portugal: Probability and Statistics; Statistical Inference; Mathematical Statistics; Calculus</dd>
+<dt>2003–2006</dt><dd>[Instituto Superior Técnico](https://tecnico.ulisboa.pt), Portugal: Statistics for Engineering</dd>
+</dl>
+
+### Invited courses and workshops
+
+I have given 23 invited courses and workshops in 8 countries: Brazil, Cameroon, Finland, Indonesia, the Philippines, Poland, Portugal and South Korea. Recent ones:
+
+<dl class="timeline">
+<dt>2026</dt><dd>Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics. Short course, International Biometric Conference, Seoul, South Korea</dd>
+<dt>2025</dt><dd>Time Series Forecasting in the Age of AI: From ARIMA to Neural Networks (20 h). Surigao del Norte State University, the Philippines</dd>
+<dt>2025</dt><dd>From Data to Intelligence: Foundations and Frontiers in Machine Learning and AI (20 h). [Caraga State University](https://www.carsu.edu.ph), the Philippines</dd>
+<dt>2024, 2025</dt><dd>High-dimensional Data Analysis (30 h). [African Institute for Mathematical Sciences (AIMS) Cameroon](https://aims-cameroon.org)</dd>
+<dt>2024</dt><dd>Statistical Methods; Trending Topics in Statistics; Writing Scientific Papers. [Universitas Islam Indonesia](https://www.uii.ac.id)</dd>
+<dt>2024</dt><dd>Advanced Time Series Forecasting. [Universitas Sebelas Maret](https://uns.ac.id), Indonesia</dd>
+</dl>
+
+## Supervision
+
+I have supervised students at 15 institutions in 8 countries: Brazil, Cameroon, Chile, Indonesia, Peru, Portugal, Rwanda and South Africa.
 
 ### Post-docs
 
 <dl class="timeline">
-<dt>2023–2024</dt><dd>Zeinab Jannoo (SaLLy, UFBA) – models for longitudinal count data</dd>
-<dt>2023–2024</dt><dd>Yuvraj Sunecher (SaLLy, UFBA) – bivariate integer-valued autoregressive models</dd>
-<dt>2023–2024</dt><dd>Mauricio Lordêlo (Nova University of Lisbon, co-supervisor) – robust modelling of groundwater</dd>
-<dt>2020–2021</dt><dd>Olawale Awe (UFBA)</dd>
-<dt>2014–2018</dt><dd>Rahim Mahmoudvand (UFBA, CNPq Young Talent)</dd>
-<dt>2014–2015</dt><dd>Miguel Fonseca (Nova University of Lisbon, co-supervisor)</dd>
+<dt>2023–2024</dt><dd>Zeinab Jannoo, SaLLy, UFBA: models for longitudinal count data</dd>
+<dt>2023–2024</dt><dd>Yuvraj Sunecher, SaLLy, UFBA: bivariate integer-valued autoregressive models</dd>
+<dt>2023–2024</dt><dd>Mauricio Lordêlo, [Nova University of Lisbon](https://www.unl.pt) (co-supervisor): robust modelling of groundwater</dd>
+<dt>2020–2021</dt><dd>Olawale Awe, UFBA</dd>
+<dt>2014–2018</dt><dd>Rahim Mahmoudvand, UFBA (CNPq Young Talent fellowship)</dd>
+<dt>2014–2015</dt><dd>Miguel Fonseca, Nova University of Lisbon (co-supervisor)</dd>
 </dl>
 
 ### PhD students
 
 <dl class="timeline">
-<dt>2025–</dt><dd>Luana Lúcia Alves de Azevêdo (UFBA)</dd>
-<dt>2024–</dt><dd>Meiyu Dong (University of Pretoria, co-supervisor)</dd>
-<dt>2024–</dt><dd>Bongani Nzuza (North-West University, co-supervisor)</dd>
-<dt>2019–2022</dt><dd>Carlo Solci (Federal University of Espírito Santo, co-supervisor) – local bootstrap for incomplete time series with atypical observations</dd>
-<dt>2019–2022</dt><dd>Javier Lopez (Universidad de Valparaíso, co-supervisor) – hybrid SSA and neural-network forecasting of air quality</dd>
-<dt>2016–2020</dt><dd>Tatiana Assis (ESALQ, University of São Paulo, co-supervisor) – generalizations of AMMI and GGE models</dd>
+<dt>2025–</dt><dd>Luana Lúcia Alves de Azevêdo, UFBA</dd>
+<dt>2024–</dt><dd>Meiyu Dong, [University of Pretoria](https://www.up.ac.za), South Africa (co-supervisor)</dd>
+<dt>2024–</dt><dd>Bongani Nzuza, [North-West University](https://www.nwu.ac.za), South Africa (co-supervisor)</dd>
+<dt>2022</dt><dd>Carlo Solci, [Federal University of Espírito Santo](https://www.ufes.br), Brazil (co-supervisor): local bootstrap for incomplete time series with atypical observations</dd>
+<dt>2022</dt><dd>Javier Lopez, [Universidad de Valparaíso](https://www.uv.cl), Chile (co-supervisor): hybrid SSA and neural-network forecasting of air quality</dd>
+<dt>2020</dt><dd>Tatiana Assis, [ESALQ, University of São Paulo](https://www.esalq.usp.br), Brazil (co-supervisor): generalizations of the AMMI and GGE models</dd>
 </dl>
 
-MSc, specialization and undergraduate supervisions are listed in full in my [CV](cv.qmd).
+### MSc students
+
+<dl class="timeline">
+<dt>2025–</dt><dd>Caio Olubini, UFBA</dd>
+<dt>2026</dt><dd>Matheus Meirelles, UFBA: bootstrap prediction intervals for transformer-based models</dd>
+<dt>2026</dt><dd>Abdelhakim Moustapha Mahamat, [AIMS Rwanda](https://aims.ac.rw): hybrid statistical and transformer models for stock market forecasting (distinction)</dd>
+<dt>2026</dt><dd>Ayanda Khumalo, AIMS Cameroon: neural networks for multivariate time series (distinction)</dd>
+<dt>2026</dt><dd>Carlos André Silva, UFBA (co-supervisor): outlier detection and robust estimation in circular regression</dd>
+<dt>2026</dt><dd>Yezbalem Molla Bazezew, AIMS Cameroon: AI-driven forecasting of land-surface temperature (distinction)</dd>
+<dt>2025</dt><dd>Diego Santos Souza, UFBA: domain adaptation for machine learning under covariate shift</dd>
+<dt>2025</dt><dd>Charles Loick Bahoken, AIMS Cameroon: singular value decomposition, a review and tutorial</dd>
+<dt>2025</dt><dd>Grace Kevine Tadaha Goufo, AIMS Cameroon: forecasting financial time series with multimodal data (distinction)</dd>
+<dt>2024, 2025</dt><dd>Rommel Djeudjo Tchinda, AIMS Cameroon: interval forecasting with recurrent neural networks, and an enterprise thesis on customer satisfaction in banking (both with distinction)</dd>
+<dt>2024</dt><dd>Kim Leone Silva, UFBA: forecasting particulate matter in Minas Gerais (honourable mention, UFBA Best MSc Thesis Award)</dd>
+<dt>2024</dt><dd>Jackson Ndoto Munyao, AIMS Cameroon: hierarchical forecasting of S&P 500 market value</dd>
+<dt>2024</dt><dd>Armand Dsonwa Diffo, AIMS Cameroon: robust hybrid forecasting models (distinction)</dd>
+<dt>2024</dt><dd>Tecla Mutave Kyalo, AIMS Cameroon: recurrent neural networks for PM10 forecasting (distinction)</dd>
+<dt>2024</dt><dd>Michael Kevin Ntako Koungn, AIMS Cameroon: crime-rate analysis and forecasting in Douala</dd>
+<dt>2023</dt><dd>Nayguel Costa, UFBA: deep active learning for seismic facies (1st place, UFBA Best MSc Thesis Award)</dd>
+<dt>2023</dt><dd>Steve Takouan Tchounga, AIMS Cameroon: hybrid multivariate forecasting (distinction)</dd>
+<dt>2023</dt><dd>Loic Sitchedio Kouokam, AIMS Cameroon: hybrid time series forecasting</dd>
+<dt>2022</dt><dd>Josue Nguinabe, AIMS Cameroon: bootstrap prediction intervals for LSTM forecasts</dd>
+<dt>2022</dt><dd>Ariane Meli Chrisko, AIMS Cameroon: hierarchical forecasting of Brazilian wildfires (distinction)</dd>
+<dt>2021</dt><dd>Kady Sako, AIMS Cameroon: neural networks for stock market forecasting</dd>
+<dt>2018</dt><dd>Felipe Barletta, [State University of Maringá](https://www.uem.br) (co-supervisor): joint models for longitudinal and multi-state data</dd>
+<dt>2016</dt><dd>Cristiane Souza, UFBA: dimension reduction in AMMI models</dd>
+<dt>2016</dt><dd>Jorge Xavier, [Universidade Aberta](https://portal.uab.pt), Portugal (co-supervisor): ARIMA and singular spectrum analysis</dd>
+<dt>2015</dt><dd>Tatiana Assis, ESALQ, University of São Paulo (co-supervisor): AMMI and weighted AMMI models</dd>
+<dt>2014</dt><dd>Andreia Forte, Nova University of Lisbon (co-supervisor)</dd>
+</dl>
+
+### Specialization and undergraduate students
+
+<dl class="timeline">
+<dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in UFBA's Specialization in Data Science and Big Data.</dd>
+<dt>14</dt><dd>**Final undergraduate theses (TCC)**: 11 at UFBA and 3 co-supervised in Indonesia, at [Universitas Islam Indonesia](https://www.uii.ac.id) and [Universitas Sebelas Maret](https://uns.ac.id). I also supervised several final projects at ISLA Campus Lisbon.</dd>
+<dt>23</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at UFBA, who held 36 one-year scholarships between them.</dd>
+<dt>4</dt><dd>**Other undergraduate projects** at UFBA (teaching assistantships and PERMANECER scholarships).</dd>
+</dl>
+
+My undergraduate students' awards include first place in the Multidisciplinary category of the 2026 UFBA Undergraduate Research Award and several best-poster awards. The full list is in my [CV](files/CV_Paulo_Canas_Rodrigues.pdf).
 
 ### Prospective students
 
-I welcome enquiries from motivated students interested in time series forecasting, statistical learning or AI. Please [email me](mailto:paulocanas@gmail.com) with a short CV and a description of your interests.
+I welcome enquiries from motivated students interested in time series forecasting, statistical learning or AI. Please [email me](mailto:paulocanas@gmail.com) with a short CV and a short description of your interests.

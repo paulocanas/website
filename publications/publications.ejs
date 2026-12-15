@@ -1,10 +1,10 @@
 <div class="list">
 <% for (const item of items) { %>
-<div <%= metadataAttrs(item) %> class="pub">
-<div class="pub-title"><span class="pub-year-badge"><%= item.year %></span><% if (item.url) { %><a href="<%= item.url %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
+<div <%= metadataAttrs(item) %> class="pub" data-year="<%= item.year %>" data-ptype="<%= item.type %>" data-topics="<%= item.topics %>">
+<div class="pub-title"><span class="pub-year-badge"><%= item.year %></span><% if (item.url) { %><a href="<%= item.url %>" target="_blank" rel="noopener"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
 <div class="pub-authors"><%= item.author %></div>
 <div class="pub-venue"><% if (item.incollection) { %>In: <% } %><% if (item.venue) { %><em><%= item.venue %></em><% } %><%= item.venuerest %><% if (item.status) { %> <span class="pill"><%= item.status %></span><% } %></div>
-<div class="pub-meta" data-type="<%= item.type %>"><span class="pill"><%= item.type %></span><% if (item.doi) { %>DOI: <a href="https://doi.org/<%= item.doi %>"><%= item.doi %></a><% } %></div>
+<div class="pub-meta" data-type="<%= item.type %>"><span class="pill"><%= item.type %></span><% if (item.doi) { %>DOI: <a href="https://doi.org/<%= item.doi %>" target="_blank" rel="noopener"><%= item.doi %></a><% } %></div>
 </div>
 <% } %>
 </div>

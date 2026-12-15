@@ -1,6 +1,0 @@
----
-title: "Short course on Large Language Models at IBC 2026, Seoul"
-date: 2026-07-12
-categories: [Teaching, Talk]
----
-I taught the short course *Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics* at the International Biometric Conference 2026 in Seoul, South Korea.

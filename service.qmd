@@ -5,19 +5,19 @@ title: "Service"
 ## Scientific societies
 
 <dl class="timeline">
-<dt>2025–2027</dt><dd>President, International Association for Statistical Computing (IASC); President-Elect 2023–2025</dd>
-<dt>2023–2025</dt><dd>President, International Society for Business and Industrial Statistics (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
-<dt>2023–2027</dt><dd>Council Member, International Statistical Institute (ISI); also 2015–2019</dd>
+<dt>2025–2027</dt><dd>President, [International Association for Statistical Computing](https://iasc-isi.org) (IASC); President-Elect 2023–2025</dd>
+<dt>2023–2025</dt><dd>President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
+<dt>2023–2027</dt><dd>Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI); also 2015–2019</dd>
 <dt>2021–2023</dt><dd>Founding Chair, ISI Special Interest Group on Data Science (2025 ISI Service Award)</dd>
-<dt>2021–2029</dt><dd>Member of the Representative Council, International Biometric Society (IBS)</dd>
-<dt>2018–2022</dt><dd>President, Brazilian Region of the International Biometric Society (RBras)</dd>
-<dt>2020–2024</dt><dd>Council Member, Brazilian Statistical Association (ABE)</dd>
+<dt>2021–2029</dt><dd>Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)</dd>
+<dt>2018–2022</dt><dd>President, [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (RBras)</dd>
+<dt>2020–2024</dt><dd>Council Member, [Brazilian Statistical Association](https://www.redeabe.org.br) (ABE)</dd>
 <dt>2017–2019</dt><dd>Co-founder and Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
 <dt>2013–2017</dt><dd>Chair, ISI Young Statisticians Committee</dd>
 <dt>2025–</dt><dd>Country representative (Brazil), Society of Algorithmic Intelligence (SoAI)</dd>
 </dl>
 
-I co-founded the **Latin American Conference on Statistical Computing (LACSC)** and the **Conference on Statistics and Data Science (CSDS)**.
+I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 
 ## Editorial work
 
@@ -43,13 +43,6 @@ Guest editor of special issues of *Entropy*, *Stats*, *JDSSV*, *Applied Stochast
 <dt>2019–2023</dt><dd>Coordinator of the proposal for the MSc and PhD program in Statistics and Data Science, the first of its kind in Brazil</dd>
 </dl>
 
-## Awards and recognition (selection)
+## Awards
 
-- First place, UFBA Undergraduate Research Award, Multidisciplinary category (2026, as supervisor)
-- IBS Distinguished Lecture (2025)
-- ISI Service Award (2025)
-- Web of Science Highly Cited Papers (2025)
-- Outstanding Paper in Crop Breeding and Genetics, Crop Science Society of America (2022)
-- First place, IASC Data Analysis Competition (2021)
-- Elected Member of the International Statistical Institute (2011)
-- ERS-IASC Young Researcher Award, COMPSTAT 2008
+The full list of awards and honours is on the [CV](cv.qmd#awards-and-honours) page.

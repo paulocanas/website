@@ -1,0 +1,8 @@
+<div class="news-list">
+<% for (const item of items) { %>
+<div <%= metadataAttrs(item) %> class="news-item">
+<div class="news-date"><%= item.date %></div>
+<div class="news-text"><span class="pill"><%= item.categories[0] %></span><%= item.title %></div>
+</div>
+<% } %>
+</div>

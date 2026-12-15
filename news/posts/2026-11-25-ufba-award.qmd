@@ -1,6 +1,0 @@
----
-title: "First place in the 2026 UFBA Undergraduate Research Award"
-date: 2026-11-25
-categories: [Award, Students]
----
-F.O. Silva's undergraduate project, *Data Science and Spatio-Temporal Modeling and Forecasting for Disasters*, supervised by me, won first place in the Multidisciplinary category of the 2026 UFBA Undergraduate Scientific Research Award (PIBIC/PIBITI).

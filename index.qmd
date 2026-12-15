@@ -25,26 +25,22 @@ about:
       href: files/CV_Paulo_Canas_Rodrigues.pdf
 listing:
   id: recent-news
-  contents: news/posts
+  contents: news/news.yml
+  template: news/news.ejs
   sort: "date desc"
-  type: table
-  max-items: 5
-  fields: [date, title]
-  field-display-names:
-    date: ""
-    title: ""
+  max-items: 6
   date-format: "MMM YYYY"
   sort-ui: false
   filter-ui: false
 ---
 
-I am a Professor of Statistics and Data Science at the [Federal University of Bahia](https://www.ufba.br) (UFBA), Salvador, Brazil, and the Director of the **Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br))**.
+I am a Professor of Statistics and Data Science at the [Federal University of Bahia](https://www.ufba.br) (UFBA) in Salvador, Brazil, and Director of the Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br)).
 
-My research is in **time series forecasting**, **statistical learning** and **artificial intelligence**, and more broadly in statistics and data science. It has resulted in more than 150 scientific papers, written with over 200 collaborators from 95 universities in 31 countries, and I have given more than 200 invited and keynote talks at conferences and scientific seminars.
+My research covers time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance. It has produced more than 150 journal articles, written with over 200 collaborators from 95 universities in 31 countries. I have given more than 200 invited and keynote talks and seminars.
 
-I completed my PhD in Statistics at Nova University of Lisbon, Portugal (2012), and my Habilitation (Doctor habilitatus) in Mathematics, specializing in Statistics and Stochastic Processes, at the University of Lisbon (2019).
+I received my PhD in Statistics from [Nova University of Lisbon](https://www.unl.pt) (2012) and my Habilitation in Mathematics, in Statistics and Stochastic Processes, from the [University of Lisbon](https://www.ulisboa.pt) (2019).
 
-I was President of the International Society for Business and Industrial Statistics (2023–2025) and of the Brazilian Region of the International Biometric Society (2018–2022), Council Member of the Brazilian Statistical Association (2020–2024), co-founder and Chair of the IASC Latin American Regional Section (2017–2019), and Chair of the ISI Special Interest Group on Data Science (2021–2023). I co-founded the Latin American Conference on Statistical Computing (LACSC) and the Conference on Statistics and Data Science (CSDS).
+I have held leadership roles in several international societies. I was President of the [International Society for Business and Industrial Statistics](https://isbis.org) (2023–2025), President of the [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (2018–2022), a Council Member of the [Brazilian Statistical Association](https://www.redeabe.org.br) (2020–2024), founding Chair of the Latin American Regional Section of the IASC (2017–2019) and Chair of the ISI Special Interest Group on Data Science (2021–2023). I also co-founded the Latin American Conference on Statistical Computing (LACSC).
 
 ### Current roles
 
@@ -60,7 +56,7 @@ I was President of the International Society for Business and Industrial Statist
 
 ### SaLLy – Statistical Learning Laboratory
 
-SaLLy is the research group I lead at UFBA: a hub for research, training and consultancy in statistics, data science and AI, bringing together post-docs, graduate and undergraduate students and collaborators.
+SaLLy is the research group I lead at UFBA. It is a hub for research, training and consultancy in statistics, data science and AI, and brings together post-docs, graduate and undergraduate students, and collaborators.
 
 [Website: sally.ufba.br](https://www.sally.ufba.br){.btn .btn-outline-primary .btn-sm} [LinkedIn](https://www.linkedin.com/company/88682389/){.btn .btn-outline-primary .btn-sm} [Instagram](https://www.instagram.com/sally.laboratory/){.btn .btn-outline-primary .btn-sm}
 

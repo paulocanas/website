@@ -1,6 +1,0 @@
----
-title: "Two Highly Cited Papers in Web of Science"
-date: 2025-12-10
-categories: [Publication]
----
-Two papers published in *Mathematics* were recognised as Highly Cited Papers by Web of Science: on [forecasting inflation with univariate and multivariate time series models](https://doi.org/10.3390/math13071121), and on [Bitcoin price forecasting with machine learning, time series and hybrid models](https://doi.org/10.3390/math12233666).

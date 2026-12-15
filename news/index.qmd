@@ -1,13 +1,18 @@
 ---
 title: "News"
 listing:
-  contents: posts
+  id: news
+  contents: news.yml
+  template: news.ejs
   sort: "date desc"
-  type: default
   categories: true
-  date-format: "D MMMM YYYY"
   sort-ui: false
-  feed: true
-page-layout: full
-title-block-banner: false
+  filter-ui: true
+  page-size: 500
+  date-format: "MMM YYYY"
 ---
+
+News from 2020 onwards. Use the categories to filter.
+
+::: {#news}
+:::

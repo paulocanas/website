@@ -1,6 +1,0 @@
----
-title: "CNPq Research Productivity Fellowship (PQ-B)"
-date: 2026-08-01
-categories: [Grant]
----
-I was awarded a CNPq Research Productivity Fellowship, level PQ-B (2026–2030), for the project *Inference and predictive modelling in complex time series: statistical, hybrid and LLM-based models*.

@@ -5,6 +5,7 @@ project:
   resources:
     - CNAME
     - files/
+    - publications/pubstats.json
 
 website:
   title: "Paulo Canas Rodrigues"
@@ -55,6 +56,7 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    include-after-body: _newtab.html
     lang: en
 
 execute:

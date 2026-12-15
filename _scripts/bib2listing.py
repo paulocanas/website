@@ -12,9 +12,20 @@ from pathlib import Path
 import json
 import re
 
+import unicodedata
+
 ROOT = Path(__file__).resolve().parent.parent
 BIB = ROOT / "publications" / "publications.bib"
 OUT = ROOT / "publications" / "publications.yml"
+STATS = ROOT / "publications" / "pubstats.json"
+
+
+def person_key(name):
+    """'Iftikhar, H.' -> 'iftikhar,h' so that name variants count once."""
+    n = unicodedata.normalize("NFKD", clean(name)).encode("ascii", "ignore").decode().lower()
+    n = re.sub(r"[^a-z, ]", "", n)
+    last, _, first = n.partition(",")
+    return f"{last.strip()},{first.strip()[:1]}"
 
 ME = re.compile(r"Rodrigues,\s*P\.\s*C\.|P\.\s*C\.\s*Rodrigues|Canas Rodrigues", re.I)
 
@@ -27,6 +38,7 @@ TYPE_LABELS = {
     "conference": "Proceedings",
     "phdthesis": "Thesis",
     "mastersthesis": "Thesis",
+    "misc": "Magazine & other",
 }
 
 # Topic tags, assigned from words in the title. Edit freely.
@@ -118,7 +130,7 @@ def venue(e):
         return "", clean(e.get("publisher", ""))
     if t in ("phdthesis", "mastersthesis"):
         return "", clean(", ".join(x for x in (e.get("note", ""), e.get("school", "")) if x))
-    return "", clean(e.get("howpublished", e.get("note", "")))
+    return clean(e.get("howpublished", "")), ""
 
 
 def main():
@@ -126,11 +138,14 @@ def main():
     items = []
     for e in entries:
         title = clean(e.get("title", ""))
-        cats = [TYPE_LABELS.get(e["type"], "Other")]
-        cats += [name for name, rx in TOPICS.items() if re.search(rx, title, re.I)]
+        ptype = TYPE_LABELS.get(e["type"], "Magazine & other")
+        topics = [name for name, rx in TOPICS.items() if re.search(rx, title, re.I)]
+        cats = [ptype] + topics
         doi = e.get("doi", "")
         url = f"https://doi.org/{doi}" if doi else e.get("url", "")
         status = clean(e.get("note", "")) if e["type"] not in ("phdthesis", "mastersthesis") else ""
+        if e["type"] == "misc" and status == "Accepted":
+            status = "Accepted"
         items.append(
             {
                 "title": title,
@@ -138,7 +153,8 @@ def main():
                 "venue": venue(e)[0],
                 "venuerest": venue(e)[1],
                 "incollection": e["type"] in ("incollection", "inbook", "inproceedings", "conference"),
-                "type": cats[0],
+                "type": ptype,
+                "topics": "|".join(topics),
                 "year": e.get("year", ""),
                 "date": f"{e.get('year', '1900')}-01-01",
                 "categories": cats,
@@ -154,6 +170,13 @@ def main():
     counts = {}
     for it in items:
         counts[it["categories"][0]] = counts.get(it["categories"][0], 0) + 1
+    coauthors = {
+        person_key(n)
+        for e in entries
+        for n in re.split(r"\s+and\s+", e.get("author", ""))
+        if n.strip() and not ME.search(n)
+    }
+    STATS.write_text(json.dumps({"coauthors": len(coauthors), "publications": len(items)}), encoding="utf-8")
     print(f"bib2listing: {len(items)} publications -> {OUT.name} {counts}")
 
 

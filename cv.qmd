@@ -4,7 +4,7 @@ title: "Curriculum vitae"
 
 ::: {.callout-note appearance="simple" icon=false}
 [Download the full CV (PDF)](files/CV_Paulo_Canas_Rodrigues.pdf){.btn .btn-primary}
-&nbsp; Also on [Lattes](http://lattes.cnpq.br/0029960374321970) and [CiênciaVitae](https://www.cienciavitae.pt/en/8913-6782-9095).
+&nbsp; Also on [Lattes](http://lattes.cnpq.br/0029960374321970).
 :::
 
 ![](images/paulo-full.jpg){.float-md-end .rounded .ms-md-4 .mb-3 width="230" fig-alt="Paulo Canas Rodrigues"}
@@ -12,31 +12,85 @@ title: "Curriculum vitae"
 ## Education
 
 <dl class="timeline">
-<dt>2019</dt><dd>Habilitation (Doctor Habilitatus) in Mathematics, specialization in Statistics and Stochastic Processes, Instituto Superior Técnico, University of Lisbon</dd>
-<dt>2012</dt><dd>PhD in Statistics, Nova University of Lisbon – genotype-by-environment and QTL-by-environment interactions</dd>
-<dt>2007</dt><dd>MSc in Statistics, Instituto Superior Técnico, Technical University of Lisbon</dd>
+<dt>2019</dt><dd>Habilitation (Doctor habilitatus) in Mathematics, specialization in Statistics and Stochastic Processes, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), University of Lisbon, Portugal</dd>
+<dt>2012</dt><dd>PhD in Statistics, [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
+<dt>2007</dt><dd>MSc in Statistics, Instituto Superior Técnico, Technical University of Lisbon, Portugal</dd>
 <dt>2003</dt><dd>BSc in Applied Mathematics (Statistics), Nova University of Lisbon, with honours</dd>
 </dl>
 
-## Positions
+## Academic positions
 
 <dl class="timeline">
-<dt>2013–</dt><dd>Professor, Department of Statistics, Federal University of Bahia, Brazil</dd>
-<dt>2025–2028</dt><dd>Extraordinary Professor, University of Pretoria, South Africa</dd>
-<dt>2026</dt><dd>Adjunct Professor, Universitas Airlangga, Indonesia</dd>
-<dt>2026</dt><dd>Visiting Professor, Institute for Mathematical Sciences, National University of Singapore</dd>
-<dt>2024</dt><dd>Visiting Professor, Universitas Islam Indonesia</dd>
-<dt>2023–2024</dt><dd>Visiting Professor, Monash University, Australia</dd>
-<dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), University of Tampere, Finland</dd>
+<dt>2013–</dt><dd>Professor, Department of Statistics, [Federal University of Bahia](https://www.ufba.br), Brazil</dd>
+<dt>2025–2028</dt><dd>Extraordinary Professor, [University of Pretoria](https://www.up.ac.za), South Africa</dd>
+<dt>2026</dt><dd>Adjunct Professor, [Universitas Airlangga](https://unair.ac.id), Indonesia</dd>
+<dt>Sep–Nov 2026</dt><dd>Visiting Professor, Institute for Mathematical Sciences, [National University of Singapore](https://ims.nus.edu.sg)</dd>
+<dt>Jun–Dec 2024</dt><dd>Visiting Professor, [Universitas Islam Indonesia](https://www.uii.ac.id)</dd>
+<dt>2023–2024</dt><dd>Visiting Professor, [Monash University](https://www.monash.edu), Australia</dd>
+<dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), [University of Tampere](https://www.tuni.fi), Finland; Visiting Professor in 2015 and lecturer in 2017–2019</dd>
+<dt>2013–2014</dt><dd>Research Associate, Universidade Europeia, Lisbon, Portugal</dd>
+<dt>2012–2015</dt><dd>Research Associate, Center for Mathematics and Applications (CMA), Nova University of Lisbon</dd>
 <dt>2012–2013</dt><dd>Assistant Professor, ISLA Campus Lisbon, Portugal</dd>
-<dt>2009–2012</dt><dd>Research Assistant, Biometris, Wageningen University, The Netherlands</dd>
+<dt>2011–2012</dt><dd>Lecturer, [Wageningen University](https://www.wur.nl), The Netherlands</dd>
+<dt>2009–2012</dt><dd>Research Assistant, Biometris, Wageningen University & Research; Teaching Assistant 2009–2010</dd>
+<dt>2003–2007</dt><dd>Teaching Assistant, Faculty of Sciences and Technology, Nova University of Lisbon</dd>
+<dt>2003–2006</dt><dd>Teaching Assistant, Instituto Superior Técnico, Technical University of Lisbon</dd>
 </dl>
+
+Research stays are listed on the [Research](research.qmd#research-stays-and-visiting-positions) page.
 
 ## In numbers
 
-- 150+ papers in refereed journals, 3 books and 7 book chapters ([publications](publications/index.qmd))
-- 136 invited conference talks and 91 seminars ([talks](talks.qmd))
-- 6 post-docs, 6 PhD and 27 MSc students supervised ([supervision](teaching.qmd))
+<dl class="timeline">
+<dt>Publications</dt><dd>152 journal articles, 3 books, 7 book chapters and 25 refereed proceedings papers, with 269 co-authors ([list](publications/index.qmd))</dd>
+<dt>Talks</dt><dd>136 invited conference talks, 91 invited seminars and 23 invited courses, in 43 countries and territories ([talks](talks.qmd))</dd>
+<dt>Supervision</dt><dd>6 post-docs, 6 PhD and 27 MSc students, 8 specialization students, 14 final undergraduate theses (TCC) and 23 undergraduate research (PIBIC/PIBITI) students ([supervision](teaching.qmd#supervision))</dd>
+<dt>Grants</dt><dd>Principal investigator or member of 35 research projects funded in Brazil, Portugal, Chile, Poland and the European Union</dd>
+</dl>
+
+## Awards and honours
+
+**Major distinctions**
+
+<dl class="timeline">
+<dt>2025</dt><dd>IBS Distinguished Lecture, [International Biometric Society](https://www.biometricsociety.org)</dd>
+<dt>2025</dt><dd>Service Award, [International Statistical Institute](https://www.isi-web.org), for leading the ISI Special Interest Group on Data Science</dd>
+<dt>2025</dt><dd>Three Web of Science Highly Cited Papers (forecasting Brent crude oil prices; Bitcoin prices; inflation)</dd>
+<dt>2022</dt><dd>Outstanding Paper in Crop Breeding and Genetics, Crop Science Society of America</dd>
+<dt>2021</dt><dd>1st place, IASC Data Analysis Competition, International Association for Statistical Computing</dd>
+<dt>2011</dt><dd>Elected Member of the International Statistical Institute</dd>
+<dt>2008</dt><dd>ERS-IASC Young Researcher Award, COMPSTAT 2008</dd>
+</dl>
+
+**Other awards**
+
+<dl class="timeline">
+<dt>2026</dt><dd>1st place, Multidisciplinary category, UFBA Undergraduate Research Award (as supervisor of F.O. Silva)</dd>
+<dt>2025</dt><dd>Honourable mention, UFBA Best MSc Thesis Award in Exact and Natural Sciences (as supervisor of K.L.S. Silva)</dd>
+<dt>2024</dt><dd>1st place, UFBA Best MSc Thesis Award in Exact and Natural Sciences (as supervisor of N.C. Costa)</dd>
+<dt>2024</dt><dd>1st place, Best Poster Award, IX Encontro Baiano de Estatística (with A.C. Pinheiro)</dd>
+<dt>2023</dt><dd>3rd Best Poster Award, 1st SaLLy Day (with J.V.R. Silva)</dd>
+<dt>2022</dt><dd>2nd and 3rd Best Posters, 4th Conference on Statistics and Data Science (with J.V.R. Silva and with C.C. Solci and V.A. Reisen)</dd>
+<dt>2019</dt><dd>Best Paper Award, 2nd ICW-Telkomnika conference</dd>
+<dt>2016</dt><dd>3rd place, Best Paper by a Young Statistician, ISBIS 2016 (as supervisor of R. Mahmoudvand)</dd>
+<dt>2016</dt><dd>2nd place, Best Poster by an MSc Student, 61st RBras meeting (as supervisor of C. Souza)</dd>
+<dt>2011</dt><dd>Mat Triad Young Scientists Award, Mat Triad 2011</dd>
+<dt>2010</dt><dd>LinStat Young Scientists Award, LinStat 2010</dd>
+<dt>2009</dt><dd>SPE Prize, Portuguese Statistical Society</dd>
+<dt>2007</dt><dd>Elected National Participant for Portugal, 15th European Young Statisticians Meeting, Bernoulli Society</dd>
+<dt>2006</dt><dd>Honourable mention, EQS 2006 – Statistics and Quality in Health</dd>
+<dt>2004</dt><dd>Prize for the second-best graduate in Mathematics, Faculty of Sciences and Technology, Nova University of Lisbon</dd>
+</dl>
+
+**Fellowships and grants**
+
+<dl class="timeline">
+<dt>2026–2030</dt><dd>CNPq Research Productivity Fellowship, level PQ-B (PQ-2 in 2020–2023 and 2023–2026)</dd>
+<dt>2023–2024</dt><dd>CAPES PrInt Senior Visiting Professor grant (Monash University)</dd>
+<dt>2007–2011</dt><dd>PhD grant, Fundação para a Ciência e a Tecnologia (FCT), Portugal</dd>
+<dt>2003–2006</dt><dd>Fellowship, Instituto Superior Técnico</dd>
+<dt>2005–2019</dt><dd>Travel grants from CNPq, the International Biometric Society, Fundação Calouste Gulbenkian and FCT</dd>
+</dl>
 
 ## Profiles
 
@@ -44,5 +98,4 @@ title: "Curriculum vitae"
 [ORCID](https://orcid.org/0000-0002-1248-9910) ·
 [Scopus](https://www.scopus.com/authid/detail.uri?authorId=7102639673) ·
 [Web of Science](https://www.webofscience.com/wos/author/record/D-5067-2009) ·
-[Lattes](http://lattes.cnpq.br/0029960374321970) ·
-[CiênciaVitae](https://www.cienciavitae.pt/en/8913-6782-9095)
+[Lattes](http://lattes.cnpq.br/0029960374321970)

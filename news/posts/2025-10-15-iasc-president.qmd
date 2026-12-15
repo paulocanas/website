@@ -1,6 +1,0 @@
----
-title: "President of the International Association for Statistical Computing"
-date: 2025-10-15
-categories: [Service]
----
-I started my term as President of the International Association for Statistical Computing (IASC), October 2025 – July 2027. I also received the 2025 ISI Service Award for my work as founding chair of the ISI Special Interest Group on Data Science.

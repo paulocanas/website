@@ -1,40 +1,151 @@
 ---
 title: "Publications"
+page-layout: full
 listing:
   id: pubs
   contents: publications.yml
   template: publications.ejs
   sort: "date desc"
-  categories: unnumbered
+  categories: false
   sort-ui: false
-  filter-ui: true
-  page-size: 400
-  fields: [title, author, venue, year, categories, doi]
-page-layout: full
+  filter-ui: false
+  page-size: 500
 ---
 
 ```{=html}
 <div class="stat-row" id="pub-stats"></div>
-<script>
-document.addEventListener("DOMContentLoaded", () => {
-  // highlight my name in author lists
-  document.querySelectorAll(".pub-authors").forEach((el) => {
-    el.innerHTML = el.innerHTML.replace(/(Rodrigues, P\. ?C\.)/g, "<strong>$1</strong>");
-  });
-  const n = (t) => document.querySelectorAll(t ? `.pub-meta[data-type="${t}"]` : ".pub-meta").length;
-  const stats = [
-    [n(), "publications"],
-    [n("Journal article"), "journal articles"],
-    [n("Book") + n("Book chapter"), "books &amp; chapters"],
-    [n("Proceedings"), "proceedings papers"],
-  ];
-  document.getElementById("pub-stats").innerHTML = stats
-    .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
-});
-</script>
 ```
 
-Search by title, author or journal, or use the categories on the right to filter by type of publication or research topic. The full list, including submitted work and other outputs, is in my [CV](../cv.qmd). For citation counts see [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+::: {.pub-layout}
+
+::: {.pub-main}
+
+<p class="pub-showing" id="pub-showing"></p>
 
 ::: {#pubs}
 :::
+
+:::
+
+::: {.pub-filters}
+
+```{=html}
+<div class="filter-box">
+  <label for="f-search" class="filter-h">Search</label>
+  <input id="f-search" type="search" class="form-control form-control-sm" placeholder="Title, author or journal">
+
+  <div class="filter-h">Year</div>
+  <div class="year-row">
+    <select id="f-from" class="form-select form-select-sm" aria-label="From year"></select>
+    <span>to</span>
+    <select id="f-to" class="form-select form-select-sm" aria-label="To year"></select>
+  </div>
+  <div class="quick-years">
+    <button type="button" class="btn btn-link btn-sm" data-span="2">Last 2 years</button>
+    <button type="button" class="btn btn-link btn-sm" data-span="5">Last 5 years</button>
+    <button type="button" class="btn btn-link btn-sm" data-span="0">All years</button>
+  </div>
+
+  <div class="filter-h">Type of publication</div>
+  <div id="f-types"></div>
+
+  <div class="filter-h">Research topic</div>
+  <div id="f-topics"></div>
+
+  <button type="button" id="f-reset" class="btn btn-outline-secondary btn-sm mt-3">Clear all filters</button>
+</div>
+```
+
+:::
+
+:::
+
+::: {.pub-note}
+**How the list is built.** It contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and other outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. The co-author count is the number of distinct names in the list. The institution and country figures for co-authors come from my own records, because the CV does not list co-author affiliations. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+:::
+
+```{=html}
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const items = Array.from(document.querySelectorAll(".pub"));
+  // highlight my name
+  items.forEach((el) => {
+    const a = el.querySelector(".pub-authors");
+    a.innerHTML = a.innerHTML.replace(/(Rodrigues, P\. ?C\.)/g, "<strong>$1</strong>");
+  });
+
+  const TYPES = ["Journal article", "Book", "Book chapter", "Proceedings", "Thesis", "Magazine & other"];
+  const topicsOf = (el) => (el.dataset.topics || "").split("|").filter(Boolean);
+  const years = items.map((el) => +el.dataset.year);
+  const minY = Math.min(...years), maxY = Math.max(...years);
+  const fromSel = document.getElementById("f-from"), toSel = document.getElementById("f-to");
+  for (let y = maxY; y >= minY; y--) {
+    fromSel.add(new Option(y, y)); toSel.add(new Option(y, y));
+  }
+  fromSel.value = minY; toSel.value = maxY;
+
+  const count = (fn) => items.filter(fn).length;
+  const topicNames = [...new Set(items.flatMap(topicsOf))].sort();
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  const box = (id, name, n) =>
+    `<div class="form-check"><input class="form-check-input" type="checkbox" value="${esc(name)}" id="${id}">` +
+    `<label class="form-check-label" for="${id}">${esc(name)} <span class="cnt">${n}</span></label></div>`;
+  document.getElementById("f-types").innerHTML = TYPES
+    .map((t, i) => [t, count((el) => el.dataset.ptype === t), i])
+    .filter(([, n]) => n > 0)
+    .map(([t, n, i]) => box("ty" + i, t, n)).join("");
+  document.getElementById("f-topics").innerHTML = topicNames
+    .map((t, i) => box("to" + i, t, count((el) => topicsOf(el).includes(t)))).join("");
+
+  let coauthors = null;
+  fetch("pubstats.json").then((r) => r.json()).then((d) => { coauthors = d.coauthors; apply(); }).catch(() => {});
+
+  const checked = (id) => Array.from(document.querySelectorAll(`#${id} input:checked`)).map((c) => c.value);
+
+  function apply() {
+    const q = document.getElementById("f-search").value.trim().toLowerCase();
+    const types = checked("f-types"), topics = checked("f-topics");
+    const y0 = +fromSel.value, y1 = +toSel.value;
+    const shown = [];
+    items.forEach((el) => {
+      const y = +el.dataset.year;
+      const ok = y >= Math.min(y0, y1) && y <= Math.max(y0, y1) &&
+        (!types.length || types.includes(el.dataset.ptype)) &&
+        (!topics.length || topicsOf(el).some((t) => topics.includes(t))) &&
+        (!q || el.textContent.toLowerCase().includes(q));
+      el.style.display = ok ? "" : "none";
+      if (ok) shown.push(el);
+    });
+    const n = (t) => shown.filter((el) => el.dataset.ptype === t).length;
+    const filtered = shown.length !== items.length;
+    const stats = [
+      [shown.length, filtered ? "publications shown" : "publications"],
+      [n("Journal article"), "journal articles"],
+      [n("Book") + n("Book chapter"), "books &amp; chapters"],
+      [n("Proceedings"), "proceedings papers"],
+    ];
+    if (!filtered) {
+      if (coauthors) stats.push([coauthors, "co-authors"]);
+      stats.push([95, "co-author institutions"], [31, "co-author countries"]);
+    }
+    document.getElementById("pub-stats").innerHTML = stats
+      .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
+    document.getElementById("pub-showing").textContent = filtered
+      ? `Showing ${shown.length} of ${items.length} publications.`
+      : "Use the filters to narrow the list by year, type of publication or topic.";
+  }
+
+  document.querySelectorAll(".pub-filters input, .pub-filters select")
+    .forEach((el) => el.addEventListener(el.type === "search" ? "input" : "change", apply));
+  document.querySelectorAll(".quick-years button").forEach((b) => b.addEventListener("click", () => {
+    const span = +b.dataset.span;
+    fromSel.value = span ? Math.max(minY, maxY - span + 1) : minY; toSel.value = maxY; apply();
+  }));
+  document.getElementById("f-reset").addEventListener("click", () => {
+    document.querySelectorAll(".pub-filters input[type=checkbox]").forEach((c) => (c.checked = false));
+    document.getElementById("f-search").value = ""; fromSel.value = minY; toSel.value = maxY; apply();
+  });
+  apply();
+});
+</script>
+```

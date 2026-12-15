@@ -35,6 +35,23 @@ I also lead the CNPq research group *Statistics and Data Science* at UFBA.
 
 The complete list of projects is in my [CV](cv.qmd).
 
+## Research stays and visiting positions
+
+<dl class="timeline">
+<dt>Sep–Nov 2026</dt><dd>Visiting Professor, Institute for Mathematical Sciences, [National University of Singapore](https://ims.nus.edu.sg), Singapore</dd>
+<dt>Jun–Dec 2024</dt><dd>Visiting Professor, Department of Statistics, [Universitas Islam Indonesia](https://www.uii.ac.id), Yogyakarta, Indonesia</dd>
+<dt>2023–2024</dt><dd>Visiting Professor, [Monash University](https://www.monash.edu), Melbourne, Australia (six months, CAPES PrInt)</dd>
+<dt>2016</dt><dd>Lecturer and guest speaker at [Universitas Sebelas Maret](https://uns.ac.id), [Universitas Islam Indonesia](https://www.uii.ac.id), [Yogyakarta State University](https://www.uny.ac.id), IST Akprind and [Universitas Gadjah Mada](https://ugm.ac.id), Indonesia (one month)</dd>
+<dt>2015–2019</dt><dd>Visiting Professor (2015), then Research Director of CAST, [University of Tampere](https://www.tuni.fi), Finland</dd>
+<dt>2013–2014</dt><dd>Research Associate, Universidade Europeia, Lisbon, Portugal</dd>
+<dt>2013</dt><dd>Visiting Fellow, [ESALQ, University of São Paulo](https://www.esalq.usp.br), Piracicaba, Brazil</dd>
+<dt>2009–2012</dt><dd>Research Assistant, Biometris, [Wageningen University & Research](https://www.wur.nl), The Netherlands</dd>
+<dt>2008–2010</dt><dd>Research Assistant and Visiting Fellow (several stays), [Poznań University of Life Sciences](https://puls.edu.pl), Poland</dd>
+<dt>2008–2010</dt><dd>Visiting Fellow (several stays), Faculty of Agriculture and Horticulture, [Humboldt-Universität zu Berlin](https://www.hu-berlin.de), Germany</dd>
+<dt>2009</dt><dd>Visiting Fellow, Department of Crop and Soil Sciences, [Cornell University](https://www.cornell.edu), Ithaca, USA (five months)</dd>
+<dt>2008</dt><dd>Visiting Fellow, Faculty of Geosciences, [Utrecht University](https://www.uu.nl), The Netherlands</dd>
+</dl>
+
 ## Software
 
 - [**ssa.hts**](https://github.com/paulocanas/ssa.hts) – hierarchical time series forecasting using singular spectrum analysis (R, in development).

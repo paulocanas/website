@@ -1,0 +1,12 @@
+<script>
+// Open every link to another site (and the CV PDF) in a new tab.
+document.addEventListener("DOMContentLoaded", () => {
+  document.querySelectorAll("a[href]").forEach((a) => {
+    const external = a.host && a.host !== location.host && /^https?:/.test(a.href);
+    if (external || /\.pdf$/i.test(a.pathname)) {
+      a.target = "_blank";
+      a.rel = "noopener";
+    }
+  });
+});
+</script>

@@ -1,6 +1,0 @@
----
-title: "IBS Distinguished Lecture"
-date: 2025-11-01
-categories: [Talk, Award]
----
-I was invited to give an International Biometric Society Distinguished Lecture: *From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*.
