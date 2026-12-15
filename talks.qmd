@@ -15,7 +15,13 @@ title: "Talks"
 
 I have given invited, plenary and keynote talks, seminars and short courses in 43 countries and territories. Online talks are counted under the country of the organizing institution. Besides these, I have presented 58 contributed talks and 39 posters at conferences.
 
-### Where I have given invited talks and seminars
+### Where I have given invited talks, seminars and courses
+
+Countries are shaded by the number of invited talks, seminars and courses given there. Hover over or tap a country for the breakdown.
+
+{{< include _map-talk-countries.md >}}
+
+Invited talks and seminars by country (courses not included):
 
 ```{=html}
 <div class="bars">

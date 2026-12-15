@@ -62,6 +62,14 @@ listing:
 
 ## Where my co-authors are based
 
+Each dot is a city where at least one co-author's institution is based. Hover over or tap a dot to see the institutions.
+
+{{< include _map-coauthor-places.md >}}
+
+### Co-authors by country
+
+{{< include _map-coauthor-countries.md >}}
+
 Number of co-authors by the country of their institution:
 
 ```{=html}

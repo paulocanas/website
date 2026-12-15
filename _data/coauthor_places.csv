@@ -1,0 +1,108 @@
+city,country,institution,lat,lon,coauthors
+Al-Madinah Al-Munawara,Saudi Arabia,Taibah University,24.4686,39.6142,2
+Alahsa,Saudi Arabia,King Faisal University,25.3833,49.5867,1
+Aligarh,India,Al-Barkaat Institute of Management Studies,27.8815,78.0746,1
+Ankara,Turkey,TOBB University of Economics and Technology,39.9199,32.8543,1
+Arequipa,Peru,Universidad Católica de Santa María,-16.399,-71.5375,1
+Avignon,France,INRA,43.9483,4.8089,3
+Bandung,Indonesia,National Research and Innovation Agency,-6.9222,107.6069,1
+Batam,Indonesia,University of Riau Kepulauan,1.1301,104.0529,1
+Belém,Brazil,Federal University of Pará,-1.4558,-48.5044,6
+Belém,Brazil,Rural Federal University of Amazônia,-1.4558,-48.5044,1
+Bogota,Colombia,Escuela Colombiana de Ingeniería Julio Garavito,4.6097,-74.0817,1
+Bogota,Colombia,Pontificia Universidad Javeriana,4.6097,-74.0817,1
+Bogota,Colombia,Universidad de La Sabana,4.6097,-74.0817,1
+Bologna,Italy,University of Bologna,44.4938,11.3387,1
+Bristol,United Kingdom,University of Bristol,51.4552,-2.5966,1
+Brodnica,Poland,Complex of Agricultural Schools,53.2597,19.3965,1
+Budapest,Hungary,Budapest University of Technology and Economics,47.4984,19.0404,1
+Burwood,Australia,Deakin University,-37.8498,145.119,2
+Cape Town,South Africa,Stellenbosch University,-33.9258,18.4232,1
+Chachapoyas,Peru,Universidad Nacional Toribio Rodriguez de Mendoza,-6.2317,-77.869,1
+Changsha,China,Central South University,28.1987,112.9709,1
+Charsadda,Pakistan,Bacha Khan University,34.1482,71.7406,1
+Cuiabá,Brazil,Federal University of Mato Grosso,-15.5961,-56.0967,1
+Edinburgh,United Kingdom,Biomathematics and Statistics Scotland,55.9521,-3.1965,2
+Edinburgh,United Kingdom,University of Edinburgh,55.9521,-3.1965,1
+El Ejido,Spain,Estacion Experimental de La Fundacion Cajamar,36.7763,-2.8146,1
+Florianopolis,Brazil,Federal University of Santa Catarina,-27.5967,-48.5492,1
+Gent,Belgium,Ghent University,51.05,3.7167,2
+Hamadan,Iran,Bu-Ali Sina University,34.7992,48.5146,4
+Huanuco,Peru,Universidad de Huanuco,-9.9288,-76.2399,1
+Hyderabad,Pakistan,Government Degree College,25.3969,68.3772,1
+Hyderabad,Pakistan,Isra University,25.3969,68.3772,1
+Islamabad,Pakistan,National University of Sciences and Technology,33.7215,73.0433,1
+Islamabad,Pakistan,Pakistan Institute of Development Economics,33.7215,73.0433,2
+Islamabad,Pakistan,Quaid-i-Azam University,33.7215,73.0433,9
+Ithaca,USA,Boyce Thompson Institute for Plant Research,42.4406,-76.4966,1
+Ithaca,USA,Cornell University,42.4406,-76.4966,3
+Jabuticabal,Brazil,State University of São Paulo,-21.255,-48.3222,1
+Johor Bahru,Malaysia,Universiti Teknologi Malaysia,1.4655,103.7578,1
+João Pessoa,Brazil,Italian National Research Council,-7.115,-34.8631,1
+Kingston,USA,University of Rhode Island,41.4804,-71.5226,1
+Kobierzyce,Poland,Malopolska Hodowla Roslin,50.9705,16.9351,1
+Lagos,Nigeria,Anchor University Lagos,6.4541,3.3947,1
+Lavras,Brazil,Federal University of Lavras,-21.2453,-44.9997,2
+Lima,Peru,Universidad Cesar Vallejo,-12.0432,-77.0282,1
+Lima,Peru,Universidad Nacional Agraria La Molina,-12.0432,-77.0282,1
+Lima,Peru,Universidad Peruana Unión,-12.0432,-77.0282,16
+Limbe,Cameroon,AIMS Cameroon,4.0236,9.2061,5
+Linz,Austria,Johannes Kepler University,48.3064,14.2861,1
+Lisbon,Portugal,Nova University of Lisbon,38.7251,-9.1498,7
+Lisbon,Portugal,Portuguese Central Bank,38.7251,-9.1498,1
+Lisbon,Portugal,University of Lisbon,38.7251,-9.1498,1
+Maragheh,Iran,"Agriculture Research, Education and Extension Organization",37.3921,46.2391,1
+Mardan,Pakistan,Abdul Wali Khan University Mardan,34.1979,72.0496,4
+Milan,Italy,Italian National Research Council,45.4643,9.1895,1
+Milan,Italy,University of Milano-Bicocca,45.4643,9.1895,1
+Moka,Mauritius,University of Mauritius,-20.219,57.5108,1
+Multan,Pakistan,Bahauddin Zakariya University,30.1968,71.4782,2
+Nairobi,Kenya,The Technical University of Kenya,-1.2833,36.8167,1
+Peshawar,Pakistan,Abasyn University,34.008,71.5785,1
+Peshawar,Pakistan,City University of Science and Information Technology Peshawar,34.008,71.5785,1
+Peshawar,Pakistan,University of Peshawar,34.008,71.5785,4
+Piracicaba,Brazil,University of São Paulo,-22.7253,-47.6492,3
+Port Louis,Mauritius,University of Technology Mauritius,-20.1619,57.4989,1
+Poznan,Poland,Poznan University of Life Sciences,52.4069,16.9299,2
+Queensland,Australia,CSIRO,-27.4698,153.0251,1
+Raleigh,USA,North Carolina State University,35.7721,-78.6386,1
+Rawalpindi,Pakistan,National University of Medical Sciences,33.5973,73.0479,2
+Rio de Janeiro,Brazil,Institute Brazil of Technologies in Health,-22.9064,-43.1822,4
+Riverside,USA,University of California,33.9534,-117.3962,1
+Riyadh,Saudi Arabia,Dar Al Uloom University,24.6877,46.7219,1
+Riyadh,Saudi Arabia,Imam Mohammad Ibn Saud Islamic University,24.6877,46.7219,7
+Riyadh,Saudi Arabia,King Saud University,24.6877,46.7219,1
+Rzeszow,Poland,University of Information Technology and Management,50.0413,21.999,1
+Salvador,Brazil,Federal University of Bahia,-12.9756,-38.491,24
+Salvador,Brazil,SEI,-12.9756,-38.491,2
+Salvador,Brazil,SENAI CIMATEC,-12.9756,-38.491,1
+Salvador,Brazil,Salvador University,-12.9756,-38.491,1
+Samos,Greece,University of the Aegean,37.7543,26.977,1
+San Marcos,USA,Texas State University,29.8833,-97.9414,1
+Sargodha,Pakistan,University of Sargodha,32.0859,72.6742,2
+Seropédica,Brazil,Federal Rural University of Rio de Janeiro,-22.7439,-43.7075,4
+Shahrood,Iran,Shahrood University of Technology,36.4182,54.9763,3
+Stuttgart,Germany,University of Hohenheim,48.7823,9.177,1
+Surabaya,Indonesia,Institut Teknologi Sepuluh Nopember,-7.2492,112.7508,2
+Surakarta,Indonesia,Universitas Sebelas Maret,-7.5561,110.8317,8
+Sydney,Australia,University of Sydney,-33.8678,151.2073,1
+São Paulo,Brazil,University of São Paulo,-23.5475,-46.6361,1
+Tabuk,Saudi Arabia,University of Tabuk,28.3998,36.5715,2
+Tehran,Iran,Payame Noor University,35.6944,51.4215,1
+Tehran,Iran,Shahid Beheshti University,35.6944,51.4215,1
+Uberlândia,Brazil,Federal University of Uberlândia,-18.9186,-48.2772,3
+Urmia,Iran,Urmia University,37.5527,45.0761,3
+Utrecht,The Netherlands,Utrecht University,52.0908,5.1222,2
+Valparaíso,Chile,Technical University Federico Santa Maria,-33.036,-71.6296,1
+Valparaíso,Chile,Universidad de Playa Ancha,-33.036,-71.6296,1
+Valparaíso,Chile,Universidad de Valparaíso,-33.036,-71.6296,2
+Vitória,Brazil,Federal University of Espírito Santo,-20.3194,-40.3378,2
+Viña del Mar,Chile,Universidad Andres Bello,-33.0246,-71.5518,1
+Wageningen,The Netherlands,Plant Research International,51.97,5.6667,1
+Wageningen,The Netherlands,Wageningen University,51.97,5.6667,10
+Warsaw,Poland,Warsaw University of Life Sciences,52.2298,21.0118,4
+Winston-Salem,USA,Wake Forest University,36.0999,-80.2442,1
+Yazd,Iran,Yazd University,31.8972,54.3675,2
+Yogyakarta,Indonesia,Universitas Gadjah Mada,-7.8014,110.3647,3
+Yogyakarta,Indonesia,Universitas Islam Indonesia,-7.8014,110.3647,2
+Évora,Portugal,University of Évora,38.5659,-7.904,1
