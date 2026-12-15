@@ -62,29 +62,29 @@ listing:
 
 ## Where my co-authors are based
 
-Number of papers with at least one author affiliated with an institution in each country (my own affiliations included):
+Number of co-authors by the country of their institution:
 
 ```{=html}
 <div class="bars">
-<div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">134</span></div>
-<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:30%"></span></span><span class="bar-n">40</span></div>
-<div class="bar-row"><span class="bar-label">Portugal</span><span class="bar"><span style="width:20%"></span></span><span class="bar-n">27</span></div>
-<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:19%"></span></span><span class="bar-n">26</span></div>
-<div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">23</span></div>
-<div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">23</span></div>
-<div class="bar-row"><span class="bar-label">Finland</span><span class="bar"><span style="width:15%"></span></span><span class="bar-n">20</span></div>
-<div class="bar-row"><span class="bar-label">South Africa</span><span class="bar"><span style="width:14%"></span></span><span class="bar-n">19</span></div>
-<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">12</span></div>
-<div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:8%"></span></span><span class="bar-n">11</span></div>
-<div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:8%"></span></span><span class="bar-n">11</span></div>
-<div class="bar-row"><span class="bar-label">Poland</span><span class="bar"><span style="width:7%"></span></span><span class="bar-n">10</span></div>
+<div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">58</span></div>
+<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:53%"></span></span><span class="bar-n">31</span></div>
+<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:36%"></span></span><span class="bar-n">21</span></div>
+<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:29%"></span></span><span class="bar-n">17</span></div>
+<div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:26%"></span></span><span class="bar-n">15</span></div>
+<div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:24%"></span></span><span class="bar-n">14</span></div>
+<div class="bar-row"><span class="bar-label">The Netherlands</span><span class="bar"><span style="width:22%"></span></span><span class="bar-n">13</span></div>
+<div class="bar-row"><span class="bar-label">Portugal</span><span class="bar"><span style="width:17%"></span></span><span class="bar-n">10</span></div>
+<div class="bar-row"><span class="bar-label">Poland</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
+<div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
+<div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+<div class="bar-row"><span class="bar-label">Cameroon</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
 </div>
 ```
 
-Also: the Netherlands, Australia, Cameroon, Italy, Malaysia, United Kingdom, Nigeria, Switzerland, Colombia, France, India, Mauritius, Turkey, Belgium, Canada, China, Germany, Spain, Greece, Hungary, Kenya.
+Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, India, Italy, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
 
 ::: {.pub-note}
-**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. The co-author count is the number of distinct names in the list. Co-author institutions and countries come from [OpenAlex](https://openalex.org), from the 167 works it links to my ORCID record (checked on 15 December 2026). They cover 140 of the 145 publications here that have a DOI. The 45 items without a DOI (mostly older proceedings papers) and 5 other items (edited books, a dataset and an editorial) are not covered. Research centres inside a university can count as separate institutions. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (December 2026). Each person is counted once, with their main institution. That gives 239 co-authors from 105 institutions (92 universities and colleges, plus 13 research centres, agencies and companies) in 82 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
 :::
 
 ```{=html}
@@ -120,8 +120,6 @@ document.addEventListener("DOMContentLoaded", () => {
   document.getElementById("f-topics").innerHTML = topicNames
     .map((t, i) => box("to" + i, t, count((el) => topicsOf(el).includes(t)))).join("");
 
-  let coauthors = null;
-  fetch("pubstats.json").then((r) => r.json()).then((d) => { coauthors = d.coauthors; apply(); }).catch(() => {});
 
   const checked = (id) => Array.from(document.querySelectorAll(`#${id} input:checked`)).map((c) => c.value);
 
@@ -148,8 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
       [n("Proceedings"), "proceedings papers"],
     ];
     if (!filtered) {
-      if (coauthors) stats.push([coauthors, "co-authors"]);
-      stats.push([140, "co-author institutions"], [33, "co-author countries"]);
+      stats.push([239, "co-authors"], [105, "co-author institutions"], [31, "co-author countries"]);
     }
     document.getElementById("pub-stats").innerHTML = stats
       .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");

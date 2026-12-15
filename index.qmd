@@ -36,7 +36,7 @@ listing:
 
 I am a Professor of Statistics and Data Science at the [Federal University of Bahia](https://www.ufba.br) (UFBA) in Salvador, Brazil, and Director of the Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br)).
 
-My research covers time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance. It has produced more than 150 journal articles, written with 269 co-authors from about 140 institutions in 33 countries. I have given more than 200 invited and keynote talks and seminars.
+My research covers time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance. It has produced more than 150 journal articles, written with 239 co-authors from 105 institutions in 31 countries. I have given more than 200 invited and keynote talks and seminars.
 
 I received my PhD in Statistics from [Nova University of Lisbon](https://www.unl.pt) (2012) and my Habilitation in Mathematics, in Statistics and Stochastic Processes, from the [University of Lisbon](https://www.ulisboa.pt) (2019).
 
