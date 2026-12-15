@@ -6,7 +6,7 @@ listing:
   contents: news/news.yml
   template: news/news.ejs
   sort: "date desc"
-  max-items: 8
+  max-items: 10
   date-format: "MMM YYYY"
   sort-ui: false
   filter-ui: false
@@ -32,7 +32,10 @@ listing:
 - Past-President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS)
 - Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI)
 - Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)
-- Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ) and [*Biometrical Letters*](https://reference-global.com/journal/BILE)
+- Council Member, [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (RBras), 2025–2029
+- Country Representative (Chair of Brazil), [Society of Algorithmic Intelligence](https://www.soc-ai.org) (SoAI)
+- Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ) and [*Biometrical Letters*](https://reference-global.com/journal/BILE); Managing Editor, [*Statistics, Optimization and Information Computing*](http://www.iapress.org/index.php/soic)
+- Vice-Coordinator, Specialization in Data Science and Artificial Intelligence, Federal University of Bahia
 - Extraordinary Professor, [University of Pretoria](https://www.up.ac.za), South Africa (2025–2028)
 - CNPq Research Productivity Fellow (PQ-B)
 :::

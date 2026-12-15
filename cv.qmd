@@ -22,6 +22,7 @@ title: "Curriculum vitae"
 
 <dl class="timeline">
 <dt>2013–</dt><dd>Professor, Department of Statistics, [Federal University of Bahia](https://www.ufba.br), Brazil</dd>
+<dt>2020–</dt><dd>Director, [Statistical Learning Laboratory (SaLLy)](https://sally.ufba.br), Federal University of Bahia, Brazil</dd>
 <dt>2025–2028</dt><dd>Extraordinary Professor, [University of Pretoria](https://www.up.ac.za), South Africa</dd>
 <dt>2026</dt><dd>Adjunct Professor, [Universitas Airlangga](https://unair.ac.id), Indonesia</dd>
 <dt>Sep–Nov 2026</dt><dd>Visiting Professor, [Institute for Mathematical Sciences](https://ims.nus.edu.sg), [National University of Singapore](https://nus.edu.sg), Singapore</dd>
