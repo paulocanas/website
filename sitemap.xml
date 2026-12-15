@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.paulocanas.org/cv.html</loc>
-    <lastmod>2026-12-15T15:37:46.412Z</lastmod>
-  </url>
-  <url>
     <loc>https://www.paulocanas.org/news/index.html</loc>
-    <lastmod>2026-12-15T15:37:46.416Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/index.html</loc>
-    <lastmod>2026-12-15T15:37:46.416Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/awards.html</loc>
-    <lastmod>2026-12-15T15:37:46.412Z</lastmod>
+    <lastmod>2026-12-15T15:49:34.275Z</lastmod>
   </url>
   <url>
     <loc>https://www.paulocanas.org/publications/index.html</loc>
-    <lastmod>2026-12-15T15:37:46.417Z</lastmod>
+    <lastmod>2026-12-15T15:49:34.276Z</lastmod>
   </url>
   <url>
-    <loc>https://www.paulocanas.org/research.html</loc>
-    <lastmod>2026-12-15T15:37:46.417Z</lastmod>
+    <loc>https://www.paulocanas.org/index.html</loc>
+    <lastmod>2026-12-15T15:49:34.275Z</lastmod>
   </url>
   <url>
     <loc>https://www.paulocanas.org/service.html</loc>
-    <lastmod>2026-12-15T15:37:46.417Z</lastmod>
+    <lastmod>2026-12-15T15:49:34.276Z</lastmod>
   </url>
   <url>
-    <loc>https://www.paulocanas.org/teaching.html</loc>
-    <lastmod>2026-12-15T15:37:46.418Z</lastmod>
+    <loc>https://www.paulocanas.org/research.html</loc>
+    <lastmod>2026-12-15T15:49:34.276Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/cv.html</loc>
+    <lastmod>2026-12-15T15:49:34.271Z</lastmod>
   </url>
   <url>
     <loc>https://www.paulocanas.org/talks.html</loc>
-    <lastmod>2026-12-15T15:37:46.418Z</lastmod>
+    <lastmod>2026-12-15T15:49:34.276Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/teaching.html</loc>
+    <lastmod>2026-12-15T15:49:34.276Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/awards.html</loc>
+    <lastmod>2026-12-15T15:49:34.271Z</lastmod>
   </url>
 </urlset>
