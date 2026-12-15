@@ -36,6 +36,12 @@ document.addEventListener("DOMContentLoaded", () => {
 </script>
 ```
 
+### Past conferences
+
+The 194 conferences where I have given invited, contributed or poster presentations, from 2004 to today. Click a year to open it.
+
+{{< include _past-conferences.md >}}
+
 ### Where I have given invited talks, seminars and courses
 
 Countries are shaded by the number of invited talks, seminars and courses given there. Hover over or tap a country for the breakdown.
