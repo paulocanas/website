@@ -61,7 +61,7 @@
   "name": "International Conference on Business Analytics and Information Technology",
   "date": "August 15–16",
   "place": "Changsha, China",
-  "url": ""
+  "url": "https://www.iceitsaconference.net/BAIT/2026/index.asp"
  },
  {
   "year": 2026,
@@ -69,7 +69,7 @@
   "name": "International Conference on Smart Data, Intelligence, and Analytics",
   "date": "August 6–7",
   "place": "Surakarta, Indonesia",
-  "url": ""
+  "url": "https://icosdia.uns.ac.id"
  },
  {
   "year": 2026,
@@ -77,7 +77,7 @@
   "name": "International Conference on Communication Technology and Enterprise Management",
   "date": "June 12–14",
   "place": "Changsha, China",
-  "url": ""
+  "url": "https://www.icctem.com/index.asp"
  },
  {
   "year": 2026,
@@ -102,6 +102,30 @@
   "date": "June 29–July 1",
   "place": "Trento, Italy",
   "url": "https://datascience.maths.unitn.it/dssv2026/"
+ },
+ {
+  "year": 2026,
+  "short": null,
+  "name": "X Encontro Baiano de Estatística (EBEST)",
+  "date": "June 8–10",
+  "place": "Salvador, Brazil",
+  "url": "https://ebest.sei.ba.gov.br/2026/index.php"
+ },
+ {
+  "year": 2026,
+  "short": null,
+  "name": "Latin America Conference on Statistical Computing (LACSC) 2026",
+  "date": "December 7–11",
+  "place": "Mexico City, Mexico",
+  "url": "https://www.amestad.mx/lacsc-ties-envibayes-envrasa-2026"
+ },
+ {
+  "year": 2026,
+  "short": null,
+  "name": "13th Conference of the IASC-ARS",
+  "date": "December 10–12",
+  "place": "Chiang Mai, Thailand",
+  "url": "https://iasc-ars2026.icdi.cmu.ac.th/"
  },
  {
   "year": 2025,
@@ -133,7 +157,7 @@
   "name": "XVII Encontro Mineiro de Estatística",
   "date": "October 22–25",
   "place": "Lavras, Brazil",
-  "url": ""
+  "url": "https://eventos.ufla.br/mgest"
  },
  {
   "year": 2025,
@@ -141,7 +165,7 @@
   "name": "XX Encontro de Economia Baiana",
   "date": "October 16–17",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "https://eeb.sei.ba.gov.br/2025/index.php"
  },
  {
   "year": 2025,
@@ -165,7 +189,7 @@
   "name": "8th Brazilian Conference on Statistical Modeling in Insurance and Finances, Maresias",
   "date": "September 28–October 3",
   "place": "São Sebastião, Brazil",
-  "url": ""
+  "url": "https://sites.google.com/usp.br/8thbcsmif/"
  },
  {
   "year": 2025,
@@ -173,7 +197,7 @@
   "name": "Workshop on Dependence Analysis, State University of São Paulo",
   "date": "September 26–27",
   "place": "Campinas, Brazil",
-  "url": ""
+  "url": "https://sites.google.com/usp.br/wda-unicamp/?pli=1"
  },
  {
   "year": 2025,
@@ -213,7 +237,7 @@
   "name": "69th Annual Meeting of RBras and the 21st SEAGRO",
   "date": "August 04–08",
   "place": "Vitória, Brazil",
-  "url": ""
+  "url": "https://69rbras21seagro.com.br/"
  },
  {
   "year": 2024,
@@ -221,7 +245,7 @@
   "name": "3rd International Workshop-Conference on Statistical Modelling & Software Application, Caraga State University-Cabadbaran",
   "date": "December 20–21",
   "place": "Cabadbaran City, Philippines",
-  "url": ""
+  "url": "https://sites.google.com/carsu.edu.ph/parssu2024/schedule-of-activities?fbclid=IwZXh0bgNhZW0CMTAAAR20l_Qc62KWtv-dqiWmNZmFtPN-J5rfPj_zGROnQX4QGjq-XM5F26Ny-Vs_aem_RDai-uRwFEYik1NyZfsj-g"
  },
  {
   "year": 2024,
@@ -245,7 +269,7 @@
   "name": "International Conference: Harnessing the Potential of Data Science and Artificial Intelligence for Sustainable Development, AIMS Cameroon",
   "date": "November 23–28",
   "place": "Limbe, Cameroon",
-  "url": ""
+  "url": "https://aims-cameroon.org/event/harnessing-the-potential-of-data-science-and-artificial-intelligence-for-sustainable-development/"
  },
  {
   "year": 2024,
@@ -253,7 +277,7 @@
   "name": "18th Annual Convention Mathematical Society of the Philippines (Regions 10, 12, and BARMM), Bukidnon State University",
   "date": "October 28–30",
   "place": "Malaybalay City, Philippines",
-  "url": ""
+  "url": "https://sites.google.com/g.msuiit.edu.ph/18thmsp1012barmm/home"
  },
  {
   "year": 2024,
@@ -272,12 +296,60 @@
   "url": ""
  },
  {
+  "year": 2024,
+  "short": null,
+  "name": "68ª Reunião Anual da Região Brasileira da Sociedade Internacional de Biometria (RBras)",
+  "date": "May 29–31",
+  "place": "Piracicaba, Brazil",
+  "url": "https://68rbras.com.br/"
+ },
+ {
+  "year": 2024,
+  "short": null,
+  "name": "7th International Conference on Mathematics and Statistics (ICoMS 2024)",
+  "date": "June 23–25",
+  "place": "Amarante, Portugal",
+  "url": "http://icoms.org/com.html"
+ },
+ {
+  "year": 2024,
+  "short": null,
+  "name": "8th Latin American Conference on Statistical Computing (LACSC 2024)",
+  "date": "July 15–19",
+  "place": "San José, Costa Rica",
+  "url": "https://eventos.cimpa.ucr.ac.cr/index.php/LACSC/VIIILACSC"
+ },
+ {
+  "year": 2024,
+  "short": null,
+  "name": "Joint Statistical Meetings (JSM 2024)",
+  "date": "August 3–8",
+  "place": "Portland, Oregon, USA",
+  "url": "https://ww2.amstat.org/meetings/jsm/2024"
+ },
+ {
+  "year": 2024,
+  "short": null,
+  "name": "LIII International Biometrical Colloquium",
+  "date": "September 8–11",
+  "place": "Olsztyn, Poland",
+  "url": "https://kzmi.up.lublin.pl/ibc53/"
+ },
+ {
+  "year": 2024,
+  "short": null,
+  "name": "2nd SaLLy Day",
+  "date": "November 30",
+  "place": "Salvador, Brazil (online)",
+  "url": "https://sally.ufba.br/2ndSaLLyDay.html"
+ },
+ {
   "year": 2023,
   "short": "SCRI 2023",
   "name": "Statistical Computing And Robust Inference For High Dimensional Data",
   "date": "December 11–14",
   "place": "Taipei, Taiwan",
-  "url": ""
+  "url": "https://www3.stat.sinica.edu.tw/2023scri/index.html"
  },
  {
   "year": 2023,
@@ -293,7 +365,7 @@
   "name": "International Conference on Data Science",
   "date": "November 8–10",
   "place": "Santiago, Chile",
-  "url": ""
+  "url": "https://icds2023.cl/"
  },
  {
   "year": 2023,
@@ -309,7 +381,7 @@
   "name": "7th International Researchers, Statisticians, and Young Statisticians Congress",
   "date": "November 2–5",
   "place": "Istanbul, Turkey",
-  "url": ""
+  "url": "http://www.irsysc2023.yildiz.edu.tr/"
  },
  {
   "year": 2023,
@@ -317,7 +389,7 @@
   "name": "1st SaLLy Day, Federal University of Bahia",
   "date": "October 28",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "http://sally.ufba.br/1stSaLLyDay.html"
  },
  {
   "year": 2023,
@@ -325,7 +397,7 @@
   "name": "Third Event on Play with Real Data, Bu-Ali Sina University",
   "date": "October 6–23",
   "place": "Hamedan, Iran (online)",
-  "url": ""
+  "url": "https://agna-co.ir/en/playdata3/"
  },
  {
   "year": 2023,
@@ -341,7 +413,7 @@
   "name": "67th RBras and 20th SEAGRO",
   "date": "July 24–28",
   "place": "Londrina, Brazil",
-  "url": ""
+  "url": "https://67rbras20seagro.com.br/"
  },
  {
   "year": 2023,
@@ -365,7 +437,7 @@
   "name": "2023 conference of the International Society for Business and Industrial Statistics, Brock University",
   "date": "July 13–14",
   "place": "St. Catharines, Canada",
-  "url": ""
+  "url": "https://brocku.ca/mathematics-science/isbis-2023"
  },
  {
   "year": 2023,
@@ -384,12 +456,52 @@
   "url": ""
  },
  {
+  "year": 2023,
+  "short": null,
+  "name": "Second Event on Play with Real Data",
+  "date": "March 1–13",
+  "place": "Hamedan, Iran",
+  "url": "https://agna-co.ir/en/playdata2/"
+ },
+ {
+  "year": 2023,
+  "short": null,
+  "name": "XIX Conferencia Española de Biometría y VIII Encuentro Iberoamericano de Biometría (CEB-EIB 2023)",
+  "date": "June",
+  "place": "Vigo, Spain",
+  "url": "http://cebeib2023.webs2.uvigo.es/"
+ },
+ {
+  "year": 2023,
+  "short": null,
+  "name": "6th International Conference on Mathematics and Statistics (ICoMS 2023)",
+  "date": "July 14–16",
+  "place": "Leipzig, Germany",
+  "url": "http://www.icoms.org/"
+ },
+ {
+  "year": 2023,
+  "short": null,
+  "name": "International Conference on Data Science and Informatics (ICDSI)",
+  "date": "August 12–13",
+  "place": "Bhubaneswar, India",
+  "url": "https://iimt.ac.in/ICDSI/index.php"
+ },
+ {
+  "year": 2023,
+  "short": null,
+  "name": "Online International Symposium on Graduate Research in Data Science & Technology",
+  "date": "November 30–December 1",
+  "place": "İzmir, Turkey",
+  "url": "https://www.deuisgr23.org/datascience"
+ },
+ {
   "year": 2022,
   "short": "ICDSBA 2022",
   "name": "The 6th International Conference on Data Science and Business Analytics",
   "date": "December 17",
   "place": "(online)",
-  "url": ""
+  "url": "http://www.icdsbaconference.com/2022/menu/home"
  },
  {
   "year": 2022,
@@ -405,7 +517,7 @@
   "name": "6th International Conference on Mathematics and Mathematics Education, Universitas Negeri Padang",
   "date": "September 3",
   "place": "Sumatera Barat, Indonesia",
-  "url": ""
+  "url": "http://icm2e.fmipa.unp.ac.id/icm2e2022"
  },
  {
   "year": 2022,
@@ -469,7 +581,7 @@
   "name": "VIII Encontro Baiano de Estatística",
   "date": "October 25–27",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "https://ebest.sei.ba.gov.br/"
  },
  {
   "year": 2022,
@@ -480,12 +592,28 @@
   "url": ""
  },
  {
+  "year": 2022,
+  "short": null,
+  "name": "66ª Reunião Anual da Região Brasileira da Sociedade Internacional de Biometria (RBras)",
+  "date": "November 16–18",
+  "place": "Florianópolis, Brazil",
+  "url": "https://rbras2022.com.br/"
+ },
+ {
+  "year": 2022,
+  "short": null,
+  "name": "International Symposium in Graduate Researchers on Data Science",
+  "date": "December 2–3",
+  "place": "Izmir, Turkey",
+  "url": "https://www.deuisgr22.org/datascience"
+ },
+ {
   "year": 2021,
   "short": null,
   "name": "XXV Congress of the Portuguese Statistical Society",
   "date": "October 13–16",
   "place": "Évora, Portugal (online)",
-  "url": ""
+  "url": "http://www.spe2021.uevora.pt/en/inicio-english/"
  },
  {
   "year": 2021,
@@ -493,7 +621,7 @@
   "name": "XXIX Semana do IME/UFG e a VI Seminário de Pesquisa e Pós-Graduação do IME/UFG",
   "date": "October 5–8",
   "place": "Goiás, Brazil (online)",
-  "url": ""
+  "url": "http://eventos.ufg.br/SIEC/portalproec/sites/gerar_site.php?ID_SITE=17562"
  },
  {
   "year": 2021,
@@ -501,7 +629,7 @@
   "name": "3º Encontro Paraibano de Estatística",
   "date": "September 27–October 1",
   "place": "Paraíba, Brazil (online)",
-  "url": ""
+  "url": "https://hotsite.blueticket.com.br/3-epbest/103"
  },
  {
   "year": 2021,
@@ -509,7 +637,7 @@
   "name": "63rd World Statistics Congress of the International Statistical Institute",
   "date": "July 15",
   "place": "The Netherlands (online)",
-  "url": ""
+  "url": "https://www.isi2021.org/"
  },
  {
   "year": 2021,
@@ -526,6 +654,30 @@
   "date": "April 19–21",
   "place": "Mexico City, Mexico",
   "url": "https://www.statisticsviews.com/events/5th-latin-american-conference-on-statistical-computing/"
+ },
+ {
+  "year": 2021,
+  "short": null,
+  "name": "4th International Conference on Mathematics and Statistics (ICoMS 2021)",
+  "date": "June 24–26",
+  "place": "Paris, France (online)",
+  "url": "http://www.icoms.org/"
+ },
+ {
+  "year": 2021,
+  "short": null,
+  "name": "65ª RBras e 19º SEAGRO",
+  "date": "September 10–11",
+  "place": "Piracicaba, Brazil (online)",
+  "url": "http://www.lce.esalq.usp.br/rbras65/"
+ },
+ {
+  "year": 2021,
+  "short": null,
+  "name": "Workshop “Advances in Statistical Methods”",
+  "date": "November 25–26",
+  "place": "Santiago de Cali, Colombia (online)",
+  "url": "http://eventos.sce.org.co/"
  },
  {
   "year": 2020,
@@ -549,7 +701,7 @@
   "name": "VII Encontro Baiano de Estatística (VII EBest), Universidade Federal da Bahia",
   "date": "October 18–25",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "https://doity.com.br/ebest2020"
  },
  {
   "year": 2020,
@@ -557,7 +709,7 @@
   "name": "4th International Conference on Mathematical Modelling, Universidad Tecnológica de la Mixteca Huajuapan de León",
   "date": "October 08–09",
   "place": "Oaxaca, Mexico",
-  "url": ""
+  "url": "http://www.utm.mx/cimm/2020/index.html"
  },
  {
   "year": 2020,
@@ -565,7 +717,7 @@
   "name": "International Symposium of Forecasting",
   "date": "October 26–28",
   "place": "Rio de Janeiro, Brazil (online)",
-  "url": ""
+  "url": "https://isf.forecasters.org/"
  },
  {
   "year": 2020,
@@ -573,7 +725,39 @@
   "name": "UConn Sports Analytics Symposium",
   "date": "October 10",
   "place": "(online)",
-  "url": ""
+  "url": "https://statds.org/events/ucsas2020/"
+ },
+ {
+  "year": 2020,
+  "short": null,
+  "name": "International Conference on Advances in Physical, Chemical & Mathematical Sciences (ICA-PCM-2020)",
+  "date": "February 13–16",
+  "place": "Nagpur, India",
+  "url": "http://www.icapcm2020.org/Default.aspx"
+ },
+ {
+  "year": 2020,
+  "short": null,
+  "name": "3rd International Conference on Mathematics and Statistics (ICoMS 2020)",
+  "date": "June 18–20",
+  "place": "Moscow, Russia (online)",
+  "url": "https://dl.acm.org/doi/proceedings/10.1145/3409915"
+ },
+ {
+  "year": 2020,
+  "short": null,
+  "name": "30th International Biometric Conference",
+  "date": "July 5–10",
+  "place": "Seoul, South Korea (online)",
+  "url": "https://ibc2020.org/"
+ },
+ {
+  "year": 2020,
+  "short": null,
+  "name": "First Event on Play with Real Data",
+  "date": "December 31",
+  "place": "Hamedan, Iran",
+  "url": "http://sdat.ir/en/playdata"
  },
  {
   "year": 2019,
@@ -589,7 +773,7 @@
   "name": "VIII Fórum Baiano de Economia Aplicada",
   "date": "November 12–13",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "http://forumbaiano.sei.ba.gov.br/"
  },
  {
   "year": 2019,
@@ -605,7 +789,7 @@
   "name": "Data Science, Statistic and Visualization",
   "date": "August 13–15",
   "place": "Kyoto, Japan",
-  "url": ""
+  "url": "http://iasc-isi.org/dssv2019/"
  },
  {
   "year": 2019,
@@ -613,7 +797,7 @@
   "name": "64th RBras and 18th SEAGRO",
   "date": "July 29–August 2",
   "place": "Cuiabá, Brazil",
-  "url": ""
+  "url": "http://www.rbras64.com.br/"
  },
  {
   "year": 2019,
@@ -621,7 +805,7 @@
   "name": "Escuela Métodos Matemáticos en Biología y Medicina",
   "date": "July 22–26",
   "place": "Bogota, Colombia",
-  "url": ""
+  "url": "https://biomatematicadotblog.wordpress.com/2019/03/08/informcion/"
  },
  {
   "year": 2019,
@@ -629,7 +813,7 @@
   "name": "Congresso de Estatística",
   "date": "June 8",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "https://www.cone2019.com.br/programacao"
  },
  {
   "year": 2019,
@@ -653,7 +837,7 @@
   "name": "Workshop em Data Science, UFLA",
   "date": "March 13–15",
   "place": "Lavras, Brazil",
-  "url": ""
+  "url": "http://www.des.ufla.br/eventos/programa-de-verao-2019/worshop-bayer"
  },
  {
   "year": 2019,
@@ -669,7 +853,39 @@
   "name": "7th Channel Network Conference",
   "date": "July 10–12",
   "place": "Rothamsted, UK",
-  "url": ""
+  "url": "https://biometricsociety.org.uk/events/cnc2019"
+ },
+ {
+  "year": 2019,
+  "short": null,
+  "name": "2nd LARS-IASC School on Computational Statistics and Data Science",
+  "date": "May 26–27",
+  "place": "Guayaquil, Ecuador",
+  "url": "https://icors-lacsc-2019.com/lars-iasc-school/"
+ },
+ {
+  "year": 2019,
+  "short": null,
+  "name": "2nd International Conference on Mathematics and Statistics (ICoMS 2019)",
+  "date": "July 8–10",
+  "place": "Prague, Czech Republic",
+  "url": "http://www.icoms.org/index.html"
+ },
+ {
+  "year": 2019,
+  "short": null,
+  "name": "2019 ISI Young Statisticians Workshop (YS-ISI2019)",
+  "date": "August 18",
+  "place": "Kuala Lumpur, Malaysia",
+  "url": "http://www.ys-isi.org/index.php/ys-isi2019"
+ },
+ {
+  "year": 2019,
+  "short": null,
+  "name": "y-BIS 2019",
+  "date": "September 25–28",
+  "place": "Istanbul, Turkey",
+  "url": "http://ybis2019.msgsu.edu.tr/"
  },
  {
   "year": 2018,
@@ -677,7 +893,7 @@
   "name": "VI Encontro Baiano de Estatística",
   "date": "October 25–27",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "http://www.led.ufba.br/ebest/"
  },
  {
   "year": 2018,
@@ -685,7 +901,7 @@
   "name": "23º Simpósio Nacional de Probabilidade e Estatística",
   "date": "September 24–28",
   "place": "São Pedro, Brazil",
-  "url": ""
+  "url": "http://www.sinape2018.com.br/"
  },
  {
   "year": 2018,
@@ -709,7 +925,7 @@
   "name": "International Symposium on Business and Industrial Statistics",
   "date": "July 4–6",
   "place": "Piraeus, Greece",
-  "url": ""
+  "url": "http://conf.sta.unipi.gr/"
  },
  {
   "year": 2018,
@@ -717,7 +933,7 @@
   "name": "63th Annual Conference of the Brazilian Region of the International Biometric Society",
   "date": "May 23–25",
   "place": "Curitiba, Brazil",
-  "url": ""
+  "url": "http://rbras.org.br/rbras63"
  },
  {
   "year": 2018,
@@ -736,12 +952,44 @@
   "url": "https://www.crm.cat/xxix-international-biometric-conference/"
  },
  {
+  "year": 2018,
+  "short": null,
+  "name": "4th International Researchers, Statisticians and Young Statisticians Congress (IRSYSC 2018)",
+  "date": "April 28–30",
+  "place": "Izmir, Turkey",
+  "url": "http://www.irsysc2018.com/"
+ },
+ {
+  "year": 2018,
+  "short": null,
+  "name": "XLVIII International Biometrical Colloquium",
+  "date": "September 9–13",
+  "place": "Szamotuły, Poland",
+  "url": "http://www1.up.poznan.pl/cb48/en/home-2/"
+ },
+ {
+  "year": 2018,
+  "short": null,
+  "name": "XLVIII Seminar of Applied Mathematics",
+  "date": "September 9–11",
+  "place": "Boguszów-Gorce, Poland",
+  "url": "http://sam.upwr.edu.pl/en/"
+ },
+ {
+  "year": 2018,
+  "short": null,
+  "name": "1st LARS-IASC School on Computational Statistics and Data Science",
+  "date": "November 15–17",
+  "place": "Salvador, Brazil",
+  "url": ""
+ },
+ {
   "year": 2017,
   "short": "MIPIS 2017",
   "name": "Workshop on Modern Methods in Insurance Pricing and Industrial Statistics",
   "date": "September 3–5",
   "place": "Hamedan, Iran",
-  "url": ""
+  "url": "http://thiele.au.dk/events/conferences/2017/modernmethods/"
  },
  {
   "year": 2017,
@@ -749,7 +997,7 @@
   "name": "62nd Annual Conference of the Brazilian Region of the International Biometric Society",
   "date": "July 24–28",
   "place": "Lavras, Brazil",
-  "url": ""
+  "url": "http://www.rbras.org.br/rbras62/"
  },
  {
   "year": 2017,
@@ -765,7 +1013,7 @@
   "name": "ISI Young Statisticians Workshop",
   "date": "July 16",
   "place": "Marrakech, Morocco",
-  "url": ""
+  "url": "http://www.ys-isi.org/index.php/ys-isi2017"
  },
  {
   "year": 2017,
@@ -781,7 +1029,7 @@
   "name": "Methods Festival 2017",
   "date": "May 30–31",
   "place": "Jyväskylä, Finland",
-  "url": ""
+  "url": "https://www.jyu.fi/edupsy/fi/tutkimus/ihme/metodifestivaali-2017/en"
  },
  {
   "year": 2017,
@@ -789,7 +1037,7 @@
   "name": "XV Escola de Modelos de Regressão (Brazilian School of Regression Models)",
   "date": "March 26–29",
   "place": "Goiania, Brazil",
-  "url": ""
+  "url": "http://www.redeabe.org.br/emr2017/"
  },
  {
   "year": 2017,
@@ -805,7 +1053,7 @@
   "name": "20th International Technology Conference",
   "date": "October 17–19",
   "place": "Tampere, Finland",
-  "url": ""
+  "url": "https://web.archive.org/web/2016/http://www.mindtrek.org/2016/"
  },
  {
   "year": 2016,
@@ -813,7 +1061,7 @@
   "name": "22nd Simpósio Nacional de Probabilidade e Estatística",
   "date": "July 25–29",
   "place": "Porto Alegre, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2016/http://www.redeabe.org.br/novosinape2016/"
  },
  {
   "year": 2016,
@@ -821,7 +1069,7 @@
   "name": "1st Latin American Conference on Statistical Computing",
   "date": "July 22–24",
   "place": "Gramado, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2016/http://www.redeabe.org.br/lacsc2016/"
  },
  {
   "year": 2016,
@@ -837,7 +1085,7 @@
   "name": "61st RBras 2016",
   "date": "May 23–25",
   "place": "Salvador, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2016/http://www.rbras2016.org/"
  },
  {
   "year": 2016,
@@ -846,6 +1094,22 @@
   "date": "August 22–26",
   "place": "Oviedo, Spain",
   "url": "https://web.archive.org/web/20170421193121/http://www.compstat2016.org/index.php"
+ },
+ {
+  "year": 2016,
+  "short": null,
+  "name": "Statistics Day Helsinki",
+  "date": "February 2",
+  "place": "Helsinki, Finland",
+  "url": "https://statsday.wordpress.com/"
+ },
+ {
+  "year": 2016,
+  "short": null,
+  "name": "I Workshop de Bioestatística",
+  "date": "December 7–9",
+  "place": "Maringá, Brazil",
+  "url": "https://web.archive.org/web/2016/http://eventos.idvn.com.br/workshopbioestatistica"
  },
  {
   "year": 2015,
@@ -861,7 +1125,7 @@
   "name": "Semana de Estatística 2015, Federal University of Rio Grande do Norte",
   "date": "October 20–23",
   "place": "Natal, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2015/http://www.estatistica.ccet.ufrn.br/wordpress/?page_id=240"
  },
  {
   "year": 2015,
@@ -885,7 +1149,7 @@
   "name": "XVI School of Time Series and Econometrics",
   "date": "August 5–7",
   "place": "Campos do Jordão, Brazil",
-  "url": ""
+  "url": "http://www.ime.usp.br/~abe/este2015/"
  },
  {
   "year": 2015,
@@ -893,7 +1157,7 @@
   "name": "Joint Meeting IASC-ABE Satellite Conference of the 60th ISI WSC",
   "date": "August 1–4",
   "place": "Búzios, Brazil",
-  "url": ""
+  "url": "http://www.ime.usp.br/~abe/iasc2015/"
  },
  {
   "year": 2015,
@@ -909,15 +1173,23 @@
   "name": "60th Annual Conference of the Brazilian Region of the International Biometrical Society",
   "date": "July 20–24",
   "place": "Presidente Prudente, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2015/http://sigeve.ead.unesp.br/paginas/din.php?p=38"
  },
  {
   "year": 2015,
   "short": null,
   "name": "ENAR 2015",
-  "date": "",
+  "date": "March 15–18",
   "place": "Miami, USA",
   "url": "https://www.enar.org/meetings/spring2015/"
+ },
+ {
+  "year": 2015,
+  "short": null,
+  "name": "ISBIS Satellite Conference 2015",
+  "date": "July 22–24",
+  "place": "Campinas, Brazil",
+  "url": "http://www.ime.unicamp.br/~veronica/ISBIS2015/"
  },
  {
   "year": 2014,
@@ -939,7 +1211,7 @@
   "year": 2014,
   "short": null,
   "name": "LINSTAT 2014",
-  "date": "",
+  "date": "August 24–28",
   "place": "Linköping, Sweden",
   "url": "https://conferences.mai.liu.se/LinStat2014/"
  },
@@ -947,15 +1219,15 @@
   "year": 2014,
   "short": null,
   "name": "21st International Conference on Computational Statistics",
-  "date": "",
+  "date": "August 19–22",
   "place": "Geneva, Switzerland",
-  "url": ""
+  "url": "https://web.archive.org/web/2014/http://compstat2014.org/"
  },
  {
   "year": 2014,
   "short": null,
   "name": "Joint Statistical Meetings 2014",
-  "date": "",
+  "date": "August 2–7",
   "place": "Boston, USA",
   "url": "https://ww2.amstat.org/meetings/jsm/2014/"
  },
@@ -971,9 +1243,9 @@
   "year": 2014,
   "short": null,
   "name": "XXVII International Biometric Conference",
-  "date": "",
+  "date": "July 6–11",
   "place": "Florence, Italy",
-  "url": ""
+  "url": "https://web.archive.org/web/2014/http://www.ibs-italy.info/index.php?option=com_content&view=article&id=50&Itemid=115"
  },
  {
   "year": 2014,
@@ -1021,7 +1293,7 @@
   "name": "y-BIS 2013",
   "date": "September 19–21",
   "place": "Istanbul, Turkey",
-  "url": ""
+  "url": "https://web.archive.org/web/2013/http://ybis13.msgsu.edu.tr/"
  },
  {
   "year": 2013,
@@ -1029,7 +1301,7 @@
   "name": "Mat Triad 2013",
   "date": "September 16–20",
   "place": "Herceg Novi, Montenegro",
-  "url": ""
+  "url": "https://web.archive.org/web/2013/http://mattriad2013.pmf.uns.ac.rs/index.php"
  },
  {
   "year": 2013,
@@ -1045,7 +1317,15 @@
   "name": "Joint Meeting of the IASC Satellite Conference for the 59th ISI WSC and the 8th Conference of the Asian Regional Section of the IASC",
   "date": "August 22–23",
   "place": "Seoul, South Korea",
-  "url": ""
+  "url": "https://web.archive.org/web/2013/http://hbutton.com/IASC/index.html"
+ },
+ {
+  "year": 2013,
+  "short": null,
+  "name": "58ª Reunião Anual da RBras e 15° SEAGRO",
+  "date": "July 22–26",
+  "place": "Campina Grande, Brazil",
+  "url": "https://web.archive.org/web/2013/http://www.rbras.org.br/%7Erbras58/"
  },
  {
   "year": 2012,
@@ -1053,7 +1333,7 @@
   "name": "Joint Meeting of the Young Business and Industrial Statisticians (y-BIS) and Young Portuguese Statisticians (jSPE)",
   "date": "July 23–26",
   "place": "Caparica, Portugal",
-  "url": ""
+  "url": "https://web.archive.org/web/2012/http://www.ybis-jspe.com/"
  },
  {
   "year": 2012,
@@ -1066,10 +1346,10 @@
  {
   "year": 2012,
   "short": null,
-  "name": "5th Workshop on Statistics, Mathematics, and Computation: Methods and Applications and Third Portuguese-Polish Workshop on Biometry",
+  "name": "6th Workshop on Statistics, Mathematics, and Computation and 3rd Portuguese-Polish Workshop on Biometry",
   "date": "July 3–4",
   "place": "Covilhã, Portugal",
-  "url": ""
+  "url": "https://sites.google.com/site/6wsmc2012/"
  },
  {
   "year": 2012,
@@ -1077,23 +1357,23 @@
   "name": "International Symposium on Business and Industrial Statistics",
   "date": "June 17–21",
   "place": "Bangkok, Thailand",
-  "url": ""
+  "url": "https://web.archive.org/web/2012/http://isbis2012-thailand.org/"
  },
  {
   "year": 2012,
   "short": null,
   "name": "XX conference of the Portuguese Statistical Society",
-  "date": "",
+  "date": "September 26–29",
   "place": "Porto, Portugal",
-  "url": ""
+  "url": "https://web.archive.org/web/2012/http://www.porto.ucp.pt/spe2012/"
  },
  {
   "year": 2012,
   "short": "RBras",
   "name": "57ª Reunião Anual da Região Brasileira da Sociedade Internacional de Biometria",
-  "date": "",
+  "date": "May 5–9",
   "place": "Piracicaba, Brazil",
-  "url": ""
+  "url": "https://web.archive.org/web/2012/http://www.rbras.org.br/%7Erbras57/"
  },
  {
   "year": 2011,
@@ -1107,9 +1387,9 @@
   "year": 2011,
   "short": null,
   "name": "XIX conference of the Portuguese Statistical Society",
-  "date": "",
+  "date": "September 28–October 1",
   "place": "Nazaré, Portugal",
-  "url": ""
+  "url": "https://web.archive.org/web/2011/http://www.spe2011.ipleiria.pt/"
  },
  {
   "year": 2011,
@@ -1123,7 +1403,7 @@
   "year": 2011,
   "short": "ISI",
   "name": "58th World Statistics Congress of the International Statistical Institute",
-  "date": "",
+  "date": "August 21–26",
   "place": "Dublin, Ireland",
   "url": "https://2011.isiproceedings.org/"
  },
@@ -1131,33 +1411,49 @@
   "year": 2011,
   "short": null,
   "name": "2011 Joint Statistical Meetings",
-  "date": "",
-  "place": "Florida, USA",
+  "date": "July 30–August 4",
+  "place": "Miami, USA",
   "url": "https://ww2.amstat.org/meetings/jsm/2011/"
  },
  {
   "year": 2011,
   "short": null,
   "name": "Mat Triad 2011",
-  "date": "",
+  "date": "July 12–16",
   "place": "Tomar, Portugal",
-  "url": ""
+  "url": "https://web.archive.org/web/2011/http://www.mattriad2011.ipt.pt/"
  },
  {
   "year": 2011,
   "short": "YSI 2011",
   "name": "2011 ISI Young Statisticians Meeting",
-  "date": "",
+  "date": "August 19–21",
   "place": "Dublin, Ireland",
-  "url": ""
+  "url": "https://web.archive.org/web/2011/http://www.scss.tcd.ie/conferences/YSI2011"
  },
  {
   "year": 2011,
   "short": null,
-  "name": "EREM 2011",
-  "date": "",
+  "name": "10th International Symposium on Electrokinetic Remediation (EREM 2011)",
+  "date": "July 17–20",
   "place": "Utrecht, The Netherlands",
-  "url": ""
+  "url": "https://web.archive.org/web/2011/http://www.geo.uu.nl/erem2011/"
+ },
+ {
+  "year": 2011,
+  "short": null,
+  "name": "11th annual meeting of the European Network for Business and Industrial Statistics (ENBIS)",
+  "date": "September 4–8",
+  "place": "Coimbra, Portugal",
+  "url": "https://web.archive.org/web/2011/http://www.enbis.org/events/current/96_ENBIS11_Coimbra"
+ },
+ {
+  "year": 2011,
+  "short": null,
+  "name": "17th European Young Statisticians Meeting",
+  "date": "September 5–9",
+  "place": "Lisbon, Portugal",
+  "url": "https://web.archive.org/web/2011/http://www.fct.unl.pt/17eysm"
  },
  {
   "year": 2010,

@@ -10,6 +10,17 @@ from collections import OrderedDict
 from html import escape as e
 
 
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def when(r):
+    """Sort key: year, then the month and day the event starts."""
+    words = (r.get("date") or "").split()
+    month = MONTHS.index(words[0]) + 1 if words and words[0] in MONTHS else 0
+    day = int(words[1].split("–")[0]) if len(words) > 1 and words[1].split("–")[0].isdigit() else 0
+    return (r["year"], month, day)
+
+
 def item(r):
     short = (r.get("short") or "").strip()
     name = r["name"].strip()
@@ -29,10 +40,10 @@ def past():
     today = date.today().isoformat()
     rows += [r for r in json.load(open("_data/upcoming_conferences.json")) if r.get("end", "9999") < today]
     by = OrderedDict()
-    for r in sorted(rows, key=lambda r: -r["year"]):
+    for r in sorted(rows, key=when, reverse=True):
         by.setdefault(r["year"], []).append(r)
     first, last = min(by), max(by)
-    out = [f"The {len(rows)} conferences where I have given invited, contributed or poster presentations, "
+    out = [f"The {len(rows)} conferences I have taken part in, "
            f"from {first} to {last}. Choose a year to see its list.", "",
            "```{=html}", '<div class="past-confs">', '<div class="pc-years" role="tablist">']
     for i, (y, v) in enumerate(by.items()):
