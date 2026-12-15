@@ -1,31 +1,6 @@
 ---
-title: "Paulo Canas Rodrigues"
-subtitle: "Professor of Statistics and Data Science · Federal University of Bahia, Brazil"
-image: images/paulo.jpg
-image-alt: "Photo of Paulo Canas Rodrigues"
-about:
-  template: trestles
-  image-width: 14em
-  image-shape: round
-  links:
-    - icon: mortarboard-fill
-      text: Google Scholar
-      href: https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en
-    - text: ORCID
-      href: https://orcid.org/0000-0002-1248-9910
-    - text: Lattes
-      href: http://lattes.cnpq.br/0029960374321970
-    - text: Scopus
-      href: https://www.scopus.com/authid/detail.uri?authorId=7102639673
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/paulocanas/
-    - icon: github
-      text: GitHub
-      href: https://github.com/paulocanas
-    - icon: file-earmark-pdf
-      text: CV (PDF)
-      href: files/CV_Paulo_Canas_Rodrigues.pdf
+pagetitle: "Paulo Canas Rodrigues"
+page-layout: full
 listing:
   id: recent-news
   contents: news/news.yml
@@ -37,13 +12,18 @@ listing:
   filter-ui: false
 ---
 
-I am a Professor of Statistics and Data Science at the [Federal University of Bahia](https://www.ufba.br) (UFBA) in Salvador, Brazil, and Director of the Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br)).
+::: {.home-grid}
 
-My research covers time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance. It has produced more than 150 journal articles, written with 240 co-authors from 105 institutions in 31 countries. I have given more than 200 invited and keynote talks and seminars.
+::: {.home-left}
 
-I received my PhD in Statistics from [Nova University of Lisbon](https://www.unl.pt) (2012) and my Habilitation (Doctor habilitatus) in Mathematics, in Statistics and Stochastic Processes, from the [University of Lisbon](https://www.ulisboa.pt) (2019).
-
-I have held leadership roles in several international societies. I was President of the [International Society for Business and Industrial Statistics](https://isbis.org) (2023–2025), President of the [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (2018–2022), a Council Member of the [Brazilian Statistical Association](https://www.redeabe.org.br) (2020–2024), founding Chair of the Latin American Regional Section of the IASC (2017–2019) and Chair of the ISI Special Interest Group on Data Science (2021–2023). I also co-founded the Latin American Conference on Statistical Computing (LACSC).
+```{=html}
+<div class="home-profile">
+<img src="images/paulo.jpg" alt="Photo of Paulo Canas Rodrigues" class="home-photo">
+<h1 class="home-name">Paulo Canas Rodrigues</h1>
+<p class="home-sub">Professor of Statistics and Data Science<br>Federal University of Bahia, Brazil</p>
+<div class="home-links"><a class="about-link" href="https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en"><i class="bi bi-mortarboard-fill"></i> Google Scholar</a><a class="about-link" href="https://orcid.org/0000-0002-1248-9910">ORCID</a><a class="about-link" href="http://lattes.cnpq.br/0029960374321970">Lattes</a><a class="about-link" href="https://www.scopus.com/authid/detail.uri?authorId=7102639673">Scopus</a><a class="about-link" href="https://www.linkedin.com/in/paulocanas/"><i class="bi bi-linkedin"></i> LinkedIn</a><a class="about-link" href="https://github.com/paulocanas"><i class="bi bi-github"></i> GitHub</a><a class="about-link" href="files/CV_Paulo_Canas_Rodrigues.pdf"><i class="bi bi-file-earmark-pdf"></i> CV (PDF)</a></div>
+</div>
+```
 
 ### Current roles
 
@@ -63,6 +43,18 @@ SaLLy is the research group I lead at UFBA. It is a hub for research, training a
 
 [Website: sally.ufba.br](https://www.sally.ufba.br){.btn .btn-outline-primary .btn-sm} [LinkedIn](https://www.linkedin.com/company/88682389/){.btn .btn-outline-primary .btn-sm} [Instagram](https://www.instagram.com/sally.laboratory/){.btn .btn-outline-primary .btn-sm}
 
+:::
+
+::: {.home-right}
+
+I am a Professor of Statistics and Data Science at the [Federal University of Bahia](https://www.ufba.br) (UFBA) in Salvador, Brazil, and Director of the Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br)).
+
+My research covers time series forecasting, statistical learning and artificial intelligence, with applications in the environment, energy, health, agriculture and finance. It has produced more than 150 journal articles, written with 240 co-authors from 105 institutions in 31 countries. I have given more than 200 invited and keynote talks and seminars.
+
+I received my PhD in Statistics from [Nova University of Lisbon](https://www.unl.pt) (2012) and my Habilitation (Doctor habilitatus) in Mathematics, in Statistics and Stochastic Processes, from the [University of Lisbon](https://www.ulisboa.pt) (2019).
+
+I have held leadership roles in several international societies. I was President of the [International Society for Business and Industrial Statistics](https://isbis.org) (2023–2025), President of the [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (2018–2022), a Council Member of the [Brazilian Statistical Association](https://www.redeabe.org.br) (2020–2024), founding Chair of the Latin American Regional Section of the IASC (2017–2019) and Chair of the ISI Special Interest Group on Data Science (2021–2023). I also co-founded the Latin American Conference on Statistical Computing (LACSC).
+
 ### Recent news
 
 ::: {#recent-news}
@@ -70,8 +62,12 @@ SaLLy is the research group I lead at UFBA. It is a hub for research, training a
 
 [All news →](news/index.qmd)
 
-### Visitors
+:::
+
+:::
 
 ```{=html}
-<p><a href="https://s11.flagcounter.com/more/k7G/" target="_blank" rel="noopener"><img src="https://s11.flagcounter.com/count2/k7G/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_50/viewers_1/labels_0/pageviews_1/flags_1/percent_0/" alt="Flag Counter" class="flag-counter"></a></p>
+<div class="home-visitors">
+<a href="https://s11.flagcounter.com/more/k7G/" target="_blank" rel="noopener"><img src="https://s11.flagcounter.com/count2/k7G/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_50/viewers_1/labels_0/pageviews_1/flags_1/percent_0/" alt="Flag Counter" class="flag-counter"></a>
+</div>
 ```
