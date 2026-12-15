@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: _site
-  pre-render: _scripts/bib2listing.py
+  pre-render:
+    - _scripts/bib2listing.py
+    - _scripts/conferences.py
   resources:
     - CNAME
     - files/
