@@ -5,6 +5,7 @@ writes _past-conferences.md and _upcoming-conferences.md (included by talks.qmd)
 Run from the project root: python3 _scripts/conferences.py
 """
 import json
+from datetime import date
 from collections import OrderedDict
 from html import escape as e
 
@@ -24,10 +25,16 @@ def item(r):
 
 def past():
     rows = json.load(open("_data/past_conferences.json"))
+    # Upcoming conferences move to the past list once they have ended.
+    today = date.today().isoformat()
+    rows += [r for r in json.load(open("_data/upcoming_conferences.json")) if r.get("end", "9999") < today]
     by = OrderedDict()
     for r in sorted(rows, key=lambda r: -r["year"]):
         by.setdefault(r["year"], []).append(r)
-    out = ["```{=html}", '<div class="past-confs">', '<div class="pc-years" role="tablist">']
+    first, last = min(by), max(by)
+    out = [f"The {len(rows)} conferences where I have given invited, contributed or poster presentations, "
+           f"from {first} to {last}. Choose a year to see its list.", "",
+           "```{=html}", '<div class="past-confs">', '<div class="pc-years" role="tablist">']
     for i, (y, v) in enumerate(by.items()):
         act = " active" if i == 0 else ""
         out.append(f'<button type="button" class="pc-year{act}" data-year="{y}">{y} <span>({len(v)})</span></button>')

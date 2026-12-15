@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Weekly rebuild, so conferences that have ended move from Upcoming to Past.
+  schedule:
+    - cron: "0 3 * * 1"
 
 permissions:
   contents: write
