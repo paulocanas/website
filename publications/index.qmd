@@ -84,7 +84,7 @@ Number of co-authors by the country of their institution:
 Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, India, Italy, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
 
 ::: {.pub-note}
-**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (December 2026). Each person is counted once, with their main institution. That gives 239 co-authors from 105 institutions (92 universities and colleges, plus 13 research centres, agencies and companies) in 82 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Submitted papers, work in preparation and outputs such as newsletters and reviews are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (December 2026). Each person is counted once, with their main institution. That gives 240 co-authors from 105 institutions (92 universities and colleges, plus 13 research centres, agencies and companies) in 82 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
 :::
 
 ```{=html}
@@ -146,7 +146,7 @@ document.addEventListener("DOMContentLoaded", () => {
       [n("Proceedings"), "proceedings papers"],
     ];
     if (!filtered) {
-      stats.push([239, "co-authors"], [105, "co-author institutions"], [31, "co-author countries"]);
+      stats.push([240, "co-authors"], [105, "co-author institutions"], [31, "co-author countries"]);
     }
     document.getElementById("pub-stats").innerHTML = stats
       .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
