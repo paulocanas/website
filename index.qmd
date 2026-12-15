@@ -20,6 +20,9 @@ about:
     - icon: linkedin
       text: LinkedIn
       href: https://www.linkedin.com/in/paulocanas/
+    - icon: github
+      text: GitHub
+      href: https://github.com/paulocanas
     - icon: file-earmark-pdf
       text: CV (PDF)
       href: files/CV_Paulo_Canas_Rodrigues.pdf

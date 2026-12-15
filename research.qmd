@@ -2,7 +2,7 @@
 title: "Research"
 ---
 
-My work develops statistical and machine-learning methods for complex data, with a strong emphasis on forecasting and on methods that are useful in practice. Much of it is collaborative, with students and colleagues in Brazil, Europe, Africa, Asia and Latin America.
+My work develops statistical, machine-learning and artificial intelligence (AI) methods for complex data, with a strong emphasis on forecasting and on methods that are useful in practice. I am also interested in what statistics brings to modern AI: inference, uncertainty quantification and trust in learning systems. Much of my work is collaborative, with students and colleagues in Brazil, Europe, Africa, Asia and Latin America.
 
 ## Research interests
 

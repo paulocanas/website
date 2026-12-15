@@ -39,9 +39,9 @@ website:
       - icon: linkedin
         href: https://www.linkedin.com/in/paulocanas/
         aria-label: LinkedIn
-      - icon: github
-        href: https://github.com/paulocanas
-        aria-label: GitHub
+      - text: Lattes
+        href: http://lattes.cnpq.br/0029960374321970
+        aria-label: Lattes CV
       - icon: envelope-fill
         href: mailto:paulocanas@gmail.com
         aria-label: Email
