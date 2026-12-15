@@ -3,6 +3,7 @@ project:
   output-dir: _site
   pre-render: _scripts/bib2listing.py
   resources:
+    - CNAME
     - files/
     - publications/pubstats.json
 
