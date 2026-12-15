@@ -37,7 +37,7 @@ listing:
 - Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ) and [*Biometrical Letters*](https://reference-global.com/journal/BILE); Managing Editor, [*Statistics, Optimization and Information Computing*](http://www.iapress.org/index.php/soic)
 - Vice-Coordinator, Specialization in Data Science and Artificial Intelligence, Federal University of Bahia
 - Extraordinary Professor, [University of Pretoria](https://www.up.ac.za), South Africa (2025–2028)
-- CNPq Research Productivity Fellow (PQ-B)
+- [CNPq](https://www.gov.br/cnpq/) Research Productivity Fellow (PQ-B)
 :::
 
 ### SaLLy – Statistical Learning Laboratory

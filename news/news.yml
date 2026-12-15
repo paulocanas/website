@@ -1,13 +1,20 @@
 [
  {
-  "title": "Invited talk at Statistics Week Taiwan 2026, Taipei: From Inference to Intelligence.",
+  "title": "Invited talk at Statistics Week Taiwan 2026, Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
   "date": "2026-12-14",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "F.O. Silva's undergraduate project on spatio-temporal modelling and forecasting for disasters won first place in the Multidisciplinary category of UFBA's 2026 Undergraduate Research Award.",
+  "title": "Invited talk at the joint StatFin–ISBIS 2026 meeting, Chennai, India: “Time Series Forecasting: From Classical Models to RNNs and Transformers”.",
+  "date": "2026-12-07",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "F.O. Silva's undergraduate project “Data Science and Spatio-Temporal Modeling and Forecasting for Disasters” won first place in the Multidisciplinary category of UFBA's 2026 Undergraduate Research Award (PIBIC/PIBITI).",
   "date": "2026-11-25",
   "categories": [
    "Award"
@@ -21,6 +28,34 @@
   ]
  },
  {
+  "title": "Plenary lecture (online) at the Jornada Científica UPG Ingeniería y Arquitectura, Universidad Peruana Unión, Lima, Peru: “La estadística en la era de la inteligencia artificial: nuevas herramientas y fundamentos compartidos”.",
+  "date": "2026-10-29",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Plenary talk at SPSTAt 2026, Iligan City, Philippines: “Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World”.",
+  "date": "2026-10-19",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at IntelligenceX 2026, Singapore: “Why AI Still Needs Statistics: Inference, Uncertainty, and Trust in Modern Learning Systems”.",
+  "date": "2026-09-24",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Keynote (online) at ICoMS 2026, Paris, France: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2026-09-11",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Started a three-month visit as Visiting Professor at the Institute for Mathematical Sciences, National University of Singapore.",
   "date": "2026-09-01",
   "categories": [
@@ -28,8 +63,29 @@
   ]
  },
  {
-  "title": "Invited talk on multivariate reconciliation for hierarchical time series at COMPSTAT 2026, Athens, Greece.",
+  "title": "Invited talk (online) at ICoMCoS 2026, Surabaya, Indonesia: “From Data to Intelligence: The Evolving Role of Mathematics, Computer Science, and Statistics in the Age of AI”.",
+  "date": "2026-09-01",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at COMPSTAT 2026, Athens, Greece: “Multivariate reconciliation for hierarchical time series”.",
   "date": "2026-08-25",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Keynote at ICBAIT 2026, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Applications”.",
+  "date": "2026-08-15",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Keynote at ICoSDIA 2026, Surakarta, Indonesia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2026-08-06",
   "categories": [
    "Talk"
   ]
@@ -56,10 +112,24 @@
   ]
  },
  {
+  "title": "Keynote (online) at the International Conference on Communication Technology and Enterprise Management, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Business Applications”.",
+  "date": "2026-06-12",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Abdelhakim Moustapha Mahamat (AIMS Rwanda) and Ayanda Khumalo (AIMS Cameroon) defended their MSc theses, both with distinction.",
   "date": "2026-06-10",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "Keynote (online) at the 4th International Conference for Statistical Modeling and Software Application, Caraga State University, Butuan City, Philippines: “Statistics and Artificial Intelligence: Bridging Inference and Generative Models”.",
+  "date": "2026-05-07",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -98,6 +168,13 @@
   ]
  },
  {
+  "title": "Invited talk at the 13th Conference of the IASC-ARS, Ho Chi Minh City, Vietnam: “The role of singular spectrum analysis in hybrid time series forecasting methods”.",
+  "date": "2025-12-04",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Appointed Extraordinary Professor at the University of Pretoria, South Africa (2025–2028).",
   "date": "2025-12-01",
   "categories": [
@@ -112,15 +189,29 @@
   ]
  },
  {
-  "title": "Invited talk on multivariate reconciliation for hierarchical time series at LACSC 2025, Valparaíso, Chile.",
+  "title": "Invited talk at LACSC 2025, Valparaíso, Chile: “Multivariate reconciliation for hierarchical time series”.",
   "date": "2025-11-05",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Gave an IBS Distinguished Lecture: From Inference to Intelligence – The Evolving Role of Statistics in the Age of AI.",
+  "title": "Delivered an IBS Distinguished Lecture for the International Biometric Society: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
   "date": "2025-11-01",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at the XIX School of Regression Models (EMR 2025), João Pessoa, Brazil: “Bayesian Spatio-Temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis Across Pre-, During, and Post-COVID-19 Eras”.",
+  "date": "2025-10-29",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at the XVII Encontro Mineiro de Estatística (MGEST 2025), Lavras, Brazil: “Beyond the smoke: What statistics reveal about Brazilian wildfires”.",
+  "date": "2025-10-22",
   "categories": [
    "Talk"
   ]
@@ -147,6 +238,20 @@
   ]
  },
  {
+  "title": "Invited panelist at the ISI World Statistics Congress 2025, The Hague, The Netherlands: “Artificial Intelligence and Data Science: The Role of the ISI”.",
+  "date": "2025-10-05",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at ISBIS 2025, Amsterdam, The Netherlands: “Multivariate reconciliation for hierarchical time series”.",
+  "date": "2025-10-02",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Luana Lúcia Alves de Azevêdo started a PhD under my supervision at UFBA.",
   "date": "2025-10-01",
   "categories": [
@@ -154,10 +259,17 @@
   ]
  },
  {
-  "title": "Published the edited book A Bayesianism (MDPI), with C.A.B. Pereira and M.A. Gannon.",
+  "title": "Published the edited book Bayesianism (MDPI), based on the Entropy special issue, with C.A.B. Pereira and M.A. Gannon.",
   "date": "2025-09-30",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Keynote at the 3rd SaLLy Day, “A Revolução da IA Generativa”, Salvador, Brazil: “Da Estatística à IA Generativa: Construindo pontes entre inferência e algoritmos”.",
+  "date": "2025-09-20",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -301,6 +413,13 @@
   ]
  },
  {
+  "title": "João Vitor Silva won the 3rd Best Poster award at the 1st SaLLy Day with work on efficiency in the NBA using machine learning and time series analysis.",
+  "date": "2023-10-28",
+  "categories": [
+   "Award"
+  ]
+ },
+ {
   "title": "Started a two-year term as President-Elect of the International Association for Statistical Computing (IASC).",
   "date": "2023-10-06",
   "categories": [
@@ -343,14 +462,14 @@
   ]
  },
  {
-  "title": "Paper on robust local bootstrap for time series with additive outliers accepted in Stochastic Environmental Research and Risk Assessment.",
+  "title": "Paper on robust local bootstrap for time series with additive outliers accepted for publication in Stochastic Environmental Research and Risk Assessment.",
   "date": "2023-04-14",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on spatio-temporal forecasting of PM10 in Minas Gerais, Brazil, accepted in Scientific Reports.",
+  "title": "Paper on spatio-temporal forecasting of PM10 in Minas Gerais, Brazil, accepted for publication in Scientific Reports.",
   "date": "2023-03-15",
   "categories": [
    "Publication"
@@ -364,7 +483,7 @@
   ]
  },
  {
-  "title": "Paper comparing classic and robust singular spectrum analysis accepted in Computational Statistics.",
+  "title": "Paper comparing classic and robust singular spectrum analysis accepted for publication in Computational Statistics.",
   "date": "2023-01-20",
   "categories": [
    "Publication"
@@ -399,21 +518,21 @@
   ]
  },
  {
-  "title": "Paper on data science in the environmental sciences accepted in Environmetrics.",
+  "title": "Paper on data science in the environmental sciences accepted for publication in Environmetrics.",
   "date": "2022-12-05",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "João Vitor Silva won 2nd Best Poster at the 4th Conference on Statistics and Data Science, with work on NBA defensive positions.",
+  "title": "João Vitor Silva won the 2nd Best Poster award with work on NBA defensive positions.",
   "date": "2022-12-03",
   "categories": [
    "Award"
   ]
  },
  {
-  "title": "Carlo Solci won 3rd Best Poster at the 4th Conference on Statistics and Data Science, with work on robust local bootstrap for time series with missing data.",
+  "title": "Carlo Solci won the 3rd Best Poster award with work on robust local bootstrap for time series with missing data.",
   "date": "2022-12-03",
   "categories": [
    "Award"
@@ -427,7 +546,7 @@
   ]
  },
  {
-  "title": "Keynote at ICoMCoS 2022, Surabaya, Indonesia, on singular spectrum analysis in hybrid forecasting.",
+  "title": "Plenary lecture at ICoMCoS 2022, Surabaya, Indonesia: “Recent advances in singular spectrum analysis and its applications”.",
   "date": "2022-10-03",
   "categories": [
    "Talk"
@@ -441,21 +560,21 @@
   ]
  },
  {
-  "title": "Seminar at the University of Valparaíso, Chile, on singular spectrum analysis.",
+  "title": "Seminar at the University of Valparaíso, Chile: “Singular spectrum analysis: Methodology and applications”.",
   "date": "2022-09-09",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Keynote at the 6th ICM2E, Padang, Indonesia, on statistical learning.",
+  "title": "Plenary lecture at ICM2E 2022, Universitas Negeri Padang, Indonesia: “Statistical learning: Transforming data into information”.",
   "date": "2022-09-03",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Paper on kernel robust singular value decomposition accepted in Expert Systems with Applications.",
+  "title": "Paper on kernel robust singular value decomposition accepted for publication in Expert Systems with Applications.",
   "date": "2022-08-18",
   "categories": [
    "Publication"
@@ -483,7 +602,7 @@
   ]
  },
  {
-  "title": "Talk at ISBIS 2022, Naples, Italy, on ensemble and hybrid forecasting.",
+  "title": "Invited talk at ISBIS 2022, Naples, Italy: “Time series forecasting using ensemble and hybrid methodologies”.",
   "date": "2022-06-20",
   "categories": [
    "Talk"
@@ -532,8 +651,8 @@
   ]
  },
  {
-  "title": "Talk at the 3rd EPBEST, Paraíba, Brazil, on SSA, fuzzy systems and neural networks.",
-  "date": "2021-10-01",
+  "title": "Talk at the 3rd Encontro Paraibano de Estatística (online): “Previsão de séries temporais usando análise espectral singular, sistemas difusos e redes neurais”.",
+  "date": "2021-09-27",
   "categories": [
    "Talk"
   ]
@@ -553,7 +672,7 @@
   ]
  },
  {
-  "title": "Moderated a data science room, organized an invited paper session and gave a talk at the ISI World Statistics Congress 2021.",
+  "title": "At the ISI World Statistics Congress 2021 (online), moderated a data science room, organized an invited paper session and gave the talk “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”.",
   "date": "2021-07-11",
   "categories": [
    "Talk"
@@ -581,7 +700,7 @@
   ]
  },
  {
-  "title": "Invited talk on big data during the pandemic at the Big Data e Políticas Públicas event, Salvador.",
+  "title": "Invited talk at the Big Data e Políticas Públicas event, Salvador, Brazil: “Big data e políticas públicas em tempos de pandemia”.",
   "date": "2021-06-04",
   "categories": [
    "Talk"
@@ -602,7 +721,7 @@
   ]
  },
  {
-  "title": "Data paper on simulated pepper crop growth accepted in Data in Brief.",
+  "title": "Data paper on simulated pepper crop growth accepted for publication in Data in Brief.",
   "date": "2021-05-11",
   "categories": [
    "Publication"
@@ -616,7 +735,7 @@
   ]
  },
  {
-  "title": "Invited talk at the V Latin American Conference on Statistical Computing on robust SSA for mutual funds.",
+  "title": "Invited talk at LACSC 2021, Mexico City (online): “Robust singular spectrum analysis: An application to mutual investment funds”.",
   "date": "2021-04-20",
   "categories": [
    "Talk"
@@ -637,28 +756,28 @@
   ]
  },
  {
-  "title": "Seminar at CMA, Nova University of Lisbon, on statistics and data science.",
+  "title": "Seminar at CMA, Nova University of Lisbon, Portugal: “Statistics and Data Science: Transforming data into information”.",
   "date": "2021-03-17",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Paper on synthetic pepper yield data and genotype-by-environment interaction accepted in Crop Science.",
+  "title": "Paper on synthetic pepper yield data and genotype-by-environment interaction accepted for publication in Crop Science.",
   "date": "2021-02-08",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on exponential smoothing for multiple seasonal series accepted in Fluctuation and Noise Letters.",
+  "title": "Paper on exponential smoothing for multiple seasonal series accepted for publication in Fluctuation and Noise Letters.",
   "date": "2021-02-04",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on naive statistical analyses of COVID-19 in Brazil and Italy accepted in the Brazilian Journal of Biometrics.",
+  "title": "Paper on naive statistical analyses of COVID-19 in Brazil and Italy accepted for publication in the Brazilian Journal of Biometrics.",
   "date": "2021-01-27",
   "categories": [
    "Publication"
@@ -679,7 +798,7 @@
   ]
  },
  {
-  "title": "Paper on partially linear regression with autoregressive errors accepted in the Journal of Statistical Computation and Simulation.",
+  "title": "Paper on partially linear regression with autoregressive errors accepted for publication in the Journal of Statistical Computation and Simulation.",
   "date": "2020-12-30",
   "categories": [
    "Publication"
@@ -693,35 +812,35 @@
   ]
  },
  {
-  "title": "Plenary talk at the Semana da Estatística, Federal University of Juiz de Fora, on data science challenges.",
+  "title": "Plenary lecture at the Semana da Estatística, Federal University of Juiz de Fora, Brazil: “Statistics and Data Science: Challenges in the Era of Internet of Things and Artificial Intelligence”.",
   "date": "2020-12-07",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Plenary talk at a symposium in Apan, Mexico, on robust SSA for mutual funds.",
-  "date": "2020-11-12",
+  "title": "Plenary lecture at the Simposio de Ingeniería Económica y Financiera, Escuela Superior de Apan (UAEH), Mexico: “Robust singular spectrum analysis: An application to mutual investment funds”.",
+  "date": "2020-11-11",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Paper on crossover points in detrended fluctuation analysis of epilepsy EEG accepted in Bioinformatics.",
+  "title": "Paper on crossover points in detrended fluctuation analysis of epilepsy EEG accepted for publication in Bioinformatics.",
   "date": "2020-11-02",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Talk at the International Symposium on Forecasting on SSA, fuzzy systems and neural networks.",
+  "title": "Talk at the 40th International Symposium on Forecasting (online): “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”.",
   "date": "2020-10-27",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Closing plenary at the VII EBEST, UFBA, on statistics and data science.",
+  "title": "Closing plenary lecture at the VII Encontro Baiano de Estatística, UFBA: “Estatística e Ciência de Dados: transformando dados em informação”.",
   "date": "2020-10-25",
   "categories": [
    "Talk"
@@ -735,7 +854,7 @@
   ]
  },
  {
-  "title": "Plenary lecture at the 4th International Conference on Mathematical Modelling, Oaxaca, Mexico.",
+  "title": "Plenary lecture at the 4th International Conference on Mathematical Modelling, Oaxaca, Mexico (online): “Statistics and Data Science: Transforming data into information”.",
   "date": "2020-10-09",
   "categories": [
    "Talk"
@@ -749,14 +868,14 @@
   ]
  },
  {
-  "title": "Seminar at the Federal University of Rio de Janeiro on genotype-by-environment interaction.",
+  "title": "Seminar at the Federal University of Rio de Janeiro, Brazil: “Statistical challenges in genotype by environment interactions and QTL by environment interactions”.",
   "date": "2020-10-07",
   "categories": [
    "Talk"
   ]
  },
  {
-  "title": "Elected to the Board of Directors of the Brazilian Statistical Association for 2020–2024.",
+  "title": "Elected to the Council of the Brazilian Statistical Association (ABE) for 2020–2024.",
   "date": "2020-09-25",
   "categories": [
    "Service"
