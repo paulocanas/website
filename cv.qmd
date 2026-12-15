@@ -7,6 +7,8 @@ title: "Curriculum vitae"
 &nbsp; Also on [Lattes](http://lattes.cnpq.br/0029960374321970) and [CiênciaVitae](https://www.cienciavitae.pt/en/8913-6782-9095).
 :::
 
+![](images/paulo-full.jpg){.float-md-end .rounded .ms-md-4 .mb-3 width="230" fig-alt="Paulo Canas Rodrigues"}
+
 ## Education
 
 <dl class="timeline">
