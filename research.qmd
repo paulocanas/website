@@ -4,30 +4,20 @@ title: "Research"
 
 My work develops statistical and machine-learning methods for complex data, with a strong emphasis on forecasting and on methods that are useful in practice. Much of it is collaborative, with students and colleagues in Brazil, Europe, Africa, Asia and Latin America.
 
-## Research themes
+## Research interests
 
-**Time series forecasting.**
-Singular spectrum analysis (SSA) and its multivariate, robust and hybrid extensions; combinations of statistical models with neural networks and transformers; hierarchical forecast reconciliation; prediction intervals for deep-learning forecasts. Applications include air quality, wildfires, electricity demand, financial markets and inflation.
-
-**Statistical learning and AI.**
-Machine and deep learning for prediction and classification, interpretability, and the statistical foundations of large language models.
-
-**High-dimensional and robust multivariate methods.**
-Low-rank and weighted low-rank approximations, robust singular value decomposition, principal component methods and dimension reduction.
-
-**Genotype-by-environment interaction.**
-AMMI, weighted AMMI, robust AMMI and GGE models to understand genotype-by-environment and QTL-by-environment interaction in plant breeding, and machine learning for genomic prediction.
-
-**Applications.**
-Environmental and climate data, energy, health and medicine, agriculture, economics and sports analytics.
+- **Time series forecasting:** statistical, machine-learning, hybrid and ensemble forecasting; singular spectrum analysis (SSA) and its multivariate and robust extensions; hierarchical forecast reconciliation; prediction intervals for neural-network and transformer forecasts.
+- **Statistical learning and artificial intelligence:** machine and deep learning for prediction and classification, interpretability, and the statistical foundations of large language models.
+- **Statistics and data science:** high-dimensional and robust multivariate methods, low-rank approximations, and genotype-by-environment interaction (AMMI and GGE models) in plant breeding.
+- **Applications:** environment and climate (air quality, wildfires), energy, health and medicine, agriculture, economics and finance.
 
 Browse the [publications](publications/index.qmd) by topic to see papers in each area.
 
 ## Statistical Learning Laboratory (SaLLy)
 
-I founded the **Statistical Learning Laboratory ([SaLLy](http://www.sally.ufba.br))** at UFBA in 2020 and have directed it since. SaLLy brings together my research group (post-docs, PhD, MSc and undergraduate students) and collaborators, and works on research, training and consultancy in statistics and data science.
+I founded the **Statistical Learning Laboratory ([SaLLy](https://www.sally.ufba.br))** at UFBA in 2020 and have directed it since. SaLLy brings together my research group (post-docs, PhD, MSc and undergraduate students) and collaborators, and works on research, training and consultancy in statistics and data science.
 
-[SaLLy website](http://www.sally.ufba.br) · [LinkedIn](https://www.linkedin.com/company/88682389/) · [Instagram](https://www.instagram.com/sally.laboratory/)
+[SaLLy website](https://www.sally.ufba.br) · [LinkedIn](https://www.linkedin.com/company/88682389/) · [Instagram](https://www.instagram.com/sally.laboratory/)
 
 I also lead the CNPq research group *Statistics and Data Science* at UFBA.
 

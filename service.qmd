@@ -11,10 +11,13 @@ title: "Service"
 <dt>2021–2023</dt><dd>Founding Chair, ISI Special Interest Group on Data Science (2025 ISI Service Award)</dd>
 <dt>2021–2029</dt><dd>Member of the Representative Council, International Biometric Society (IBS)</dd>
 <dt>2018–2022</dt><dd>President, Brazilian Region of the International Biometric Society (RBras)</dd>
-<dt>2017–2019</dt><dd>Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
+<dt>2020–2024</dt><dd>Council Member, Brazilian Statistical Association (ABE)</dd>
+<dt>2017–2019</dt><dd>Co-founder and Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
 <dt>2013–2017</dt><dd>Chair, ISI Young Statisticians Committee</dd>
 <dt>2025–</dt><dd>Country representative (Brazil), Society of Algorithmic Intelligence (SoAI)</dd>
 </dl>
+
+I co-founded the **Latin American Conference on Statistical Computing (LACSC)** and the **Conference on Statistics and Data Science (CSDS)**.
 
 ## Editorial work
 
