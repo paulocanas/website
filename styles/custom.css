@@ -108,8 +108,11 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 .navbar .navbar-brand .navbar-title { font-size: 1.6rem; font-weight: 600; letter-spacing: .01em; }
 .navbar .nav-link { font-size: 1.05rem; }
 @media (max-width: 991px) { .navbar { padding-top: .5rem; padding-bottom: .5rem; } .navbar .navbar-brand .navbar-title { font-size: 1.3rem; } }
-.past-confs details { border-bottom: 1px solid rgba(127,127,127,.2); padding: .35rem 0; }
-.past-confs summary { cursor: pointer; }
-.past-confs .pc-n { opacity: .6; font-size: .9em; }
+.past-confs .pc-years { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.2rem, 1fr)); gap: .4rem; margin: .6rem 0 1rem; }
+.past-confs .pc-year { border: 1px solid rgba(127,127,127,.35); background: transparent; color: var(--bs-body-color); border-radius: 4px; padding: .3rem .4rem; font-size: .92rem; cursor: pointer; }
+.past-confs .pc-year span { opacity: .6; font-size: .85em; }
+.past-confs .pc-year:hover { border-color: var(--bs-primary); color: var(--bs-primary); }
+.past-confs .pc-year.active { background: var(--bs-primary); border-color: var(--bs-primary); color: #fff; }
+.past-confs .pc-year.active span { opacity: .85; }
 .past-confs ul { margin: .4rem 0 .6rem; }
 .past-confs li { margin: .15rem 0; }
