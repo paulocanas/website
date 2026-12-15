@@ -7,6 +7,13 @@
   ]
  },
  {
+  "title": "New paper in *Frontiers in Environmental Science*: [“Machine Learning-Augmented Estimation of the Distribution Function for Environmental Monitoring Networks under Non-Response: A Dual Auxiliary-Information Approach”](https://doi.org/10.3389/fenvs.2026.1930840).",
+  "date": "2026-12-11",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Invited talk at the joint StatFin–ISBIS 2026 meeting, Chennai, India: “Time Series Forecasting: From Classical Models to RNNs and Transformers”.",
   "date": "2026-12-07",
   "categories": [
@@ -28,10 +35,31 @@
   ]
  },
  {
+  "title": "New paper in *Stats*: [“An Adaptive Generalized M-Ridge Estimator with Bounded Influence for Contaminated Multicollinear Data”](https://doi.org/10.3390/stats9060124).",
+  "date": "2026-11-03",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“Robust Statistical Feature Selection for Binary Classification of High-Dimensional Gene Expression Data”](https://doi.org/10.1109/ACCESS.2026.3749445).",
+  "date": "2026-11-03",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Plenary lecture (online) at the Jornada Científica UPG Ingeniería y Arquitectura, Universidad Peruana Unión, Lima, Peru: “La estadística en la era de la inteligencia artificial: nuevas herramientas y fundamentos compartidos”.",
   "date": "2026-10-29",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "New paper in *AIMS Mathematics*: [“VarFedFuse: An Optimization-Driven Bayesian Federated Variational Fusion Framework for Uncertainty-Aware Multi-Sensor Drought Monitoring”](https://doi.org/10.3934/math.20261366).",
+  "date": "2026-10-28",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -56,6 +84,13 @@
   ]
  },
  {
+  "title": "New paper in *Entropy*: [“A Robust Masked Painter Framework for Gene Selection in Binary Classification of High-Dimensional Functional Genomic Data”](https://doi.org/10.3390/e28090992).",
+  "date": "2026-09-04",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started a three-month visit as Visiting Professor at the Institute for Mathematical Sciences, National University of Singapore.",
   "date": "2026-09-01",
   "categories": [
@@ -70,6 +105,13 @@
   ]
  },
  {
+  "title": "New paper in *IEEE Access*: [“A Novel Kernel Regression-Based Decomposition Hybrid Framework for Forecasting Cryptocurrency Markets”](https://doi.org/10.1109/ACCESS.2026.3727697).",
+  "date": "2026-08-29",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Invited talk at COMPSTAT 2026, Athens, Greece: “Multivariate reconciliation for hierarchical time series”.",
   "date": "2026-08-25",
   "categories": [
@@ -77,10 +119,31 @@
   ]
  },
  {
+  "title": "New paper in *AIMS Mathematics*: [“A deep learning framework for causal estimation using the cascade additive noise model: An optimization perspective”](https://doi.org/10.3934/math.20261031).",
+  "date": "2026-08-20",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Keynote at ICBAIT 2026, Changsha, China: “From Data to Decisions: Statistics, AI, and Real-World Applications”.",
   "date": "2026-08-15",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "New paper in *AIMS Mathematics*: [“A kernel regression-based hybrid forecasting framework for highly volatile energy commodity markets”](https://doi.org/10.3934/math.20261000).",
+  "date": "2026-08-14",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Symmetry*: [“A Flexible Kernel Regression Decomposition-Based Hybrid Framework for Forecasting Foreign Exchange Rates: Uncovering Symmetric and Asymmetric Market Dynamics”](https://doi.org/10.3390/sym18081372).",
+  "date": "2026-08-14",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -98,10 +161,31 @@
   ]
  },
  {
+  "title": "New paper in *Scientific Reports*: [“Framework for Spatiotemporal Soil Moisture Assessment: An Application to the Integration of Model-Based Clustering with Non-Parametric Change Points Detection”](https://doi.org/10.1038/s41598-026-61805-y).",
+  "date": "2026-08-01",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Taught the short course Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics at the International Biometric Conference 2026, Seoul.",
   "date": "2026-07-12",
   "categories": [
    "Teaching"
+  ]
+ },
+ {
+  "title": "New paper in *Biomedicines*: [“Toward Explainable Precision Nephrology: Machine Learning-Based Chronic Kidney Disease Prediction”](https://doi.org/10.3390/biomedicines14071459).",
+  "date": "2026-06-27",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *AIMS Mathematics*: [“An Improved Randomized Response Model: Theory, Efficiency Analysis, and Applications”](https://doi.org/10.3934/math.2026760).",
+  "date": "2026-06-26",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -126,10 +210,38 @@
   ]
  },
  {
+  "title": "New paper in *Symmetry*: [“Functional Time Series Modeling of Traffic Flow: A Probabilistic Approach to Temporal Symmetry”](https://doi.org/10.3390/sym18050819).",
+  "date": "2026-05-09",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Keynote (online) at the 4th International Conference for Statistical Modeling and Software Application, Caraga State University, Butuan City, Philippines: “Statistics and Artificial Intelligence: Bridging Inference and Generative Models”.",
   "date": "2026-05-07",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "New paper in *Computational Statistics*: [“Advanced Data Analysis with gretl”](https://doi.org/10.1007/s00180-026-01753-3).",
+  "date": "2026-05-06",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“A Novel Hybrid Decomposition-Based Wind Speed Prediction Model: Application to Lahore, Pakistan”](https://doi.org/10.1109/ACCESS.2026.3688253).",
+  "date": "2026-05-04",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Data*: [“Machine Learning Models for Predicting Professional Disqualification in Peruvian Association Members”](https://doi.org/10.3390/data11050098).",
+  "date": "2026-04-30",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -140,10 +252,45 @@
   ]
  },
  {
+  "title": "New paper in *Axioms*: [“A Multi-Stage Decomposition and Hybrid Statistical Framework for Time Series Forecasting”](https://doi.org/10.3390/axioms15040273).",
+  "date": "2026-04-09",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computational Statistics*: [“A New Class of Median Estimators Using Auxiliary Information Under PPS Sampling: Theoretical Properties and Empirical Evaluation”](https://doi.org/10.1007/s00180-026-01724-8).",
+  "date": "2026-03-19",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Symmetry*: [“A Decomposition-Driven Hybrid Approach to Forecasting Energy Market Dynamics”](https://doi.org/10.3390/sym18030465).",
+  "date": "2026-03-09",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Yezbalem Molla Bazezew defended an MSc thesis on AI-driven forecasting of land-surface temperature around the Grand Ethiopian Renaissance Dam at AIMS Cameroon, with distinction.",
   "date": "2026-02-15",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "New paper in *Journal of Spinal Cord Medicine*: [“Safety and efficacy of botulinum toxin in HTLV-1-Associated Myelopathy/Tropical Spastic Paraparesis: a randomized clinical trial”](https://doi.org/10.1080/10790268.2026.2619808).",
+  "date": "2026-02-10",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Diagnostics*: [“An Intelligent Hybrid Ensemble Model for Early Detection of Breast Cancer in Multidisciplinary Healthcare Systems”](https://doi.org/10.3390/diagnostics16030377).",
+  "date": "2026-01-23",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -154,10 +301,32 @@
   ]
  },
  {
+  "title": "New paper in *Journal of Applied Statistics: Environmental Statistics and Data Science*: [“Hybrid approaches to forecast daily average PM2.5 concentrations: An application to the Brazilian state of Minas Gerais”](https://doi.org/10.1080/29984688.2026.2672942).",
+  "date": "2026-01-02",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started a one-year appointment as Adjunct Professor at Universitas Airlangga, Indonesia.",
   "date": "2026-01-01",
   "categories": [
    "Appointment"
+  ]
+ },
+ {
+  "title": "Paper accepted for publication in *Entropy*: “A Kernel Regression-Based Decomposition Hybrid Framework for Forecasting Major Global Stock Market Indices”.",
+  "date": "2026-01-01",
+  "categories": [
+   "Publication"
+  ],
+  "when": "2026"
+ },
+ {
+  "title": "New paper in *Journal of Electromyography and Kinesiology*: [“Measurement of maximal voluntary isometric lower limb muscle strength using a hand-held dynamometer in a non-injured healthy population: a systematic review of reference values, protocols, and sex differences”](https://doi.org/10.1016/j.jelekin.2025.103102).",
+  "date": "2025-12-20",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -182,10 +351,24 @@
   ]
  },
  {
+  "title": "New paper in *Mathematical Modelling of Engineering Problems*: [“Enhancing LSTM-based Models for Electricity Consumption Forecasting with Bayesian Hyperparameter Tuning”](https://doi.org/10.18280/mmep.121101).",
+  "date": "2025-11-30",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Became country representative (Chair of Brazil) of the Society of Algorithmic Intelligence (SoAI).",
   "date": "2025-11-15",
   "categories": [
    "Service"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“Advancing Economic Forecasting with Hybrid Time Series and Functional Models: Evidence from Electricity Demand Data”](https://doi.org/10.1109/ACCESS.2025.3631725).",
+  "date": "2025-11-11",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -203,10 +386,24 @@
   ]
  },
  {
+  "title": "New paper in *Symmetry*: [“Unveiling Temporal Symmetry in Air Quality: A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting”](https://doi.org/10.3390/sym17111827).",
+  "date": "2025-10-31",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Invited talk at the XIX School of Regression Models (EMR 2025), João Pessoa, Brazil: “Bayesian Spatio-Temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis Across Pre-, During, and Post-COVID-19 Eras”.",
   "date": "2025-10-29",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "New paper in *Axioms*: [“A Novel Family of CDF Estimators under PPS Sampling: Computational, Theoretical, and Applied Perspectives”](https://doi.org/10.3390/axioms14110796).",
+  "date": "2025-10-29",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -231,10 +428,38 @@
   ]
  },
  {
+  "title": "New paper in *Diagnostics*: [“Clinical Application of Machine Learning Models for Early-Stage Chronic Kidney Disease Detection”](https://doi.org/10.3390/diagnostics15202610).",
+  "date": "2025-10-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *AIMS Mathematics*: [“Flexible Estimators for Finite Population Variance in Two- and Three-Stage Sampling Designs: Theory and Applications to Health and Demographic Surveys”](https://doi.org/10.3934/math.20251041).",
+  "date": "2025-10-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started my term as President of the International Association for Statistical Computing (2025–2027) and a new term as ISI Council Member.",
   "date": "2025-10-15",
   "categories": [
    "Service"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“Performance of Classification Algorithms Under Class Imbalance: Simulation and Real-World Evidence”](https://doi.org/10.1109/ACCESS.2025.3620264).",
+  "date": "2025-10-11",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *AIMS Mathematics*: [“A Novel Hybrid LMD-SPF Forecasting Framework for Financial Time Series: Evidence from Gold Returns”](https://doi.org/10.3934/math.2025974).",
+  "date": "2025-10-10",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -266,6 +491,13 @@
   ]
  },
  {
+  "title": "New paper in *Ecological Indicators*: [“Revisiting the Ellenberg Indicator: A Reformulated Approach to Preserve its Ordinal Nature”](https://doi.org/10.1016/j.ecolind.2025.114241).",
+  "date": "2025-09-25",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Keynote at the 3rd SaLLy Day, “A Revolução da IA Generativa”, Salvador, Brazil: “Da Estatística à IA Generativa: Construindo pontes entre inferência e algoritmos”.",
   "date": "2025-09-20",
   "categories": [
@@ -280,6 +512,27 @@
   ]
  },
  {
+  "title": "New paper in *Fluctuation and Noise Letters*: [“A new approach to SSA trajectory matrix construction based on subseries partitioning”](https://doi.org/10.1142/S0219477526500021).",
+  "date": "2025-09-06",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Physica A*: [“Recurrent Neural Networks for Hierarchical Time Series Forecasting: An Application to the S&P 500 Market Value”](https://doi.org/10.1016/j.physa.2025.130869).",
+  "date": "2025-08-28",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Economies*: [“Global Shocks, Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics”](https://doi.org/10.3390/economies13080243).",
+  "date": "2025-08-19",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Taught a 20-hour course on time series forecasting at Surigao del Norte State University, the Philippines.",
   "date": "2025-08-18",
   "categories": [
@@ -291,6 +544,20 @@
   "date": "2025-08-11",
   "categories": [
    "Teaching"
+  ]
+ },
+ {
+  "title": "New paper in *Computer Sciences & Mathematics Forum*: [“A Numerical assessment of some recurrent crime series in the state of Pittsburg”](https://doi.org/10.3390/cmsf2025011035).",
+  "date": "2025-07-31",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematics*: [“A Hybrid LMD–ARIMA–Machine Learning Framework for Enhanced Forecasting of Financial Time Series: Evidence from the NASDAQ Composite Index”](https://doi.org/10.3390/math13152389).",
+  "date": "2025-07-25",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -315,6 +582,62 @@
   ]
  },
  {
+  "title": "New paper in *IEEE Access*: [“Daily Crude Oil Prices Forecasting Using A Novel Hybrid Time Series Technique”](https://doi.org/10.1109/ACCESS.2025.3574788).",
+  "date": "2025-05-29",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematics*: [“A Hybrid Vector Autoregressive Model for Accurate Macroeconomic Forecasting: An Application to the U.S. Economy”](https://doi.org/10.3390/math13111706).",
+  "date": "2025-05-22",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Fluctuation and Noise Letters*: [“Hybrid time series forecasting models: An in-depth evaluation across financial and climatic indicators”](https://doi.org/10.1142/S0219477525500245).",
+  "date": "2025-05-14",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Expert Systems With Applications*: [“Bootstrap Forecast Intervals for the Long Short Term Memory (LSTM) Recurrent Neural Network”](https://doi.org/10.1016/j.eswa.2025.127728).",
+  "date": "2025-04-29",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Ecological Informatics*: [“A hybrid robust-weighted AMMI modeling approach with generalized weighting schemes”](https://doi.org/10.1016/j.ecoinf.2025.103110).",
+  "date": "2025-04-11",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematical Modelling of Engineering Problems*: [“Comparative Analysis of Activation Functions in Recurrent Neural Network: An Application to Indonesian Inflation Forecasting”](https://doi.org/10.18280/mmep.120302).",
+  "date": "2025-03-31",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematics*: [“Forecasting of Inflation Based on Univariate and Multivariate Time Series Models: An Empirical Application”](https://doi.org/10.3390/math13071121).",
+  "date": "2025-03-28",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computational Statistics*: [“A novel hybrid framework for forecasting stock indices based on the nonlinear time series models”](https://doi.org/10.1007/s00180-025-01614-5).",
+  "date": "2025-03-11",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Rommel Djeudjo Tchinda defended an MSc enterprise thesis on customer satisfaction in banking at AIMS Cameroon, with distinction.",
   "date": "2025-02-20",
   "categories": [
@@ -329,10 +652,74 @@
   ]
  },
  {
+  "title": "New paper in *AIMS Mathematics*: [“An Improved Family of Unbiased Ratio Estimators for a Population Distribution Function”](https://doi.org/10.3934/math.2025051).",
+  "date": "2025-01-18",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computational Statistics*: [“Time series forecasting via integrating a filtering method: An application to electricity consumption”](https://doi.org/10.1007/s00180-024-01595-x).",
+  "date": "2025-01-13",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“Hybrid Prophet-NAR Model for Short-Term Electricity Load Forecasting in Malaysia”](https://doi.org/10.1109/ACCESS.2025.3526735).",
+  "date": "2025-01-08",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New article in the *ISI Magazine*: “Beyond the Smoke: What Statistics Reveal About Brazilian Wildfires”.",
+  "date": "2025-01-01",
+  "categories": [
+   "Publication"
+  ],
+  "when": "2025"
+ },
+ {
+  "title": "New paper in *Infectious Disease Modelling*: [“Bayesian Spatio-temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis across Pre-, During, and Post-COVID-19 Eras”](https://doi.org/10.1016/j.idm.2024.12.010).",
+  "date": "2024-12-19",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Kim Leone Silva defended an MSc thesis on forecasting particulate matter in Minas Gerais at UFBA.",
   "date": "2024-12-06",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "New paper in *Entropy*: [“Air quality prediction based on singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/e26121062).",
+  "date": "2024-12-06",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Applied Stochastic Models in Business and Industry*: [“Comparison Between Hierarchical Time Series Approaches for Electrical Energy Consumption in the Brazilian Industrial Sector”](https://doi.org/10.1002/asmb.2907).",
+  "date": "2024-11-27",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematics*: [“Statistical Modelling to Improve Time Series Forecasting Using Machine Learning, Time Series, and Hybrid Models: A Case Study of Bitcoin Price Forecasting”](https://doi.org/10.3390/math12233666).",
+  "date": "2024-11-22",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *International Journal of Applied Statistics and Data Science*: [“Indonesian Inflation Forecasting with the Recurrent Neural Network Long Short-Term Memory (RNN-LSTM)”](https://doi.org/10.20885/enthusiastic.vol4.iss2.art5).",
+  "date": "2024-10-30",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -350,6 +737,20 @@
   ]
  },
  {
+  "title": "New book chapter in *Practical Statistical Learning and Data Science Methods* (Springer): [“A Comparative Exploration of SHAP and LIME for Enhancing the Interpretability of Machine Learning Models in Obesity Prediction”](https://doi.org/10.1007/978-3-031-72215-8_11).",
+  "date": "2024-09-24",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Scientific Reports*: [“Bayesian spatio-temporal modeling of the Brazilian fire spots between 2011 and 2022”](https://doi.org/10.1038/s41598-024-70082-6).",
+  "date": "2024-09-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started co-supervising PhD students Meiyu Dong (University of Pretoria) and Bongani Nzuza (North-West University), South Africa.",
   "date": "2024-09-01",
   "categories": [
@@ -357,10 +758,45 @@
   ]
  },
  {
+  "title": "New paper in *Measurement: Interdisciplinary Research and Perspectives*: [“Application of machine learning techniques for fake news classification”](https://doi.org/10.1080/15366367.2024.2375474).",
+  "date": "2024-07-25",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computational Statistics*: [“Computational Econometrics with gretl”](https://doi.org/10.1007/s00180-024-01523-z).",
+  "date": "2024-07-13",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "The ISBIS 2024 International Symposium on Business and Industrial Statistics took place in Yogyakarta, Indonesia, during my term as ISBIS President.",
   "date": "2024-07-11",
   "categories": [
    "Service"
+  ]
+ },
+ {
+  "title": "New paper in the proceedings of the 8th IAHR Europe Congress: “Robust modelling of underground water in Portugal mainland: A preliminary study”.",
+  "date": "2024-07-04",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Energies*: [“A hybrid approach for hierarchical forecasting of industrial electricity consumption in Brazil”](https://doi.org/10.3390/en17133200).",
+  "date": "2024-06-29",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Stats*: [“Hierarchical time series forecasting of fire spots in Brazil: A comprehensive approach”](https://doi.org/10.3390/stats7030039).",
+  "date": "2024-06-27",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -378,6 +814,41 @@
   ]
  },
  {
+  "title": "New paper in *AIMS Environmental Science*: [“Multi-step ahead ozone level forecasting using a component-based technique: A case study in Lima, Peru”](https://doi.org/10.3934/environsci.2024020).",
+  "date": "2024-06-02",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Entropy*: [“Bayesian spatio-temporal modeling of the dynamics of COVID-19 deaths in Peru”](https://doi.org/10.3390/e26060474).",
+  "date": "2024-05-30",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *IEEE Access*: [“A flat-hierarchical approach based on machine learning model for e-commerce product classification”](https://doi.org/10.1109/ACCESS.2024.3400693).",
+  "date": "2024-05-14",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Scientific Reports*: [“An exploratory analysis of PM2.5 /PM10 ratio during spring 2016-2018 in Metropolitan Lima”](https://doi.org/10.1038/s41598-024-59831-9).",
+  "date": "2024-04-23",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *World Journal of Microbiology and Biotechnology*: [“Bacillus as tools for biocontrol plant diseases: A meta-analysis of twenty years of research, 2000-2021”](https://doi.org/10.1007/s11274-024-03935-x).",
+  "date": "2024-02-27",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Michael Kevin Ntako Koungn defended an MSc enterprise thesis on crime-rate analysis and forecasting in Douala at AIMS Cameroon.",
   "date": "2024-02-15",
   "categories": [
@@ -392,10 +863,31 @@
   ]
  },
  {
+  "title": "New paper in *AIMS Mathematics*: [“Forecasting stock prices using a novel filtering–combination technique: Application to the Pakistan stock exchange”](https://doi.org/10.3934/math.2024159).",
+  "date": "2024-01-04",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started a six-month visit as Visiting Professor at Monash University, Melbourne, working on time series forecasting with Rob Hyndman.",
   "date": "2023-11-20",
   "categories": [
    "Visit"
+  ]
+ },
+ {
+  "title": "New paper in *Stats*: [“Self-Organizing Topological Multilayer Perceptron: A hybrid method to improve the forecasting of extreme pollution values”](https://doi.org/10.3390/stats6040077).",
+  "date": "2023-11-11",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Energies*: [“Comparing the simple to complex automatic methods with the ensemble approach in forecasting electrical time series data”](https://doi.org/10.3390/en16227495).",
+  "date": "2023-11-08",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -434,6 +926,41 @@
   ]
  },
  {
+  "title": "New paper in *Energies*: [“Forecasting day-ahead electricity prices for the Italian electricity market using a new decomposition-combination technique”](https://doi.org/10.3390/en16186669).",
+  "date": "2023-09-18",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Energies*: [“Day-ahead electricity demand forecasting using a novel decomposition-ensemble method”](https://doi.org/10.3390/en16186675).",
+  "date": "2023-09-18",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *PLOS ONE*: [“Networks analysis of climate data in the Brazilian state capitals based on the ρDCCA”](https://doi.org/10.1371/journal.pone.0290838).",
+  "date": "2023-09-15",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in the proceedings of the First EAGE Conference on Deepwater Equatorial Margin: New Energy Frontier for South America: [“Active Deep Learning for Seismic Facies Classification”](https://doi.org/10.3997/2214-4609.202380014).",
+  "date": "2023-08-31",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Mathematics*: [“Forecasting day-ahead brent crude oil prices using hybrid combinations of time series models”](https://doi.org/10.3390/math11163548).",
+  "date": "2023-08-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Started a two-year term as President of the International Society for Business and Industrial Statistics (ISBIS).",
   "date": "2023-07-20",
   "categories": [
@@ -441,10 +968,24 @@
   ]
  },
  {
+  "title": "New paper in the proceedings of the 64th ISI World Statistics Congress: “Data science structure and the role of statistics”.",
+  "date": "2023-07-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Nayguel Costa defended an MSc thesis on deep active learning for seismic facies classification at UFBA.",
   "date": "2023-07-14",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "New paper in *Scientific Reports*: [“Identification of novel putative alleles related to important agronomic traits of wheat using Robust-GWAS”](https://doi.org/10.1038/s41598-023-36134-z).",
+  "date": "2023-06-19",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -462,42 +1003,49 @@
   ]
  },
  {
-  "title": "Paper on robust local bootstrap for time series with additive outliers accepted for publication in Stochastic Environmental Research and Risk Assessment.",
+  "title": "New paper in *Statistics and its Interface*: [“Modeling water table depth using singular spectrum analysis”](https://doi.org/10.4310/22-SII734).",
+  "date": "2023-04-16",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "Paper accepted for publication in *Stochastic Environmental Research and Risk Assessment*: [“Robust local bootstrap for weakly stationary time series in the presence of additive outliers”](https://doi.org/10.1007/s00477-023-02430-3).",
   "date": "2023-04-14",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on spatio-temporal forecasting of PM10 in Minas Gerais, Brazil, accepted for publication in Scientific Reports.",
+  "title": "Paper accepted for publication in *Scientific Reports*: [“Spatio-temporal visualization and forecasting of PM10 in the Brazilian state of Minas Gerais”](https://doi.org/10.1038/s41598-023-30365-w).",
   "date": "2023-03-15",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on decomposition techniques for forecasting monthly electricity demand in Pakistan published in Energies.",
+  "title": "New paper in *Energies*: [“Multiple novel decomposition techniques for time series forecasting: Application to monthly forecasting of electricity consumption in Pakistan”](https://doi.org/10.3390/en16062579).",
   "date": "2023-03-09",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper comparing classic and robust singular spectrum analysis accepted for publication in Computational Statistics.",
+  "title": "Paper accepted for publication in *Computational Statistics*: [“Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”](https://doi.org/10.1007/s00180-022-01322-4).",
   "date": "2023-01-20",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on diabetes diagnosis with voting classifiers published in the Brazilian Journal of Biometrics.",
+  "title": "New paper in *Brazilian Journal of Biometrics*: [“Diabetes diagnosis based on hard and soft voting classifiers combining statistical learning models”](https://doi.org/10.28951/bjb.v40i4.605).",
   "date": "2022-12-31",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Editorial on the 40th anniversary of the Brazilian Journal of Biometrics published.",
+  "title": "Editorial in *Brazilian Journal of Biometrics*: [“40th Anniversary of the Brazilian Journal of Biometrics”](https://doi.org/10.28951/bjb.v40i4.600).",
   "date": "2022-12-31",
   "categories": [
    "Publication"
@@ -511,14 +1059,14 @@
   ]
  },
  {
-  "title": "Chapter on the evolution of business and industrial statistics at the ISI published in Wiley StatsRef.",
+  "title": "New paper in *Wiley StatsRef: Statistics Reference Online*: [“The Evolution of Business and Industrial Statistics in the International Statistical Institute”](https://doi.org/10.1002/9781118445112.stat08419).",
   "date": "2022-12-16",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on data science in the environmental sciences accepted for publication in Environmetrics.",
+  "title": "Paper accepted for publication in *Environmetrics*: [“Data Science Applied to Environmental Sciences”](https://doi.org/10.1002/env.2783).",
   "date": "2022-12-05",
   "categories": [
    "Publication"
@@ -574,14 +1122,14 @@
   ]
  },
  {
-  "title": "Paper on kernel robust singular value decomposition accepted for publication in Expert Systems with Applications.",
+  "title": "Paper accepted for publication in *Expert Systems With Applications*: [“Kernel robust singular value decomposition”](https://doi.org/10.1016/j.eswa.2022.118555).",
   "date": "2022-08-18",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on singular spectrum analysis with k-means bootstrap for load forecasting published in Energies.",
+  "title": "New paper in *Energies*: [“The use of singular spectrum analysis and k-means clustering-based bootstrap to improve multistep-ahead load forecasting”](https://doi.org/10.3390/en15165838).",
   "date": "2022-08-11",
   "categories": [
    "Publication"
@@ -623,28 +1171,28 @@
   ]
  },
  {
-  "title": "Paper on neural networks for financial time series forecasting published in Entropy.",
+  "title": "New paper in *Entropy*: [“Neural Networks for Financial Time Series Forecasting”](https://doi.org/10.3390/e24050657).",
   "date": "2022-05-07",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on selecting All-NBA teams with unsupervised learning published in Stats.",
+  "title": "New paper in *Stats*: [“All-NBA Teams’ selection based on unsupervised learning”](https://doi.org/10.3390/stats5010011).",
   "date": "2022-02-09",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on statistical and neural-network models for forecasting Brazilian industrial electricity consumption published in Energies.",
+  "title": "New paper in *Energies*: [“Statistical and Artificial Neural Networks Models for electricity consumption forecasting in the Brazilian industrial sector”](https://doi.org/10.3390/en15020588).",
   "date": "2022-01-14",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on air-quality forecasting with recurrent neural networks in Lima, Peru, published in Scientific Reports.",
+  "title": "New paper in *Scientific Reports*: [“Air Quality Assessment and Pollution Forecasting using Recurrent Artificial Neural Networks in Metropolitan Lima-Peru”](https://doi.org/10.1038/s41598-021-03650-9).",
   "date": "2021-12-20",
   "categories": [
    "Publication"
@@ -655,6 +1203,27 @@
   "date": "2021-09-27",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "New paper in *Journal of Sports Analytics*: [“The three Eras of the NBA regular seasons: Historical trend and success factors”](https://doi.org/10.3233/JSA-200525).",
+  "date": "2021-07-27",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New book chapter in *Recent Progress in Plant and Soil Research*, vol. 2 (Book Publisher International): [“Structuring genotype X environment interaction by regression techniques”](https://doi.org/10.9734/bpi/rppsr/v2/2326F).",
+  "date": "2021-07-27",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Fluctuation and Noise Letters*: [“Clustering the world currency exchange rates using hierarchical methods based on dynamic time warping”](https://doi.org/10.1142/S0219477522500018).",
+  "date": "2021-07-24",
+  "categories": [
+   "Publication"
   ]
  },
  {
@@ -693,7 +1262,7 @@
   ]
  },
  {
-  "title": "Paper on recommending winter wheat cultivars published in Agronomy.",
+  "title": "New paper in *Agriculture*: [“Winter wheat cultivar recommendation based on expected environment productivity”](https://doi.org/10.3390/agriculture11060522).",
   "date": "2021-06-04",
   "categories": [
    "Publication"
@@ -721,14 +1290,14 @@
   ]
  },
  {
-  "title": "Data paper on simulated pepper crop growth accepted for publication in Data in Brief.",
+  "title": "Paper accepted for publication in *Data in Brief*: [“Simulated data from a genotype-to-phenotype crop growth model for pepper”](https://doi.org/10.1016/j.dib.2021.107119).",
   "date": "2021-05-11",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on spatio-temporal visualization of PM10 in Metropolitan Lima published in Atmosphere.",
+  "title": "New paper in *Atmosphere*: [“A spatio-temporal visualization approach to the exploration of PM10 concentration data in Metropolitan Lima”](https://doi.org/10.3390/atmos12050609).",
   "date": "2021-05-07",
   "categories": [
    "Publication"
@@ -756,6 +1325,13 @@
   ]
  },
  {
+  "title": "Editorial in *Brazilian Journal of Biometrics*: [“Special issue on biostatistics and biometry in the Era of data science”](https://doi.org/10.28951/rbb.v39i1.556).",
+  "date": "2021-03-30",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
   "title": "Seminar at CMA, Nova University of Lisbon, Portugal: “Statistics and Data Science: Transforming data into information”.",
   "date": "2021-03-17",
   "categories": [
@@ -763,21 +1339,28 @@
   ]
  },
  {
-  "title": "Paper on synthetic pepper yield data and genotype-by-environment interaction accepted for publication in Crop Science.",
+  "title": "Foreword in *Applied Stochastic Models in Business and Industry*: [“Special issue of ASMBI for y-BIS 2019: Recent advances in business analytics and data science”](https://doi.org/10.1002/asmb.2610).",
+  "date": "2021-03-01",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "Paper accepted for publication in *Crop Science*: [“An analysis of synthetic yield data for pepper shows how genotype by environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476).",
   "date": "2021-02-08",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on exponential smoothing for multiple seasonal series accepted for publication in Fluctuation and Noise Letters.",
+  "title": "Paper accepted for publication in *Fluctuation and Noise Letters*: [“Exponential smoothing on modelling and forecasting multiple seasonal time series: An overview”](https://doi.org/10.1142/S0219477521300032).",
   "date": "2021-02-04",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on naive statistical analyses of COVID-19 in Brazil and Italy accepted for publication in the Brazilian Journal of Biometrics.",
+  "title": "Paper accepted for publication in *Brazilian Journal of Biometrics*: [“Naive statistical analyses for COVID-19: Application to data from Brazil and Italy”](https://doi.org/10.28951/rbb.v39i1.515).",
   "date": "2021-01-27",
   "categories": [
    "Publication"
@@ -798,7 +1381,15 @@
   ]
  },
  {
-  "title": "Paper on partially linear regression with autoregressive errors accepted for publication in the Journal of Statistical Computation and Simulation.",
+  "title": "New paper in *Bahia Análise & Dados*: “Big data e políticas públicas”.",
+  "date": "2021-01-01",
+  "categories": [
+   "Publication"
+  ],
+  "when": "2021"
+ },
+ {
+  "title": "Paper accepted for publication in *Journal of Statistical Computation and Simulation*: [“Identification for partially linear regression model with autoregressive errors”](https://doi.org/10.1080/00949655.2020.1857763).",
   "date": "2020-12-30",
   "categories": [
    "Publication"
@@ -826,7 +1417,7 @@
   ]
  },
  {
-  "title": "Paper on crossover points in detrended fluctuation analysis of epilepsy EEG accepted for publication in Bioinformatics.",
+  "title": "Paper accepted for publication in *Bioinformatics*: [“Detection of crossover points in detrended fluctuation analysis: An application to EEG signals of patients with epilepsy”](https://doi.org/10.1093/bioinformatics/btaa955).",
   "date": "2020-11-02",
   "categories": [
    "Publication"
@@ -910,7 +1501,7 @@
   ]
  },
  {
-  "title": "Paper on robust multivariate methods using fast-food menu data, from a BSc course project, published in Ciência e Natura.",
+  "title": "New paper in *Ciência e Natura*: [“The usefulness of robust multivariate methods: A case study with the menu items of a fast food restaurant chain”](https://doi.org/10.5902/2179460X39892). It grew out of a BSc course project.",
   "date": "2020-09-05",
   "categories": [
    "Publication"
@@ -931,7 +1522,7 @@
   ]
  },
  {
-  "title": "Paper on SSA, fuzzy systems and neural networks published in MethodsX.",
+  "title": "New paper in *MethodsX*: [“Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.mex.2020.101015).",
   "date": "2020-07-29",
   "categories": [
    "Publication"
@@ -945,14 +1536,21 @@
   ]
  },
  {
-  "title": "Paper on multiple imputation for genotype-by-environment data published in Computers and Electronics in Agriculture.",
+  "title": "New paper in *Fluctuation and Noise Letters*: [“Non-negative time series reconstruction via singular spectrum analysis: A case study of precipitation dynamics in Nigeria”](https://doi.org/10.1142/S0219477520500455).",
+  "date": "2020-07-23",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computers and Electronics in Agriculture*: [“New multiple imputation methods for genotype-by-environment data that combine singular value decomposition and Jackknife resampling or weighting schemes”](https://doi.org/10.1016/j.compag.2020.105617).",
   "date": "2020-07-22",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on SSA-based hybrid forecasting published in the Bulletin of Electrical Engineering and Informatics.",
+  "title": "New paper in *Bulletin of Electrical Engineering and Informatics*: [“SSA-based hybrid forecasting models and applications”](https://doi.org/10.11591/eei.v9i5.1950).",
   "date": "2020-06-30",
   "categories": [
    "Publication"
@@ -966,15 +1564,22 @@
   ]
  },
  {
-  "title": "Paper on modelling currency exchange rates with SSA and neural networks published in Stats.",
+  "title": "New paper in *Stats*: [“Modelling the behaviour of currency exchange rates with singular spectrum analysis and artificial neural networks”](https://doi.org/10.3390/stats3020012).",
   "date": "2020-06-01",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on the adaptation of winter wheat cultivars in Poland published in Agronomy.",
+  "title": "New paper in *Agronomy*: [“Adaptation of winter wheat cultivars to different environments: A case study in Poland”](https://doi.org/10.3390/agronomy10050632).",
   "date": "2020-04-30",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Computational and Mathematical Methods*: [“Prediction intervals for the vector singular spectrum analysis forecasting algorithm in a median based singular spectrum analysis”](https://doi.org/10.1002/CMM4.1080).",
+  "date": "2020-03-13",
   "categories": [
    "Publication"
   ]
@@ -987,7 +1592,7 @@
   ]
  },
  {
-  "title": "Paper on a new vector forecasting algorithm for SSA published in Communications in Statistics – Simulation and Computation.",
+  "title": "New paper in *Communications in Statistics: Simulation and Computation*: [“A new approach for the vector forecast algorithm in singular spectrum analysis”](https://doi.org/10.1080/03610918.2019.1664578).",
   "date": "2020-02-17",
   "categories": [
    "Publication"
@@ -1001,14 +1606,21 @@
   ]
  },
  {
-  "title": "Paper on decomposing and forecasting mutual funds with SSA, co-authored with two BSc students, published in Entropy.",
+  "title": "New paper in *Entropy*: [“Decomposition and forecasting of mutual investment funds using singular spectral analysis”](https://doi.org/10.3390/e22010083). Co-authored with two BSc students.",
   "date": "2020-01-09",
   "categories": [
    "Publication"
   ]
  },
  {
-  "title": "Paper on forecasting Indonesian electricity load with SSA published in Energy.",
+  "title": "Published [a discussion](https://doi.org/10.1007/s00180-019-00941-8) in *Computational Statistics* of “Hierarchical inference for genome-wide association studies: a view on methodology with software”, by Renaux, Buzdugan, Kalisch and Bühlmann.",
+  "date": "2020-01-06",
+  "categories": [
+   "Publication"
+  ]
+ },
+ {
+  "title": "New paper in *Energy*: [“Indonesian electricity load forecasting using singular spectrum analysis, fuzzy systems and neural networks”](https://doi.org/10.1016/j.energy.2019.116408).",
   "date": "2020-01-01",
   "categories": [
    "Publication"

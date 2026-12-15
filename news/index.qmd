@@ -12,7 +12,65 @@ listing:
   date-format: "MMM YYYY"
 ---
 
-News from 2020 onwards. Use the categories to filter.
+News from 2020 onwards. Choose a year below, a type in the categories, or both, or search the list.
+
+```{=html}
+<div class="news-years" id="news-years" role="group" aria-label="Filter news by year"></div>
+<script>
+(function () {
+  let year = "";
+  function decodeCat(v) { try { return decodeURIComponent(atob(v)); } catch (e) { return ""; } }
+  function currentCategory() {
+    const el = document.querySelector(".quarto-listing-category .category.active");
+    return el ? decodeCat(el.getAttribute("data-category") || "") : "";
+  }
+  function apply(category) {
+    const lists = window["quarto-listings"] || {};
+    for (const id of Object.keys(lists)) {
+      const list = lists[id];
+      if (!list) continue;
+      if (!category && !year) { list.filter(); continue; }
+      list.filter(function (item) {
+        if (category) {
+          const v = item.values();
+          if (v.categories == null) return false;
+          if (!decodeCat(v.categories).split(",").includes(category)) return false;
+        }
+        return !year || (item.elm && item.elm.getAttribute("data-year") === year);
+      });
+    }
+  }
+  // Quarto calls this when a category is clicked: keep the chosen year too.
+  window.filterListingCategory = function (category) { apply(category); };
+  window.addEventListener("load", function () {
+    const lists = window["quarto-listings"] || {};
+    const list = lists[Object.keys(lists)[0]];
+    if (!list) return;
+    const counts = {};
+    for (const it of list.items) {
+      const y = it.elm && it.elm.getAttribute("data-year");
+      if (y) counts[y] = (counts[y] || 0) + 1;
+    }
+    const box = document.getElementById("news-years");
+    const years = Object.keys(counts).sort().reverse();
+    const make = (label, value, n) => {
+      const b = document.createElement("button");
+      b.type = "button"; b.className = "news-year" + (value === year ? " active" : "");
+      b.dataset.year = value;
+      b.innerHTML = label + (n ? " <span>(" + n + ")</span>" : "");
+      b.addEventListener("click", function () {
+        year = value;
+        box.querySelectorAll(".news-year").forEach(x => x.classList.toggle("active", x.dataset.year === year));
+        apply(currentCategory());
+      });
+      box.appendChild(b);
+    };
+    make("All years", "", list.items.length);
+    for (const y of years) make(y, y, counts[y]);
+  });
+})();
+</script>
+```
 
 ::: {#news}
 :::

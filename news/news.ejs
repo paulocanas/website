@@ -1,7 +1,7 @@
 <div class="list news-list">
 <% for (const item of items) { %>
-<div <%= metadataAttrs(item) %> class="news-item">
-<div class="news-date listing-date"><%= item.date %></div>
+<div <%= metadataAttrs(item) %> class="news-item" data-year="<%= String(item.date).slice(-4) %>">
+<div class="news-date listing-date"><%= item.when ? item.when : item.date %></div>
 <div class="news-text listing-title"><span class="pill"><%= item.categories[0] %></span><%= item.title %></div>
 </div>
 <% } %>
