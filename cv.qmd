@@ -1,0 +1,46 @@
+---
+title: "Curriculum vitae"
+---
+
+::: {.callout-note appearance="simple" icon=false}
+[Download the full CV (PDF)](files/CV_Paulo_Canas_Rodrigues.pdf){.btn .btn-primary}
+&nbsp; Also on [Lattes](http://lattes.cnpq.br/0029960374321970) and [CiênciaVitae](https://www.cienciavitae.pt/en/8913-6782-9095).
+:::
+
+## Education
+
+<dl class="timeline">
+<dt>2019</dt><dd>Habilitation (Doctor Habilitatus) in Mathematics, specialization in Statistics and Stochastic Processes, Instituto Superior Técnico, University of Lisbon</dd>
+<dt>2012</dt><dd>PhD in Statistics, Nova University of Lisbon – genotype-by-environment and QTL-by-environment interactions</dd>
+<dt>2007</dt><dd>MSc in Statistics, Instituto Superior Técnico, Technical University of Lisbon</dd>
+<dt>2003</dt><dd>BSc in Applied Mathematics (Statistics), Nova University of Lisbon, with honours</dd>
+</dl>
+
+## Positions
+
+<dl class="timeline">
+<dt>2013–</dt><dd>Professor, Department of Statistics, Federal University of Bahia, Brazil</dd>
+<dt>2025–2028</dt><dd>Extraordinary Professor, University of Pretoria, South Africa</dd>
+<dt>2026</dt><dd>Adjunct Professor, Universitas Airlangga, Indonesia</dd>
+<dt>2026</dt><dd>Visiting Professor, Institute for Mathematical Sciences, National University of Singapore</dd>
+<dt>2024</dt><dd>Visiting Professor, Universitas Islam Indonesia</dd>
+<dt>2023–2024</dt><dd>Visiting Professor, Monash University, Australia</dd>
+<dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), University of Tampere, Finland</dd>
+<dt>2012–2013</dt><dd>Assistant Professor, ISLA Campus Lisbon, Portugal</dd>
+<dt>2009–2012</dt><dd>Research Assistant, Biometris, Wageningen University, The Netherlands</dd>
+</dl>
+
+## In numbers
+
+- 150+ papers in refereed journals, 3 books and 7 book chapters ([publications](publications/index.qmd))
+- 136 invited conference talks and 91 seminars ([talks](talks.qmd))
+- 6 post-docs, 6 PhD and 27 MSc students supervised ([supervision](teaching.qmd))
+
+## Profiles
+
+[Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en) ·
+[ORCID](https://orcid.org/0000-0002-1248-9910) ·
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=7102639673) ·
+[Web of Science](https://www.webofscience.com/wos/author/record/D-5067-2009) ·
+[Lattes](http://lattes.cnpq.br/0029960374321970) ·
+[CiênciaVitae](https://www.cienciavitae.pt/en/8913-6782-9095)

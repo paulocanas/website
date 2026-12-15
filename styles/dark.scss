@@ -1,0 +1,16 @@
+/*-- scss:defaults --*/
+$primary: #5ec3d6;
+$link-color: #5ec3d6;
+$body-bg: #14181c;
+$body-color: #e3e7ea;
+$navbar-bg: #14181c;
+$navbar-fg: #e3e7ea;
+$navbar-hl: #5ec3d6;
+$footer-bg: #14181c;
+$font-family-sans-serif: "Source Sans 3", -apple-system, "Segoe UI", Roboto, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-font-weight: 600;
+
+/*-- scss:rules --*/
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap');
+.navbar { border-bottom: 1px solid #2a3036; }

@@ -1,0 +1,40 @@
+---
+title: "Publications"
+listing:
+  id: pubs
+  contents: publications.yml
+  template: publications.ejs
+  sort: "date desc"
+  categories: unnumbered
+  sort-ui: false
+  filter-ui: true
+  page-size: 400
+  fields: [title, author, venue, year, categories, doi]
+page-layout: full
+---
+
+```{=html}
+<div class="stat-row" id="pub-stats"></div>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // highlight my name in author lists
+  document.querySelectorAll(".pub-authors").forEach((el) => {
+    el.innerHTML = el.innerHTML.replace(/(Rodrigues, P\. ?C\.)/g, "<strong>$1</strong>");
+  });
+  const n = (t) => document.querySelectorAll(t ? `.pub-meta[data-type="${t}"]` : ".pub-meta").length;
+  const stats = [
+    [n(), "publications"],
+    [n("Journal article"), "journal articles"],
+    [n("Book") + n("Book chapter"), "books &amp; chapters"],
+    [n("Proceedings"), "proceedings papers"],
+  ];
+  document.getElementById("pub-stats").innerHTML = stats
+    .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
+});
+</script>
+```
+
+Search by title, author or journal, or use the categories on the right to filter by type of publication or research topic. The full list, including submitted work and other outputs, is in my [CV](../cv.qmd). For citation counts see [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+
+::: {#pubs}
+:::

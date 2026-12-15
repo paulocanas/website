@@ -1,0 +1,6 @@
+---
+title: "Visiting Professor at Monash University"
+date: 2023-11-20
+categories: [Visit]
+---
+I started a six-month visit to Monash University, Melbourne, Australia, working on time series forecasting with Rob Hyndman, supported by CAPES PrInt.

@@ -1,0 +1,52 @@
+---
+title: "Research"
+---
+
+My work develops statistical and machine-learning methods for complex data, with a strong emphasis on forecasting and on methods that are useful in practice. Much of it is collaborative, with students and colleagues in Brazil, Europe, Africa, Asia and Latin America.
+
+## Research themes
+
+**Time series forecasting.**
+Singular spectrum analysis (SSA) and its multivariate, robust and hybrid extensions; combinations of statistical models with neural networks and transformers; hierarchical forecast reconciliation; prediction intervals for deep-learning forecasts. Applications include air quality, wildfires, electricity demand, financial markets and inflation.
+
+**Statistical learning and AI.**
+Machine and deep learning for prediction and classification, interpretability, and the statistical foundations of large language models.
+
+**High-dimensional and robust multivariate methods.**
+Low-rank and weighted low-rank approximations, robust singular value decomposition, principal component methods and dimension reduction.
+
+**Genotype-by-environment interaction.**
+AMMI, weighted AMMI, robust AMMI and GGE models to understand genotype-by-environment and QTL-by-environment interaction in plant breeding, and machine learning for genomic prediction.
+
+**Applications.**
+Environmental and climate data, energy, health and medicine, agriculture, economics and sports analytics.
+
+Browse the [publications](publications/index.qmd) by topic to see papers in each area.
+
+## Statistical Learning Laboratory (SaLLy)
+
+I founded the **Statistical Learning Laboratory ([SaLLy](http://www.sally.ufba.br))** at UFBA in 2020 and have directed it since. SaLLy brings together my research group (post-docs, PhD, MSc and undergraduate students) and collaborators, and works on research, training and consultancy in statistics and data science.
+
+[SaLLy website](http://www.sally.ufba.br) · [LinkedIn](https://www.linkedin.com/company/88682389/) · [Instagram](https://www.instagram.com/sally.laboratory/)
+
+I also lead the CNPq research group *Statistics and Data Science* at UFBA.
+
+## Selected research projects
+
+<dl class="timeline">
+<dt>2026–2030</dt><dd>CNPq Research Productivity Fellowship (PQ-B): inference and predictive modelling in complex time series with statistical, hybrid and LLM-based models. PI.</dd>
+<dt>2025–2030</dt><dd>National Institute of Science and Technology in Digital Democracy (INCT.DD), CNPq. Associate researcher.</dd>
+<dt>2026–2030</dt><dd>Biomarkers of gut dysbiosis and immunosenescence for risk stratification in breast cancer survivors, CNPq/Decit. Researcher.</dd>
+<dt>2021–2031</dt><dd>Millennium Institute for Intelligent Healthcare Engineering (iHealth), ANID, Chile. Researcher.</dd>
+<dt>2023–2026</dt><dd>CNPq Research Productivity Fellowship (PQ-2): machine learning and deep learning methods for genomic prediction. PI.</dd>
+<dt>2023–2024</dt><dd>CAPES PrInt Senior Visiting Professor, Monash University: hybrid and hierarchical models for time series forecasting and spatio-temporal modelling. PI.</dd>
+<dt>2013–2015</dt><dd>STATinGEN – Strategies to understand genotype-by-environment interaction, FCT Portugal. PI.</dd>
+</dl>
+
+The complete list of projects is in my [CV](cv.qmd).
+
+## Software
+
+- [**ssa.hts**](https://github.com/paulocanas/ssa.hts) – hierarchical time series forecasting using singular spectrum analysis (R, in development).
+- **DFA** – detrended fluctuation analysis (registered software, INPI Brazil, 2020).
+- **wammi** – weighted AMMI models for genotype-by-environment data (R).

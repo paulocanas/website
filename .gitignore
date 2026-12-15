@@ -1,0 +1,7 @@
+/.quarto/
+_site/
+_freeze/
+/publications/publications.yml
+.DS_Store
+
+**/*.quarto_ipynb

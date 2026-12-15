@@ -1,0 +1,52 @@
+---
+title: "Service"
+---
+
+## Scientific societies
+
+<dl class="timeline">
+<dt>2025–2027</dt><dd>President, International Association for Statistical Computing (IASC); President-Elect 2023–2025</dd>
+<dt>2023–2025</dt><dd>President, International Society for Business and Industrial Statistics (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
+<dt>2023–2027</dt><dd>Council Member, International Statistical Institute (ISI); also 2015–2019</dd>
+<dt>2021–2023</dt><dd>Founding Chair, ISI Special Interest Group on Data Science (2025 ISI Service Award)</dd>
+<dt>2021–2029</dt><dd>Member of the Representative Council, International Biometric Society (IBS)</dd>
+<dt>2018–2022</dt><dd>President, Brazilian Region of the International Biometric Society (RBras)</dd>
+<dt>2017–2019</dt><dd>Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
+<dt>2013–2017</dt><dd>Chair, ISI Young Statisticians Committee</dd>
+<dt>2025–</dt><dd>Country representative (Brazil), Society of Algorithmic Intelligence (SoAI)</dd>
+</dl>
+
+## Editorial work
+
+<dl class="timeline">
+<dt>2021–</dt><dd>Co-Editor, *Computational Statistics* (Associate Editor 2018–2020)</dd>
+<dt>2021–</dt><dd>Co-Editor, *Brazilian Journal of Biometrics*</dd>
+<dt>2013–</dt><dd>Co-Editor, *Biometrical Letters*</dd>
+<dt>2013–</dt><dd>Managing Editor, *Statistics, Optimization and Information Computing*</dd>
+<dt>2021–</dt><dd>Associate Editor, *Brazilian Journal of Probability and Statistics*</dd>
+<dt>2024–</dt><dd>Associate Editor, *Journal of Data Science, Statistics, and Visualisation*</dd>
+<dt>2020–</dt><dd>Editorial board member of *Stats*, *Journal of Applied Statistics: Environmental Statistics and Data Science* and several other journals</dd>
+</dl>
+
+Guest editor of special issues of *Entropy*, *Stats*, *JDSSV*, *Applied Stochastic Models in Business and Industry* and the *Brazilian Journal of Biometrics*.
+
+## Academic leadership at UFBA
+
+<dl class="timeline">
+<dt>2020–</dt><dd>Director, Statistical Learning Laboratory (SaLLy)</dd>
+<dt>2018–</dt><dd>Co-founder and Vice-Coordinator, Specialization in Data Science and Big Data</dd>
+<dt>2025–2027</dt><dd>Member of the Scientific Board, MSc/PhD in Statistics and Data Science</dd>
+<dt>2022–2023</dt><dd>Head of the Department of Statistics</dd>
+<dt>2019–2023</dt><dd>Coordinator of the proposal for the MSc and PhD program in Statistics and Data Science, the first of its kind in Brazil</dd>
+</dl>
+
+## Awards and recognition (selection)
+
+- First place, UFBA Undergraduate Research Award, Multidisciplinary category (2026, as supervisor)
+- IBS Distinguished Lecture (2025)
+- ISI Service Award (2025)
+- Web of Science Highly Cited Papers (2025)
+- Outstanding Paper in Crop Breeding and Genetics, Crop Science Society of America (2022)
+- First place, IASC Data Analysis Competition (2021)
+- Elected Member of the International Statistical Institute (2011)
+- ERS-IASC Young Researcher Award, COMPSTAT 2008

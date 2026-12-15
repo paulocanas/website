@@ -1,0 +1,64 @@
+---
+title: "Paulo Canas Rodrigues"
+subtitle: "Professor of Statistics · Federal University of Bahia, Brazil"
+image: images/photo-placeholder.svg
+image-alt: "Photo of Paulo Canas Rodrigues"
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: mortarboard-fill
+      text: Google Scholar
+      href: https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en
+    - text: ORCID
+      href: https://orcid.org/0000-0002-1248-9910
+    - text: Lattes
+      href: http://lattes.cnpq.br/0029960374321970
+    - text: Scopus
+      href: https://www.scopus.com/authid/detail.uri?authorId=7102639673
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/paulocanas/
+    - icon: file-earmark-pdf
+      text: CV (PDF)
+      href: files/CV_Paulo_Canas_Rodrigues.pdf
+listing:
+  id: recent-news
+  contents: news/posts
+  sort: "date desc"
+  type: table
+  max-items: 5
+  fields: [date, title]
+  field-display-names:
+    date: ""
+    title: ""
+  date-format: "MMM YYYY"
+  sort-ui: false
+  filter-ui: false
+---
+
+I am a statistician working at the intersection of statistics, machine learning and artificial intelligence. I am a Professor in the Department of Statistics at the [Federal University of Bahia](https://www.ufba.br) (UFBA), Salvador, Brazil, where I founded and direct the **Statistical Learning Laboratory ([SaLLy](http://www.sally.ufba.br))**.
+
+My research focuses on **time series forecasting** (including singular spectrum analysis, hybrid and neural network models), **high-dimensional and robust multivariate methods**, and **genotype-by-environment interaction** in plant breeding, with applications in environmental sciences, energy, health and finance.
+
+I hold a PhD in Statistics (2012) from Nova University of Lisbon and a Habilitation in Mathematics (2019) from Instituto Superior Técnico, University of Lisbon. Before joining UFBA in 2013, I worked at Wageningen University (The Netherlands), and from 2015 to 2019 I was Research Director of the Center for Applied Statistics and Data Analytics (CAST) at the University of Tampere, Finland.
+
+### Current roles
+
+::: {.roles}
+- President, [International Association for Statistical Computing](https://iasc-isi.org) (IASC), 2025–2027
+- Past-President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS)
+- Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI)
+- Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)
+- Co-Editor, *Computational Statistics*, *Brazilian Journal of Biometrics* and *Biometrical Letters*
+- Extraordinary Professor, University of Pretoria, South Africa (2025–2028)
+- CNPq Research Productivity Fellow (PQ-B)
+:::
+
+### Recent news
+
+::: {#recent-news}
+:::
+
+[All news →](news/index.qmd)

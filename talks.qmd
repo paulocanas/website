@@ -1,0 +1,30 @@
+---
+title: "Talks"
+---
+
+```{=html}
+<div class="stat-row">
+  <div><div class="n">136</div><div class="l">invited conference talks</div></div>
+  <div><div class="n">91</div><div class="l">seminars &amp; other invited talks</div></div>
+  <div><div class="n">58</div><div class="l">contributed talks</div></div>
+  <div><div class="n">23</div><div class="l">courses &amp; workshops</div></div>
+</div>
+```
+
+## Recent invited talks
+
+<dl class="timeline">
+<dt>Dec 2026</dt><dd>*From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*. Statistics Week Taiwan 2026, Taipei.</dd>
+<dt>Dec 2026</dt><dd>*Time Series Forecasting: From Classical Models to RNNs and Transformers*. Joint Research Meeting of StatFin and ISBIS 2026, Chennai, India.</dd>
+<dt>Oct 2026</dt><dd>*Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World*. Plenary, SPSTAt 2026, Iligan City, Philippines.</dd>
+<dt>Sep 2026</dt><dd>*Why AI Still Needs Statistics: Inference, Uncertainty, and Trust in Modern Learning Systems*. IntelligenceX 2026, Singapore.</dd>
+<dt>Sep 2026</dt><dd>*From Inference to Intelligence*. Keynote, 9th International Conference on Mathematics and Statistics (ICoMS 2026), Paris (online).</dd>
+<dt>Aug 2026</dt><dd>*Multivariate Reconciliation for Hierarchical Time Series*. COMPSTAT 2026, Athens, Greece.</dd>
+<dt>Aug 2026</dt><dd>*From Data to Decisions: Statistics, AI, and Real-World Applications*. Keynote, ICBAIT 2026, Changsha, China.</dd>
+<dt>Aug 2026</dt><dd>*From Inference to Intelligence*. Keynote, ICoSDIA 2026, Surakarta, Indonesia.</dd>
+<dt>Dec 2025</dt><dd>*The Role of Singular Spectrum Analysis in Hybrid Time Series Forecasting Methods*. 13th Conference of the IASC-ARS, Ho Chi Minh City, Vietnam.</dd>
+<dt>Nov 2025</dt><dd>*From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*. IBS Distinguished Lecture.</dd>
+<dt>Nov 2025</dt><dd>*Multivariate Reconciliation for Hierarchical Time Series*. IX Latin American Conference on Statistical Computing (LACSC 2025), Valparaíso, Chile.</dd>
+</dl>
+
+The complete list of talks, seminars and posters is in my [CV](cv.qmd).

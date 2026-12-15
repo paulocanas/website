@@ -1,0 +1,61 @@
+project:
+  type: website
+  output-dir: _site
+  pre-render: _scripts/bib2listing.py
+  resources:
+    - CNAME
+    - files/
+
+website:
+  title: "Paulo Canas Rodrigues"
+  description: "Statistician and data scientist. Professor at the Federal University of Bahia and Director of the Statistical Learning Laboratory (SaLLy)."
+  site-url: https://www.paulocanas.org
+  favicon: images/favicon.svg
+  page-navigation: false
+  open-graph: true
+  navbar:
+    left:
+      - text: News
+        href: news/index.qmd
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications/index.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: Service
+        href: service.qmd
+      - text: CV
+        href: cv.qmd
+    right:
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: https://www.linkedin.com/in/paulocanas/
+        aria-label: LinkedIn
+      - icon: github
+        href: https://github.com/paulocanas
+        aria-label: GitHub
+      - icon: envelope-fill
+        href: mailto:paulocanas@gmail.com
+        aria-label: Email
+  page-footer:
+    left: "© 2026 Paulo Canas Rodrigues"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      light: [cosmo, styles/light.scss]
+      dark: [cosmo, styles/dark.scss]
+    css: styles/custom.css
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: true
+    lang: en
+
+execute:
+  freeze: auto
