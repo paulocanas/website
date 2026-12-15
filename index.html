@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-243915790b2308168c068a4a3284b105.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-bcd449dcff9fa309a63efd4fd20d7349.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-243915790b2308168c068a4a3284b105.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c6c3d872a365e2a323f2ee02caea99f2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-6d406ab41afdca2a819a44c7f24a8d1f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c6c3d872a365e2a323f2ee02caea99f2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -91,10 +91,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-date','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
+      valueNames: ['listing-title','listing-date','listing-categories','listing-when',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-date","listing-categories"],
+      searchColumns: ["listing-title","listing-date","listing-categories","listing-when"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -446,7 +446,7 @@ window.Quarto = {
 <h3 class="anchored" data-anchor-id="recent-news">Recent news</h3>
 <div id="listing-recent-news" class="quarto-listing quarto-listing-container-custom">
 <div class="list news-list">
-<div class="news-item" data-index="0" data-categories="VGFsaw==" data-listing-date-sort="1797206400000">
+<div class="news-item" data-index="0" data-categories="VGFsaw==" data-listing-date-sort="1797206400000" data-year="2026">
 <div class="news-date listing-date">
 Dec 2026
 </div>
@@ -454,7 +454,15 @@ Dec 2026
 <span class="pill">Talk</span>Invited talk at Statistics Week Taiwan 2026, Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.
 </div>
 </div>
-<div class="news-item" data-index="1" data-categories="VGFsaw==" data-listing-date-sort="1796601600000">
+<div class="news-item" data-index="1" data-categories="UHVibGljYXRpb24=" data-listing-date-sort="1796947200000" data-year="2026">
+<div class="news-date listing-date">
+Dec 2026
+</div>
+<div class="news-text listing-title">
+<span class="pill">Publication</span>New paper in <em>Frontiers in Environmental Science</em>: <a href="https://doi.org/10.3389/fenvs.2026.1930840">“Machine Learning-Augmented Estimation of the Distribution Function for Environmental Monitoring Networks under Non-Response: A Dual Auxiliary-Information Approach”</a>.
+</div>
+</div>
+<div class="news-item" data-index="2" data-categories="VGFsaw==" data-listing-date-sort="1796601600000" data-year="2026">
 <div class="news-date listing-date">
 Dec 2026
 </div>
@@ -462,7 +470,7 @@ Dec 2026
 <span class="pill">Talk</span>Invited talk at the joint StatFin–ISBIS 2026 meeting, Chennai, India: “Time Series Forecasting: From Classical Models to RNNs and Transformers”.
 </div>
 </div>
-<div class="news-item" data-index="2" data-categories="QXdhcmQ=" data-listing-date-sort="1795564800000">
+<div class="news-item" data-index="3" data-categories="QXdhcmQ=" data-listing-date-sort="1795564800000" data-year="2026">
 <div class="news-date listing-date">
 Nov 2026
 </div>
@@ -470,7 +478,15 @@ Nov 2026
 <span class="pill">Award</span>F.O. Silva’s undergraduate project “Data Science and Spatio-Temporal Modeling and Forecasting for Disasters” won first place in the Multidisciplinary category of UFBA’s 2026 Undergraduate Research Award (PIBIC/PIBITI).
 </div>
 </div>
-<div class="news-item" data-index="3" data-categories="U3R1ZGVudHM=" data-listing-date-sort="1794700800000">
+<div class="news-item" data-index="4" data-categories="U2VtaW5hcg==" data-listing-date-sort="1795132800000" data-year="2026">
+<div class="news-date listing-date">
+Nov 2026
+</div>
+<div class="news-text listing-title">
+<span class="pill">Seminar</span>Seminar at the University of Chiang Mai, Chiang Mai, Thailand: “Statistics in the Age of Artificial Intelligence: New Tools and Shared Foundations”.
+</div>
+</div>
+<div class="news-item" data-index="5" data-categories="U3R1ZGVudHM=" data-listing-date-sort="1794700800000" data-year="2026">
 <div class="news-date listing-date">
 Nov 2026
 </div>
@@ -478,52 +494,28 @@ Nov 2026
 <span class="pill">Students</span>Matheus Meirelles defended an MSc thesis on bootstrap prediction intervals for transformer-based models at UFBA.
 </div>
 </div>
-<div class="news-item" data-index="4" data-categories="VGFsaw==" data-listing-date-sort="1793232000000">
+<div class="news-item" data-index="6" data-categories="U2VtaW5hcg==" data-listing-date-sort="1794182400000" data-year="2026">
 <div class="news-date listing-date">
-Oct 2026
+Nov 2026
 </div>
 <div class="news-text listing-title">
-<span class="pill">Talk</span>Plenary lecture (online) at the Jornada Científica UPG Ingeniería y Arquitectura, Universidad Peruana Unión, Lima, Peru: “La estadística en la era de la inteligencia artificial: nuevas herramientas y fundamentos compartidos”.
+<span class="pill">Seminar</span>Seminar (online) at the State University of São Paulo, Botucatu, São Paulo, Brazil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”.
 </div>
 </div>
-<div class="news-item" data-index="5" data-categories="VGFsaw==" data-listing-date-sort="1792368000000">
+<div class="news-item" data-index="7" data-categories="UHVibGljYXRpb24=" data-listing-date-sort="1793664000000" data-year="2026">
 <div class="news-date listing-date">
-Oct 2026
+Nov 2026
 </div>
 <div class="news-text listing-title">
-<span class="pill">Talk</span>Plenary talk at SPSTAt 2026, Iligan City, Philippines: “Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World”.
+<span class="pill">Publication</span>New paper in <em>Stats</em>: <a href="https://doi.org/10.3390/stats9060124">“An Adaptive Generalized M-Ridge Estimator with Bounded Influence for Contaminated Multicollinear Data”</a>.
 </div>
 </div>
-<div class="news-item" data-index="6" data-categories="VGFsaw==" data-listing-date-sort="1790208000000">
+<div class="news-item" data-index="8" data-categories="UHVibGljYXRpb24=" data-listing-date-sort="1793664000000" data-year="2026">
 <div class="news-date listing-date">
-Sep 2026
+Nov 2026
 </div>
 <div class="news-text listing-title">
-<span class="pill">Talk</span>Invited talk at IntelligenceX 2026, Singapore: “Why AI Still Needs Statistics: Inference, Uncertainty, and Trust in Modern Learning Systems”.
-</div>
-</div>
-<div class="news-item" data-index="7" data-categories="VGFsaw==" data-listing-date-sort="1789084800000">
-<div class="news-date listing-date">
-Sep 2026
-</div>
-<div class="news-text listing-title">
-<span class="pill">Talk</span>Keynote (online) at ICoMS 2026, Paris, France: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.
-</div>
-</div>
-<div class="news-item" data-index="8" data-categories="VmlzaXQ=" data-listing-date-sort="1788220800000">
-<div class="news-date listing-date">
-Sep 2026
-</div>
-<div class="news-text listing-title">
-<span class="pill">Visit</span>Started a three-month visit as Visiting Professor at the Institute for Mathematical Sciences, National University of Singapore.
-</div>
-</div>
-<div class="news-item" data-index="9" data-categories="VGFsaw==" data-listing-date-sort="1788220800000">
-<div class="news-date listing-date">
-Sep 2026
-</div>
-<div class="news-text listing-title">
-<span class="pill">Talk</span>Invited talk (online) at ICoMCoS 2026, Surabaya, Indonesia: “From Data to Intelligence: The Evolving Role of Mathematics, Computer Science, and Statistics in the Age of AI”.
+<span class="pill">Publication</span>New paper in <em>IEEE Access</em>: <a href="https://doi.org/10.1109/ACCESS.2026.3749445">“Robust Statistical Feature Selection for Binary Classification of High-Dimensional Gene Expression Data”</a>.
 </div>
 </div>
 </div>

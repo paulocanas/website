@@ -118,3 +118,11 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 .past-confs li { margin: .15rem 0; }
 .past-confs .pc-meta { color: #6c757d; font-size: .9em; }
 .past-confs li { margin: .45rem 0; }
+
+/* News: year filter */
+.news-years { display: flex; flex-wrap: wrap; gap: .4rem; margin: .6rem 0 1rem; }
+.news-year { border: 1px solid rgba(127,127,127,.35); background: transparent; color: var(--bs-body-color); border-radius: 4px; padding: .3rem .6rem; font-size: .92rem; cursor: pointer; }
+.news-year span { opacity: .6; font-size: .85em; }
+.news-year:hover { border-color: var(--bs-primary); color: var(--bs-primary); }
+.news-year.active { background: var(--bs-primary); border-color: var(--bs-primary); color: #fff; }
+.news-year.active span { opacity: .85; }
