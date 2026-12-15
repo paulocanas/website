@@ -8,12 +8,12 @@ title: "Service"
 <dt>2025–2027</dt><dd>President, [International Association for Statistical Computing](https://iasc-isi.org) (IASC); President-Elect 2023–2025</dd>
 <dt>2023–2025</dt><dd>President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
 <dt>2023–2027</dt><dd>Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI); also 2015–2019</dd>
-<dt>2021–2023</dt><dd>Founding Chair, ISI Special Interest Group on Data Science (2025 ISI Service Award)</dd>
+<dt>2021–2023</dt><dd>Founding Chair, [ISI Special Interest Group on Data Science](https://isi-web.org/committee/special-interest-group-data-science) (2025 ISI Service Award)</dd>
 <dt>2021–2029</dt><dd>Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)</dd>
 <dt>2018–2022</dt><dd>President, [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (RBras)</dd>
 <dt>2020–2024</dt><dd>Council Member, [Brazilian Statistical Association](https://www.redeabe.org.br) (ABE)</dd>
-<dt>2017–2019</dt><dd>Co-founder and Chair, IASC Latin American Regional Section (founding chair of its organizing committee, 2015–2016)</dd>
-<dt>2013–2017</dt><dd>Chair, ISI Young Statisticians Committee</dd>
+<dt>2017–2019</dt><dd>Co-founder and Chair, [IASC Latin American Regional Section](https://iasc-isi.org/lars-mission/) (founding chair of its organizing committee, 2015–2016)</dd>
+<dt>2013–2017</dt><dd>Chair, [ISI Young Statisticians Committee](https://isi-web.org/committee/young-statisticians-committee)</dd>
 <dt>2025–</dt><dd>Country representative (Brazil), [Society of Algorithmic Intelligence](https://www.soc-ai.org) (SoAI)</dd>
 </dl>
 
@@ -31,16 +31,16 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 <dt>2020–</dt><dd>Editorial Board, [*Stats*](https://www.mdpi.com/journal/stats)</dd>
 </dl>
 
-**Associate editor and editor for** [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org), [*Journal of Applied Statistics: Environmental Statistics and Data Science*](https://www.tandfonline.com/tjes), [*Indonesian Journal of Applied Statistics*](https://jurnal.uns.ac.id/ijas), [*Bahia Análise & Dados*](https://www.ba.gov.br/sei), *International Journal of Intelligent Technologies & Innovative Practices* and *International Journal of Epidemiology and Health Sciences*.
+**Associate editor and editor for** [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org), [*Journal of Applied Statistics: Environmental Statistics and Data Science*](https://www.tandfonline.com/tjes), [*Indonesian Journal of Applied Statistics*](https://jurnal.uns.ac.id/ijas), [*Bahia Análise & Dados*](https://www.ba.gov.br/sei), [*International Journal of Intelligent Technologies & Innovative Practices*](https://ijitip.or.kr) and [*International Journal of Epidemiology and Health Sciences*](https://www.ijehs.com).
 
-**Guest editor of special issues in** [*Entropy*](https://www.mdpi.com/journal/entropy), [*Stats*](https://www.mdpi.com/journal/stats), [*Frontiers in Artificial Intelligence*](https://www.frontiersin.org/journals/artificial-intelligence), [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ), [*Bahia Análise & Dados*](https://www.ba.gov.br/sei), [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025), [*Chilean Journal of Statistics*](https://soche.cl/chjs), [*Journal of Statistical Computation and Simulation*](https://www.tandfonline.com/journals/gscs20), [*Communications in Statistics – Simulation and Computation*](https://www.tandfonline.com/journals/lssp20) and [*Communications in Statistics – Theory and Methods*](https://www.tandfonline.com/journals/lsta20).
+**Guest editor of special issues in** [*Entropy*](https://www.mdpi.com/journal/entropy), [*Stats*](https://www.mdpi.com/journal/stats), [*Frontiers in Artificial Intelligence*](https://www.frontiersin.org/journals/artificial-intelligence), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ), [*Bahia Análise & Dados*](https://www.ba.gov.br/sei), [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025), [*Chilean Journal of Statistics*](https://soche.cl/chjs), [*Journal of Statistical Computation and Simulation*](https://www.tandfonline.com/journals/gscs20), [*Communications in Statistics – Simulation and Computation*](https://www.tandfonline.com/journals/lssp20) and [*Communications in Statistics – Theory and Methods*](https://www.tandfonline.com/journals/lsta20).
 
-## Academic leadership at UFBA
+## Academic leadership at [UFBA](https://www.ufba.br)
 
 <dl class="timeline">
-<dt>2020–</dt><dd>Director, Statistical Learning Laboratory (SaLLy)</dd>
-<dt>2018–</dt><dd>Co-founder and Vice-Coordinator, Specialization in Data Science and Big Data</dd>
-<dt>2025–2027</dt><dd>Member of the Scientific Board, MSc/PhD in Statistics and Data Science</dd>
-<dt>2022–2023</dt><dd>Head of the Department of Statistics</dd>
-<dt>2019–2023</dt><dd>Coordinator of the proposal for the MSc and PhD program in Statistics and Data Science, the first of its kind in Brazil</dd>
+<dt>2020–</dt><dd>Director, [Statistical Learning Laboratory (SaLLy)](https://www.sally.ufba.br)</dd>
+<dt>2018–</dt><dd>Co-founder and Vice-Coordinator, [Specialization in Data Science and Big Data](https://est.ufba.br/pt-br/pos-graduacao)</dd>
+<dt>2025–2026</dt><dd>Member of the Scientific Board, [MSc/PhD in Statistics and Data Science](https://pgecd.ufba.br)</dd>
+<dt>2022–2023</dt><dd>Head of the [Department of Statistics](https://est.ufba.br)</dd>
+<dt>2019–2023</dt><dd>Coordinator of the proposal for the [MSc and PhD program in Statistics and Data Science](https://pgecd.ufba.br), the first of its kind in Brazil</dd>
 </dl>
