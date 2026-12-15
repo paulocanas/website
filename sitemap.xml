@@ -1,39 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://www.paulocanas.org/news/index.html</loc>
-    <lastmod>2026-12-15T05:20:22.668Z</lastmod>
+    <loc>https://www.paulocanas.org/cv.html</loc>
+    <lastmod>2026-12-15T05:23:20.563Z</lastmod>
   </url>
   <url>
-    <loc>https://www.paulocanas.org/publications/index.html</loc>
-    <lastmod>2026-12-15T05:20:22.669Z</lastmod>
+    <loc>https://www.paulocanas.org/news/index.html</loc>
+    <lastmod>2026-12-15T05:23:20.567Z</lastmod>
   </url>
   <url>
     <loc>https://www.paulocanas.org/index.html</loc>
-    <lastmod>2026-12-15T05:20:22.668Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/service.html</loc>
-    <lastmod>2026-12-15T05:20:22.669Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/research.html</loc>
-    <lastmod>2026-12-15T05:20:22.669Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/cv.html</loc>
-    <lastmod>2026-12-15T05:20:22.664Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/talks.html</loc>
-    <lastmod>2026-12-15T05:20:22.669Z</lastmod>
-  </url>
-  <url>
-    <loc>https://www.paulocanas.org/teaching.html</loc>
-    <lastmod>2026-12-15T05:20:22.669Z</lastmod>
+    <lastmod>2026-12-15T05:23:20.567Z</lastmod>
   </url>
   <url>
     <loc>https://www.paulocanas.org/awards.html</loc>
-    <lastmod>2026-12-15T05:20:22.664Z</lastmod>
+    <lastmod>2026-12-15T05:23:20.563Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/publications/index.html</loc>
+    <lastmod>2026-12-15T05:23:20.568Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/research.html</loc>
+    <lastmod>2026-12-15T05:23:20.569Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/service.html</loc>
+    <lastmod>2026-12-15T05:23:20.569Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/teaching.html</loc>
+    <lastmod>2026-12-15T05:23:20.569Z</lastmod>
+  </url>
+  <url>
+    <loc>https://www.paulocanas.org/talks.html</loc>
+    <lastmod>2026-12-15T05:23:20.569Z</lastmod>
   </url>
 </urlset>
