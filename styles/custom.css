@@ -81,3 +81,7 @@ dl.timeline dd { margin-left: 9rem; margin-bottom: .45rem; }
 @media (max-width: 900px) { .map-grid { grid-template-columns: 1fr; } }
 .map-cell .worldmap { margin-top: .3rem; }
 .map-list summary { cursor: pointer; color: var(--bs-primary, #0f5c6e); margin-bottom: .5rem; }
+
+/* Lattes logo in the navbar (icon from Academicons, SIL OFL 1.1) */
+.navbar a.nav-link[href*="lattes.cnpq.br"] .menu-text { display: inline-block; width: 1.05em; height: 1.2em; vertical-align: -0.3em; overflow: hidden; text-indent: 200%; white-space: nowrap;
+  background-color: currentColor; -webkit-mask: url(../images/lattes.svg) center / contain no-repeat; mask: url(../images/lattes.svg) center / contain no-repeat; }
