@@ -30,7 +30,7 @@ title: "Curriculum vitae"
 <dt>2015–2019</dt><dd>Research Director, Center for Applied Statistics and Data Analytics (CAST), [University of Tampere](https://www.tuni.fi) (now Tampere University), Finland; Visiting Professor in 2015 and lecturer in 2017–2019</dd>
 <dt>2013–2014</dt><dd>Research Associate, [Universidade Europeia](https://www.europeia.pt), Lisbon, Portugal</dd>
 <dt>2012–2015</dt><dd>Research Associate, [Center for Mathematics and Applications (NOVA Math)](https://novamath.fct.unl.pt), [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
-<dt>2012–2013</dt><dd>Assistant Professor, ISLA Campus Lisbon, Portugal</dd>
+<dt>2012–2013</dt><dd>Assistant Professor, [ISLA Campus Lisbon](https://www.europeia.pt), Portugal</dd>
 <dt>2011–2012</dt><dd>Lecturer, [Wageningen University & Research](https://www.wur.nl), The Netherlands</dd>
 <dt>2009–2012</dt><dd>Research Assistant, Biometris, [Wageningen University & Research](https://www.wur.nl), The Netherlands; Teaching Assistant 2009–2010</dd>
 <dt>2003–2007</dt><dd>Teaching Assistant, [NOVA School of Science and Technology](https://www.fct.unl.pt), [Nova University of Lisbon](https://www.unl.pt), Portugal</dd>
