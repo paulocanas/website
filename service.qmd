@@ -45,4 +45,4 @@ Guest editor of special issues of *Entropy*, *Stats*, *JDSSV*, *Applied Stochast
 
 ## Awards
 
-The full list of awards and honours is on the [CV](cv.qmd#awards-and-honours) page.
+The full list of awards and honours is on the [Awards](awards.qmd) page.

@@ -1,0 +1,72 @@
+---
+title: "Awards & honours"
+---
+
+```{=html}
+<div class="stat-row">
+  <div><div class="n">25</div><div class="l">awards, prizes &amp; honours</div></div>
+  <div><div class="n">9</div><div class="l">of them won by my students</div></div>
+  <div><div class="n">3</div><div class="l">Highly Cited Papers</div></div>
+  <div><div class="n">13</div><div class="l">fellowships &amp; grants</div></div>
+</div>
+```
+
+This is the complete list from my CV, with the most notable distinctions first.
+
+## Major distinctions
+
+<dl class="timeline">
+<dt>2025</dt><dd>**IBS Distinguished Lecture**, [International Biometric Society](https://www.biometricsociety.org). Lecture: *From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*.</dd>
+<dt>2025</dt><dd>**Service Award**, [International Statistical Institute](https://www.isi-web.org), for leadership and service as Chair of the ISI Special Interest Group on Data Science.</dd>
+<dt>2025</dt><dd>**Highly Cited Paper**, Web of Science: [Forecasting of inflation based on univariate and multivariate time series models](https://doi.org/10.3390/math13071121), *Mathematics* 13, 1121.</dd>
+<dt>2025</dt><dd>**Highly Cited Paper**, Web of Science: [Statistical modeling to improve time series forecasting using machine learning, time series and hybrid models: Bitcoin price forecasting](https://doi.org/10.3390/math12233666), *Mathematics* 12, 3666.</dd>
+<dt>2025</dt><dd>**Highly Cited Paper**, Web of Science: [Forecasting day-ahead Brent crude oil prices using hybrid combinations of time series models](https://doi.org/10.3390/math11163548), *Mathematics* 11, 3548.</dd>
+<dt>2022</dt><dd>**Outstanding Paper in Crop Breeding and Genetics**, [Crop Science Society of America](https://www.crops.org), for [Rodrigues et al., *Crop Science* 61:1826–1842 (2021)](https://doi.org/10.1002/csc2.20476).</dd>
+<dt>2021</dt><dd>**1st place, IASC Data Analysis Competition**, [International Association for Statistical Computing](https://iasc-isi.org), with J.S. Pimentel, R. Bulhões and V. Mesquita: *Spatio-temporal modelling of Brazilian wildfires*.</dd>
+<dt>2011</dt><dd>**Elected Member**, International Statistical Institute.</dd>
+<dt>2008</dt><dd>**ERS-IASC Young Researcher Award**, European Regional Section of the IASC, for the best paper by a young statistician at COMPSTAT 2008, Porto (*Monitoring calibration of the singular spectrum analysis method*, with M. de Carvalho).</dd>
+</dl>
+
+## Other awards and prizes
+
+<dl class="timeline">
+<dt>2019</dt><dd>**Best Paper Award**, 2nd International Conference and Workshop on Telecommunication, Computing, Electrical, Electronics and Control (ICW-Telkomnika), for *SSA-based hybrid forecasting models and applications* (with W. Sulandari, Subanar, Suhartono, H. Utami and M.H. Lee).</dd>
+<dt>2011</dt><dd>**Mat Triad Young Scientists Award**, Mat Triad 2011, Tomar, Portugal, for the best talk by a young scientist (*Weighted singular value decomposition and application to the study of QTL by environment interactions*).</dd>
+<dt>2010</dt><dd>**LinStat Young Scientists Award**, LinStat 2010, Tomar, Portugal, for the best poster by a young scientist (*Orthogonal families for one and two tier prime basis factorials*).</dd>
+<dt>2009</dt><dd>**SPE Prize 2009**, [Portuguese Statistical Society](https://www.spestatistica.pt), for the best paper by a young statistician (*Recurrent imputation method: singular spectrum analysis with missing values*, with M. de Carvalho).</dd>
+<dt>2007</dt><dd>**Elected National Participant** for Portugal, European Regional Committee of the Bernoulli Society, 15th European Young Statisticians Meeting, Castro Urdiales, Spain.</dd>
+<dt>2006</dt><dd>**Honourable Mention**, EQS 2006 – V Conference on Statistics and Quality in Health, Lisbon (*Nonlinear principal components: an application to heart failure data*, with J. Branco).</dd>
+<dt>2004</dt><dd>**Prize** for the second-best graduate in Mathematics of 2002/2003, Faculty of Sciences and Technology, [Nova University of Lisbon](https://www.unl.pt).</dd>
+</dl>
+
+## Awards won by my students
+
+<dl class="timeline">
+<dt>2026</dt><dd>**1st place, Multidisciplinary category**, UFBA Undergraduate Research Award (PIBIC/PIBITI): F.O. Silva, *Data science and spatio-temporal modeling and forecasting for disasters*.</dd>
+<dt>2025</dt><dd>**Honourable mention**, UFBA Best MSc Thesis Award in Exact and Natural Sciences: K.L.S. Silva, *Analysis and forecasting of particulate matter in Minas Gerais using statistical models, neural networks and hybrid approaches*.</dd>
+<dt>2024</dt><dd>**1st place**, UFBA Best MSc Thesis Award in Exact and Natural Sciences: N.C. Costa, *Deep active learning for seismic facies classification* (co-supervised with L.R. Oliveira).</dd>
+<dt>2024</dt><dd>**1st place, Best Poster Award**, IX Encontro Baiano de Estatística (EBEST): A.C. Pinheiro, *Hierarchical time series forecasting of fire spots in Brazil*.</dd>
+<dt>2023</dt><dd>**3rd Best Poster Award**, 1st SaLLy Day: J.V.R. Silva, *Efficiency in the NBA through machine learning and time series analysis*.</dd>
+<dt>2022</dt><dd>**2nd Best Poster on Statistics and Data Science**, 4th Conference on Statistics and Data Science: J.V.R. Silva, *Different faces of defense: studying the NBA's defensive positions*.</dd>
+<dt>2022</dt><dd>**3rd Best Poster on Statistics and Data Science**, 4th Conference on Statistics and Data Science: C.C. Solci (with V.A. Reisen), *Robust local bootstrap for stationary time series with missing data*.</dd>
+<dt>2016</dt><dd>**3rd place, Best Paper by a Young Statistician**, ISBIS 2016, Barcelona: R. Mahmoudvand, *A new parsimonious vector forecasting model in singular spectrum analysis*.</dd>
+<dt>2016</dt><dd>**2nd place, Best Poster by an MSc Student**, 61st RBras meeting, Salvador: C. Souza, *Dimension reduction and visualization: weighted AMMI and robust AMMI*.</dd>
+</dl>
+
+## Fellowships and grants
+
+<dl class="timeline">
+<dt>2026–2030</dt><dd>CNPq Research Productivity Fellowship, level PQ-B</dd>
+<dt>2023–2026</dt><dd>CNPq Research Productivity Fellowship, level PQ-2</dd>
+<dt>2020–2023</dt><dd>CNPq Research Productivity Fellowship, level PQ-2</dd>
+<dt>2023–2024</dt><dd>CAPES PrInt UFBA grant, Senior Visiting Professor at [Monash University](https://www.monash.edu), Australia</dd>
+<dt>2019</dt><dd>IBS Regional Meetings Travel Grant, International Biometric Society, to attend the 7th Channel Network Conference, Rothamsted Research, UK</dd>
+<dt>2018</dt><dd>CNPq travel grant (AVG) to attend COMPSTAT 2018 (Iași, Romania) and LinStat 2018 (Poznań, Poland)</dd>
+<dt>2010–2011</dt><dd>Principal investigator, FCT grant (FACC 440.02) for the 17th European Young Statisticians Meeting</dd>
+<dt>2010</dt><dd>Fundação Calouste Gulbenkian grant to attend ISBIS 2010, Portorož, Slovenia</dd>
+<dt>2007–2011</dt><dd>PhD grant SFRH/BD/35994/2007, Fundação para a Ciência e a Tecnologia (FCT), Portugal</dd>
+<dt>2007</dt><dd>Scholarship, IASC European Regional Section summer school on statistical learning, Procida, Italy</dd>
+<dt>2005</dt><dd>FCT grant to attend the 35th International Biometrical Colloquium, Poznań, Poland</dd>
+<dt>2003–2006</dt><dd>Fellowship, [Instituto Superior Técnico](https://tecnico.ulisboa.pt), as Teaching Assistant during the MSc in Statistics</dd>
+<dt>2003</dt><dd>Trainee fellowship, PRODEP III, project *Multiple Regressional Designs*</dd>
+</dl>
