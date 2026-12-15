@@ -53,7 +53,7 @@ My research covers time series forecasting, statistical learning and artificial 
 
 I received my PhD in Statistics from [Nova University of Lisbon](https://www.unl.pt) (2012) and my Habilitation (Doctor habilitatus) in Mathematics, in Statistics and Stochastic Processes, from the [University of Lisbon](https://www.ulisboa.pt) (2019).
 
-I have held leadership roles in several international societies. I was President of the [International Society for Business and Industrial Statistics](https://isbis.org) (2023–2025), President of the [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (2018–2022), a Council Member of the [Brazilian Statistical Association](https://www.redeabe.org.br) (2020–2024), founding Chair of the Latin American Regional Section of the IASC (2017–2019) and Chair of the ISI Special Interest Group on Data Science (2021–2023). I also co-founded the Latin American Conference on Statistical Computing (LACSC).
+I have held leadership roles in several international societies. I was President of the [International Society for Business and Industrial Statistics](https://isbis.org) (2023–2025), President of the [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (2018–2022), a Council Member of the [Brazilian Statistical Association](https://www.redeabe.org.br) (2020–2024), founding Chair of the [Latin American Regional Section of the IASC](https://iasc-isi.org/lars-mission/) (2017–2019) and Chair of the [ISI Special Interest Group on Data Science](https://isi-web.org/committee/special-interest-group-data-science) (2021–2023). I also co-founded the Latin American Conference on Statistical Computing (LACSC).
 
 ### Recent news
 
