@@ -28,10 +28,24 @@
   ]
  },
  {
+  "title": "Seminar at the University of Chiang Mai, Chiang Mai, Thailand: “Statistics in the Age of Artificial Intelligence: New Tools and Shared Foundations”.",
+  "date": "2026-11-20",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Matheus Meirelles defended an MSc thesis on bootstrap prediction intervals for transformer-based models at UFBA.",
   "date": "2026-11-15",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "Seminar (online) at the State University of São Paulo, Botucatu, São Paulo, Brazil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”.",
+  "date": "2026-11-09",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -56,10 +70,38 @@
   ]
  },
  {
+  "title": "Seminar at Universitas Sebelas Maret, Surakarta, Indonesia: “Time Series Analysis and forecasting: Hybrid Methods, Spatio-Temporal Modelling and Hierarchical Time Series”.",
+  "date": "2026-10-29",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Guest lecture (team teaching programme) at Universitas Negeri Padang, Padang, Indonesia: “K-Means Clustering”.",
+  "date": "2026-10-29",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *AIMS Mathematics*: [“VarFedFuse: An Optimization-Driven Bayesian Federated Variational Fusion Framework for Uncertainty-Aware Multi-Sensor Drought Monitoring”](https://doi.org/10.3934/math.20261366).",
   "date": "2026-10-28",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar at Universitas Muhammadiyah Semarang (UNIMUS), Semarang, Indonesia: “From Data to decisions: Statistics, AI, and real-world applications”.",
+  "date": "2026-10-27",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at Universitas Negeri Semarang, Semarang, Indonesia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2026-10-26",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -88,6 +130,13 @@
   "date": "2026-09-04",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar (online) at Universitas Airlangga, Surabaya, Indonesia: “Development of Time Series Analysis: Singular Spectrum Analysis, Spatio-Temporal Modelling and Hierarchical Time Series Forecasting”.",
+  "date": "2026-09-02",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -168,6 +217,13 @@
   ]
  },
  {
+  "title": "Seminar at Renmin University of China, Beijing, China: “The role of singular spectrum analysis in hybrid time series forecasting methods”.",
+  "date": "2026-07-20",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Taught the short course Large Language Models: Statistical Foundations, Transformer Architectures, and Applications in Biostatistics at the International Biometric Conference 2026, Seoul.",
   "date": "2026-07-12",
   "categories": [
@@ -207,6 +263,27 @@
   "date": "2026-06-10",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "Seminar at the Federal University of Maranhão, São Luis, MA, Brazil: “Aprendizagem Estatística e Inteligência Artificial: Transformando dados em conhecimento”.",
+  "date": "2026-06-09",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar (online) at the Federal University of Viçosa, Viçosa, MG, Brazil: “Dos dados à decisão: Estatística, Ciência de Dados e Inteligência Artificial na prática”.",
+  "date": "2026-05-28",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the National Cheng Kung University, Tainan, Taiwan: “Statistical Learning: Transforming data into knowledge”.",
+  "date": "2026-05-21",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -259,6 +336,13 @@
   ]
  },
  {
+  "title": "Seminar at the Fraunhofer Center for Assistive Information and Communication Solutions, Portugal: “Statistics in the Age of AI: Hybrid Time Series Models and Real-World Applications”.",
+  "date": "2026-04-09",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Computational Statistics*: [“A New Class of Median Estimators Using Auxiliary Information Under PPS Sampling: Theoretical Properties and Empirical Evaluation”](https://doi.org/10.1007/s00180-026-01724-8).",
   "date": "2026-03-19",
   "categories": [
@@ -271,6 +355,13 @@
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Taught the 7-hour course “Statistics and Sampling Applied to Auditing” at the Controladoria Geral do Município, Salvador, Brazil.",
+  "categories": [
+   "Teaching"
+  ],
+  "date": "2026-03-03"
  },
  {
   "title": "Yezbalem Molla Bazezew defended an MSc thesis on AI-driven forecasting of land-surface temperature around the Grand Ethiopian Renaissance Dam at AIMS Cameroon, with distinction.",
@@ -323,6 +414,14 @@
   "when": "2026"
  },
  {
+  "title": "Joined, as a researcher, a CNPq project on biomarkers of gut dysbiosis and immunosenescence for risk stratification in breast cancer survivors (2026–2030).",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2026-01-01",
+  "when": "2026"
+ },
+ {
   "title": "New paper in *Journal of Electromyography and Kinesiology*: [“Measurement of maximal voluntary isometric lower limb muscle strength using a hand-held dynamometer in a non-injured healthy population: a systematic review of reference values, protocols, and sex differences”](https://doi.org/10.1016/j.jelekin.2025.103102).",
   "date": "2025-12-20",
   "categories": [
@@ -330,10 +429,24 @@
   ]
  },
  {
+  "title": "Seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “Statistical Learning: Transforming data into knowledge”.",
+  "date": "2025-12-12",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Two papers in Mathematics, on forecasting inflation and on forecasting Bitcoin prices, were named Web of Science Highly Cited Papers.",
   "date": "2025-12-10",
   "categories": [
    "Award"
+  ]
+ },
+ {
+  "title": "Seminar at the Institute of Digital Technology, Cambodia Academy of Digital Technology, Phnom Penh, Cambodia: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2025-12-10",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -351,6 +464,13 @@
   ]
  },
  {
+  "title": "Seminar at the Hanoi National University of Education, Hanoi, Vietnam: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”.",
+  "date": "2025-12-01",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Mathematical Modelling of Engineering Problems*: [“Enhancing LSTM-based Models for Electricity Consumption Forecasting with Bayesian Hyperparameter Tuning”](https://doi.org/10.18280/mmep.121101).",
   "date": "2025-11-30",
   "categories": [
@@ -358,10 +478,52 @@
   ]
  },
  {
+  "title": "Seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2025-11-28",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at Academia Sinica, Taipei, Taiwan: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”.",
+  "date": "2025-11-27",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the National Taipei University (NTPU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2025-11-26",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the National Chengchi University (NCCU), Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2025-11-24",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Delivered an IBS Distinguished Lecture for the International Biometric Society: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
+  "date": "2025-11-18",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Became country representative (Chair of Brazil) of the Society of Algorithmic Intelligence (SoAI).",
   "date": "2025-11-15",
   "categories": [
    "Service"
+  ]
+ },
+ {
+  "title": "Webinar for the Committee on International Relations in Statistics of the American Statistical Association (online): “An Introduction to Generative AI and Large Language Models”.",
+  "date": "2025-11-13",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -374,13 +536,6 @@
  {
   "title": "Invited talk at LACSC 2025, Valparaíso, Chile: “Multivariate reconciliation for hierarchical time series”.",
   "date": "2025-11-05",
-  "categories": [
-   "Talk"
-  ]
- },
- {
-  "title": "Delivered an IBS Distinguished Lecture for the International Biometric Society: “From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI”.",
-  "date": "2025-11-01",
   "categories": [
    "Talk"
   ]
@@ -421,6 +576,13 @@
   ]
  },
  {
+  "title": "Talk at the webinar “Publish like a pro”: “From Ideas to Impact: A Practical Guide to Academic Writing & Research Publishing”.",
+  "date": "2025-10-18",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Received the 2025 ISI Service Award for leading the ISI Special Interest Group on Data Science.",
   "date": "2025-10-16",
   "categories": [
@@ -439,6 +601,13 @@
   "date": "2025-10-16",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Invited panelist at the XX Encontro de Economia Baiana (XX EEB), Salvador, Brazil: “Estatística, Ciência de Dados e IA: Novos Caminhos para as Políticas Públicas”.",
+  "date": "2025-10-16",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -491,6 +660,20 @@
   ]
  },
  {
+  "title": "Plenary lecture at the 8th Brazilian Conference on Statistical Modeling in Insurance and Finances, Maresias, São Sebastião, SP, Brazil: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2025-09-28",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Plenary lecture at the Workshop on Dependence Analysis, State University of São Paulo, Campinas, SP, Brazil: “Spatio-temporal modelling and hierarchical time series forecasting of the Brazilian wildfires”.",
+  "date": "2025-09-26",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "New paper in *Ecological Indicators*: [“Revisiting the Ellenberg Indicator: A Reformulated Approach to Preserve its Ordinal Nature”](https://doi.org/10.1016/j.ecolind.2025.114241).",
   "date": "2025-09-25",
   "categories": [
@@ -498,10 +681,38 @@
   ]
  },
  {
+  "title": "Keynote (online) at the Colloquium on Theoretical and Applied Sciences, Mindanao State University Iligan Institute of Technology, Iligan City, Philippines: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”.",
+  "date": "2025-09-23",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Keynote at the 3rd SaLLy Day, “A Revolução da IA Generativa”, Salvador, Brazil: “Da Estatística à IA Generativa: Construindo pontes entre inferência e algoritmos”.",
   "date": "2025-09-20",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "The 3rd SaLLy Day, “A Revolução da IA Generativa” (the generative AI revolution), took place in Salvador.",
+  "categories": [
+   "SaLLy"
+  ],
+  "date": "2025-09-20"
+ },
+ {
+  "title": "Keynote (online) at the International Conference of Intelligent Data and Information Processing (IDIP 2025), Beijing, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2025-09-19",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Seminar at Fiocruz Bahia, Salvador, Brazil: “Modelagem preditiva, estatística e ciência de dados: Aplicações em séries temporais, IA e dados complexos”.",
+  "date": "2025-09-18",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -561,6 +772,27 @@
   ]
  },
  {
+  "title": "Seminar at North-West University, Potchefstroom, South Africa: “Data to dialogue and forecast: Statistics, neural networks, and language models in action”.",
+  "date": "2025-07-14",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Invited talk in an organized session at Data Science, Statistics & Visualisation 2025 (DSSV 2025), Kruger National Park, South Africa: “Multivariate reconciliation for hierarchical time series”.",
+  "date": "2025-07-07",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Seminar at the University of Pretoria, Pretoria, South Africa: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”.",
+  "date": "2025-07-04",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Started a second term on the Representative Council of the International Biometric Society (2025–2029) and joined the RBras Council.",
   "date": "2025-07-01",
   "categories": [
@@ -610,6 +842,13 @@
   ]
  },
  {
+  "title": "Seminar (online) at SEI Bahia, Salvador, Brazil: “Ensinar ou ser substituído? Possibilidades e perigos da Inteligência Artificial na Educação”.",
+  "date": "2025-04-29",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Ecological Informatics*: [“A hybrid robust-weighted AMMI modeling approach with generalized weighting schemes”](https://doi.org/10.1016/j.ecoinf.2025.103110).",
   "date": "2025-04-11",
   "categories": [
@@ -645,6 +884,20 @@
   ]
  },
  {
+  "title": "Seminar at AIMS Cameroon, Limbe, Cameroon: “How to communicate information? Effective talks and proper reports”.",
+  "date": "2025-02-05",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at AIMS Cameroon, Limbe, Cameroon: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”.",
+  "date": "2025-01-29",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Taught High-dimensional Data Analysis (30 hours) at AIMS Cameroon.",
   "date": "2025-01-28",
   "categories": [
@@ -673,6 +926,13 @@
   ]
  },
  {
+  "title": "Seminar at the University of Beira Interior, Covilhã, Portugal: “A utilidade da análise espetral singular em metodologias híbridas para previsão de séries temporais”.",
+  "date": "2025-01-06",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New article in the *ISI Magazine*: “Beyond the Smoke: What Statistics Reveal About Brazilian Wildfires”.",
   "date": "2025-01-01",
   "categories": [
@@ -681,10 +941,46 @@
   "when": "2025"
  },
  {
+  "title": "Joined the National Institute of Science and Technology in Digital Democracy (INCT.DD), funded by CNPq, as an associate researcher (2025–2030).",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2025-01-01",
+  "when": "2025"
+ },
+ {
+  "title": "Keynote (online) at the 3rd International Workshop-Conference on Statistical Modelling & Software Application, Caraga State University-Cabadbaran, Cabadbaran City, Philippines: “From Data to Decision: The Power of Statistics and Data Science in the Age of IoT and AI”.",
+  "date": "2024-12-20",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "New paper in *Infectious Disease Modelling*: [“Bayesian Spatio-temporal Modeling of Severe Acute Respiratory Syndrome in Brazil: A Comparative Analysis across Pre-, During, and Post-COVID-19 Eras”](https://doi.org/10.1016/j.idm.2024.12.010).",
   "date": "2024-12-19",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar at the National Chengchi University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-12-16",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Invited talk at the joint meeting of the IASC-ERS interim conference 2024 and CSAT 2024, National Taiwan University, Taipei, Taiwan: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-12-13",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at Statistics Week Taiwan 2024, Academia Sinica, Taipei, Taiwan: “Spatio-temporal modeling and hierarchical time series forecasting of the Brazilian wildfires”.",
+  "date": "2024-12-09",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -702,10 +998,24 @@
   ]
  },
  {
+  "title": "The 2nd SaLLy Day took place in Salvador and online.",
+  "categories": [
+   "SaLLy"
+  ],
+  "date": "2024-11-30"
+ },
+ {
   "title": "New paper in *Applied Stochastic Models in Business and Industry*: [“Comparison Between Hierarchical Time Series Approaches for Electrical Energy Consumption in the Brazilian Industrial Sector”](https://doi.org/10.1002/asmb.2907).",
   "date": "2024-11-27",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Plenary lecture (online) at the international conference “Harnessing the Potential of Data Science and Artificial Intelligence for Sustainable Development”, AIMS Cameroon, Limbe, Cameroon: “Hybrid methods for time series forecasting”.",
+  "date": "2024-11-23",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -723,6 +1033,20 @@
   ]
  },
  {
+  "title": "Plenary lecture at the 18th Annual Convention Mathematical Society of the Philippines (Regions 10, 12, and BARMM), Bukidnon State University, Malaybalay City, Bukidnon, Philippines: “Hybrid methods for time series forecasting”.",
+  "date": "2024-10-28",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Seminar at Caraga State University, Butuan, the Philippines: “SaLLy - Statistical Learning Laboratory”.",
+  "date": "2024-10-25",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Nayguel Costa's MSc thesis on deep active learning for seismic facies won 1st place in UFBA's Best MSc Thesis Award in Exact and Natural Sciences.",
   "date": "2024-10-21",
   "categories": [
@@ -734,6 +1058,27 @@
   "date": "2024-10-18",
   "categories": [
    "Award"
+  ]
+ },
+ {
+  "title": "Guest lecture at IPB University, Bogor, Indonesia: “Time series forecasting with nonparametric methods and recurrent neural networks”.",
+  "date": "2024-10-17",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the Shanghai University of Finance and Economics, Shanghai, China: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-10-11",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Six-hour guest lecture at Universitas Negeri Yogyakarta (UNY), Yogyakarta, Indonesia: “Introduction to time series forecasting and ARIMA models”.",
+  "date": "2024-10-02",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -751,10 +1096,38 @@
   ]
  },
  {
+  "title": "Guest lecture at Universitas Sebelas Maret, Surakarta, Indonesia: “The role of Statistics in time series forecasting and decision making”.",
+  "date": "2024-09-13",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Started co-supervising PhD students Meiyu Dong (University of Pretoria) and Bongani Nzuza (North-West University), South Africa.",
   "date": "2024-09-01",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "Guest lecture at Universitas Airlangga, Surabaya, Indonesia: “Introduction to Singular Spectrum Analysis and hybrid methods for time series forecasting”.",
+  "date": "2024-08-22",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Guest lecture at Universitas Airlangga, Surabaya, Indonesia: “Introduction to Data Science and Machine Learning”.",
+  "date": "2024-08-20",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the Bandung Institute of Technology, Bandung, Indonesia: “Statistical learning: Transforming data into information”.",
+  "date": "2024-07-29",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -779,6 +1152,20 @@
   ]
  },
  {
+  "title": "Invited talk at the International Symposium for Business and Industrial Statistics (ISBIS 2024), Yogyakarta, Indonesia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-07-11",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Talk at the y-BIS Workshop, Yogyakarta, Indonesia: “How to communicate information? Effective talks and proper reports”.",
+  "date": "2024-07-10",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "New paper in the proceedings of the 8th IAHR Europe Congress: “Robust modelling of underground water in Portugal mainland: A preliminary study”.",
   "date": "2024-07-04",
   "categories": [
@@ -798,6 +1185,20 @@
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Taught the 4-hour course “Advanced Time Series Forecasting: Methodology and Applications” at Universitas Sebelas Maret, Surakarta, Indonesia, with W. Sulandari.",
+  "categories": [
+   "Teaching"
+  ],
+  "date": "2024-06-26"
+ },
+ {
+  "title": "Taught Statistical Methods II, Trending Topics in Statistics and a short course on writing scientific papers and research projects at the Universitas Islam Indonesia, Yogyakarta (June 17 – July 5, 2024).",
+  "categories": [
+   "Teaching"
+  ],
+  "date": "2024-06-17"
  },
  {
   "title": "Started a six-month visit as Visiting Professor at the Universitas Islam Indonesia, Yogyakarta.",
@@ -835,10 +1236,31 @@
   ]
  },
  {
+  "title": "Distinguished speaker at the CDS Distinguished Visitor Workshop on Time Series Modelling, Centre for Data Science, Queensland University of Technology, Brisbane, Australia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-04-29",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Talk at the NUMBAT seminars, Monash University, Melbourne, Australia: “Spatial and temporal modelling of the Brazilian wildfires: Spatio-temporal modelling and hierarchical time series forecasting”.",
+  "date": "2024-04-24",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Scientific Reports*: [“An exploratory analysis of PM2.5 /PM10 ratio during spring 2016-2018 in Metropolitan Lima”](https://doi.org/10.1038/s41598-024-59831-9).",
   "date": "2024-04-23",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar at Monash University, Melbourne, Australia: “Time series forecasting: Exploring hybrid strategies with singular spectrum analysis”.",
+  "date": "2024-03-08",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -849,10 +1271,31 @@
   ]
  },
  {
+  "title": "Seminar at AIMS Cameroon, Limbe, Cameroon: “How to communicate information? Effective talks and proper reports”.",
+  "date": "2024-02-23",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at the University of Yaounde 1, Yaounde, Cameroon: “Hybrid methods for time series forecasting”.",
+  "date": "2024-02-19",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Michael Kevin Ntako Koungn defended an MSc enterprise thesis on crime-rate analysis and forecasting in Douala at AIMS Cameroon.",
   "date": "2024-02-15",
   "categories": [
    "Students"
+  ]
+ },
+ {
+  "title": "Seminar at AIMS Cameroon, Limbe, Cameroon: “Statistical Learning: Transforming data into knowledge”.",
+  "date": "2024-01-31",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -870,10 +1313,60 @@
   ]
  },
  {
+  "title": "Co-PI, with O. Awe, of an AMMnet project on training in artificial intelligence for malaria modelling in Brazil and Latin America, which launched the AMMnet local chapter in Brazil.",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2024-01-01",
+  "when": "2024"
+ },
+ {
+  "title": "Started a second term as Co-Editor of Computational Statistics (2024–2026).",
+  "categories": [
+   "Service"
+  ],
+  "date": "2024-01-01"
+ },
+ {
+  "title": "Invited talk at the workshop Statistical Computing and Robust Inference for High Dimensional Data (SCRI 2023), Taipei, Taiwan: “Robust singular spectrum analysis: Methodology and application”.",
+  "date": "2023-12-11",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at the 12th conference of the Asian Regional Section of the International Association for Statistical Computing (IASC-ARS), Sydney, Australia: “Visualization and spatio-temporal modeling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-12-06",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Talk at DaSSWeb, the Data Science and Statistics Webinar of the University of Porto, Portugal: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-11-22",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Started a six-month visit as Visiting Professor at Monash University, Melbourne, working on time series forecasting with Rob Hyndman.",
   "date": "2023-11-20",
   "categories": [
    "Visit"
+  ]
+ },
+ {
+  "title": "Seminar at Universidad de Valparaiso, Valparaiso, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-11-15",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Seminar at Universidad de Valparaiso, Valparaiso, Chile: “Statistical Learning: Transforming data into Knowledge, applications to Health and Environment”.",
+  "date": "2023-11-14",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -888,6 +1381,27 @@
   "date": "2023-11-08",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Invited talk at the International Conference on Data Science (ICDS2023), Santiago, Chile: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”.",
+  "date": "2023-11-08",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at the Workshop on Data Science and Climate Change, Santiago, Chile: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-11-07",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Keynote at the 7th International Researchers, Statisticians, and Young Statisticians Congress, Istanbul, Turkey: “Statistical Learning: Transforming Data Into Knowledge”.",
+  "date": "2023-11-02",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -912,10 +1426,31 @@
   ]
  },
  {
+  "title": "Keynote at the 1st SaLLy Day, Federal University of Bahia, Salvador, Brazil: “Aprendizado Estatístico: Transformando Dados em Conhecimento”.",
+  "date": "2023-10-28",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Talk at the Semana de Ciência, Arte e Tecnologia, Federal University of Bahia, Brazil: “SaLLy - Statistical Learning Laboratory: Transformando dados em Conhecimento”.",
+  "date": "2023-10-19",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Started a two-year term as President-Elect of the International Association for Statistical Computing (IASC).",
   "date": "2023-10-06",
   "categories": [
    "Service"
+  ]
+ },
+ {
+  "title": "Invited talk (online) at the Third Event on Play with Real Data, Bu-Ali Sina University, Hamedan, Iran: “Statistical Learning: Transforming Data Into Knowledge”.",
+  "date": "2023-10-06",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -954,10 +1489,31 @@
   ]
  },
  {
+  "title": "Invited talk in an organized session at the 25th International Conference on Computational Statistics (COMPSTAT 2023), London, UK: “Bayesian spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-08-22",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "New paper in *Mathematics*: [“Forecasting day-ahead brent crude oil prices using hybrid combinations of time series models”](https://doi.org/10.3390/math11163548).",
   "date": "2023-08-16",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Started co-supervising post-doctoral researcher Maurício Lordêlo at the Nova University of Lisbon, on robust modelling of groundwater in mainland Portugal (with V. Lourenço).",
+  "categories": [
+   "Students"
+  ],
+  "date": "2023-08-01"
+ },
+ {
+  "title": "Invited talk at the 67th RBras and 20th SEAGRO (RBras 2023), Londrina, Brazil: “Modelagem espaço-temporal dos incêndios florestais brasileiros: a influência de variáveis humanas e meteorológicas”.",
+  "date": "2023-07-24",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -975,11 +1531,39 @@
   ]
  },
  {
+  "title": "Invited talk at the World Statistics Congress of the International Statistical Institute (ISI WSC 2023), Ottawa, Canada: “Spatio-temporal modelling of the Brazilian wildfires: The influence of human and meteorological variables”.",
+  "date": "2023-07-15",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk at the ISI Young Statisticians Event, Ottawa, Canada: “Statistical Learning: Transforming Data Into Knowledge”.",
+  "date": "2023-07-15",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Nayguel Costa defended an MSc thesis on deep active learning for seismic facies classification at UFBA.",
   "date": "2023-07-14",
   "categories": [
    "Students"
   ]
+ },
+ {
+  "title": "Invited talk at the 2023 conference of the International Society for Business and Industrial Statistics (ISBIS 2023), Brock University, St. Catharines, Canada: “Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”.",
+  "date": "2023-07-13",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Started a term on the Council of the International Statistical Institute (2023–2025).",
+  "categories": [
+   "Service"
+  ],
+  "date": "2023-07-01"
  },
  {
   "title": "New paper in *Scientific Reports*: [“Identification of novel putative alleles related to important agronomic traits of wheat using Robust-GWAS”](https://doi.org/10.1038/s41598-023-36134-z).",
@@ -1003,6 +1587,13 @@
   ]
  },
  {
+  "title": "Seminar at Universitas Airlangga, Surabaya, Indonesia: “Introduction to singular spectrum analysis in hybrid models for time series forecasting”.",
+  "date": "2023-05-05",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Statistics and its Interface*: [“Modeling water table depth using singular spectrum analysis”](https://doi.org/10.4310/22-SII734).",
   "date": "2023-04-16",
   "categories": [
@@ -1017,10 +1608,38 @@
   ]
  },
  {
+  "title": "Keynote at the 7th Latin American Conference on Statistical Computing (LACSC 2023), Lima, Peru: “The usefulness of singular spectrum analysis in hybrid methodologies for time series forecasting”.",
+  "date": "2023-04-03",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Seminar at Escuela de Posgrado, Universidad Peruana Unión, Lima, Peru: “La Estadística en la publicación científica”.",
+  "date": "2023-03-30",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Talk at Ômega Talks, Federal University of Paraná, Curitiba, Brazil: “A versatilidade da Estatística”.",
+  "date": "2023-03-28",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "Paper accepted for publication in *Scientific Reports*: [“Spatio-temporal visualization and forecasting of PM10 in the Brazilian state of Minas Gerais”](https://doi.org/10.1038/s41598-023-30365-w).",
   "date": "2023-03-15",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar at Universidad Peruana Unión, Peru: “La Estadística como ciencia versátil”.",
+  "date": "2023-03-13",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -1029,6 +1648,13 @@
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Renewed the CNPq Research Productivity Fellowship (PQ-2, 2023–2026), with the project “Desenvolvimento e adaptação de métodos de aprendizado de máquina e aprendizado profundo para predição genômica”.",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2023-03-01"
  },
  {
   "title": "Paper accepted for publication in *Computational Statistics*: [“Robust singular spectrum analysis: Comparison between classic and robust approaches for model fit and forecasting”](https://doi.org/10.1007/s00180-022-01322-4).",
@@ -1049,6 +1675,13 @@
   "date": "2022-12-31",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Plenary lecture (online) at the 6th International Conference on Data Science and Business Analytics (ICDSBA 2022), Changsha, China: “Statistics and Data Science: Transforming data into information”.",
+  "date": "2022-12-17",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -1087,6 +1720,13 @@
   ]
  },
  {
+  "title": "Awarded a CAPES PrInt UFBA grant to spend six months as Senior Visiting Professor at Monash University, Australia (December 2023 – May 2024).",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2022-12-01"
+ },
+ {
   "title": "Started a term as Head of the Department of Statistics at UFBA.",
   "date": "2022-10-10",
   "categories": [
@@ -1111,7 +1751,7 @@
   "title": "Seminar at the University of Valparaíso, Chile: “Singular spectrum analysis: Methodology and applications”.",
   "date": "2022-09-09",
   "categories": [
-   "Talk"
+   "Seminar"
   ]
  },
  {
@@ -1120,6 +1760,13 @@
   "categories": [
    "Talk"
   ]
+ },
+ {
+  "title": "Prof. Valdério Anselmo Reisen started a one-year visit to UFBA (September 2022 – September 2023).",
+  "categories": [
+   "Visit"
+  ],
+  "date": "2022-09-01"
  },
  {
   "title": "Paper accepted for publication in *Expert Systems With Applications*: [“Kernel robust singular value decomposition”](https://doi.org/10.1016/j.eswa.2022.118555).",
@@ -1133,6 +1780,13 @@
   "date": "2022-08-11",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Plenary lecture at the ADA Global Academy capacity-building programme for African students: “Statistics and Data Science in the 21st Century”.",
+  "date": "2022-08-06",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -1171,10 +1825,38 @@
   ]
  },
  {
+  "title": "Talk at the ENBIS webinar series: “Time series forecasting using ensemble and hybrid methodologies”.",
+  "date": "2022-05-10",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
   "title": "New paper in *Entropy*: [“Neural Networks for Financial Time Series Forecasting”](https://doi.org/10.3390/e24050657).",
   "date": "2022-05-07",
   "categories": [
    "Publication"
+  ]
+ },
+ {
+  "title": "Seminar at the State University of Feira de Santana, Feira de Santana, BA, Brazil: “Previsão de séries temporais usando análise espetral singular, sistemas fuzzy e redes neurais”.",
+  "date": "2022-05-04",
+  "categories": [
+   "Seminar"
+  ]
+ },
+ {
+  "title": "Invited talk (online) at the 16th Brazilian Meeting of Bayesian Statistics and 6th Latin American Conference on Statistical Computing, Brazil: “Time series forecasting using singular spectrum analysis, fuzzy systems and neural networks”.",
+  "date": "2022-03-16",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Plenary lecture (online) at the Workshop on Common Errors in Statistical Studies, Bu-Ali Sina University, Hamedan, Iran: “Communicating Statistics: Statisticians React to the News, the ISI Blog”.",
+  "date": "2022-02-24",
+  "categories": [
+   "Talk"
   ]
  },
  {
@@ -1185,11 +1867,33 @@
   ]
  },
  {
+  "title": "Plenary lecture at the ADA Global Academy capacity-building programme for African students: “Statistical learning: Transforming data into information”.",
+  "date": "2022-01-19",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Plenary lecture at the IV Jornadas de Ingeniería Estadística UBB, Chile: “Statistics and Data Science: Transforming data into information”.",
+  "date": "2022-01-19",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "New paper in *Energies*: [“Statistical and Artificial Neural Networks Models for electricity consumption forecasting in the Brazilian industrial sector”](https://doi.org/10.3390/en15020588).",
   "date": "2022-01-14",
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Joined the FONDECYT project 1221938, funded by ANID, Chile, on an explainable deep neuro-fuzzy system for segmenting brain tumours in magnetic resonance images (2022–2025).",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2022-01-01",
+  "when": "2022"
  },
  {
   "title": "New paper in *Scientific Reports*: [“Air Quality Assessment and Pollution Forecasting using Recurrent Artificial Neural Networks in Metropolitan Lima-Peru”](https://doi.org/10.1038/s41598-021-03650-9).",
@@ -1199,10 +1903,38 @@
   ]
  },
  {
+  "title": "Plenary lecture at the workshop “Advances in Statistical Methods” of the Colombian Statistical Society, Colombia: “Statistical learning: Transforming data into information”.",
+  "date": "2021-11-25",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk (online) at the XXV Congress of the Portuguese Statistical Society, Évora, Portugal: “A complex trait with unstable QTLs can follow from component traits with stable QTLs: An illustration by a simulation study in pepper”.",
+  "date": "2021-10-13",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
+  "title": "Invited talk (online) at the XXIX Semana do IME/UFG e a VI Seminário de Pesquisa e Pós-Graduação do IME/UFG, Goiás, Brazil: “Estatística e Ciência de Dados: Transformando dados em informação”.",
+  "date": "2021-10-05",
+  "categories": [
+   "Talk"
+  ]
+ },
+ {
   "title": "Talk at the 3rd Encontro Paraibano de Estatística (online): “Previsão de séries temporais usando análise espectral singular, sistemas difusos e redes neurais”.",
   "date": "2021-09-27",
   "categories": [
    "Talk"
+  ]
+ },
+ {
+  "title": "Talk at Ômega Talks, Federal University of Paraná, Curitiba, Brazil: “Statistics and Data Science: Transforming data into information”.",
+  "date": "2021-08-25",
+  "categories": [
+   "Seminar"
   ]
  },
  {
@@ -1335,7 +2067,7 @@
   "title": "Seminar at CMA, Nova University of Lisbon, Portugal: “Statistics and Data Science: Transforming data into information”.",
   "date": "2021-03-17",
   "categories": [
-   "Talk"
+   "Seminar"
   ]
  },
  {
@@ -1344,6 +2076,13 @@
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Started the CAPES PrInt project “Modelling in Data Science: Theory and practice” (2021–2022) as principal investigator, with a one-year post-doctoral fellowship for R. Mahmoudvand.",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2021-03-01"
  },
  {
   "title": "Paper accepted for publication in *Crop Science*: [“An analysis of synthetic yield data for pepper shows how genotype by environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476).",
@@ -1386,6 +2125,14 @@
   "categories": [
    "Publication"
   ],
+  "when": "2021"
+ },
+ {
+  "title": "Joined the Millennium Institute for Intelligent Healthcare Engineering (iHealth), funded by ANID, Chile (2021–2031).",
+  "categories": [
+   "Grant"
+  ],
+  "date": "2021-01-01",
   "when": "2021"
  },
  {
@@ -1462,7 +2209,7 @@
   "title": "Seminar at the Federal University of Rio de Janeiro, Brazil: “Statistical challenges in genotype by environment interactions and QTL by environment interactions”.",
   "date": "2020-10-07",
   "categories": [
-   "Talk"
+   "Seminar"
   ]
  },
  {
@@ -1555,6 +2302,13 @@
   "categories": [
    "Publication"
   ]
+ },
+ {
+  "title": "Tatiana Assis defended a PhD thesis on generalizations of the AMMI and GGE models for genotype-by-environment and QTL-by-environment interaction at ESALQ, University of São Paulo (co-supervised with C.T.S. Dias).",
+  "categories": [
+   "Students"
+  ],
+  "date": "2020-06-30"
  },
  {
   "title": "Joined the Editorial Board of Stats.",
