@@ -15,7 +15,7 @@ title: "Teaching & supervision"
 
 ## Teaching at UFBA
 
-I have taught in the Department of Statistics of the [Federal University of Bahia](https://www.ufba.br) since 2013, in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics, as well as statistics courses for other degree programs. I co-founded, and am vice-coordinator of, the **Specialization in Data Science and Big Data**, and I coordinated the proposal that created UFBA's **MSc and PhD program in Statistics and Data Science** (approved in 2023).
+I have taught in the Department of Statistics of the [Federal University of Bahia](https://www.ufba.br) since 2013, in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics, as well as statistics courses for other degree programs. I co-founded the [**Specialization in Data Science and Big Data**](https://ecd.ufba.br) and was its vice-coordinator until 2021. Since November 2026 I have been vice-coordinator of the **Specialization in Data Science and Artificial Intelligence**. I also coordinated the proposal that created UFBA's **MSc and PhD program in Statistics and Data Science** (approved in 2023).
 
 **Graduate courses**
 
@@ -121,7 +121,7 @@ I have supervised students at 15 institutions in 8 countries: Brazil, Cameroon, 
 ### Specialization and undergraduate students
 
 <dl class="timeline">
-<dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in [UFBA](https://www.ufba.br)'s Specialization in Data Science and Big Data.</dd>
+<dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in [UFBA](https://www.ufba.br)'s [Specialization in Data Science and Big Data](https://ecd.ufba.br).</dd>
 <dt>14</dt><dd>**Final undergraduate theses (TCC)**: 11 at [UFBA](https://www.ufba.br) and 3 co-supervised in Indonesia, at [Universitas Islam Indonesia](https://www.uii.ac.id) and [Universitas Sebelas Maret](https://uns.ac.id). I also supervised several final projects at [ISLA Campus Lisbon](https://www.europeia.pt).</dd>
 <dt>23</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at [UFBA](https://www.ufba.br), who held 36 one-year scholarships between them.</dd>
 <dt>4</dt><dd>**Other undergraduate projects** at [UFBA](https://www.ufba.br) (teaching assistantships and PERMANECER scholarships).</dd>

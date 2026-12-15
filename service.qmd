@@ -39,7 +39,8 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 
 <dl class="timeline">
 <dt>2020–</dt><dd>Director, [Statistical Learning Laboratory (SaLLy)](https://www.sally.ufba.br)</dd>
-<dt>2018–</dt><dd>Co-founder and Vice-Coordinator, [Specialization in Data Science and Big Data](https://est.ufba.br/pt-br/pos-graduacao)</dd>
+<dt>2026–</dt><dd>Vice-Coordinator, Specialization in Data Science and Artificial Intelligence</dd>
+<dt>2018–2021</dt><dd>Co-founder and Vice-Coordinator, [Specialization in Data Science and Big Data](https://ecd.ufba.br)</dd>
 <dt>2025–2026</dt><dd>Member of the Scientific Board, [MSc/PhD in Statistics and Data Science](https://pgecd.ufba.br)</dd>
 <dt>2022–2023</dt><dd>Head of the [Department of Statistics](https://est.ufba.br)</dd>
 <dt>2019–2023</dt><dd>Coordinator of the proposal for the [MSc and PhD program in Statistics and Data Science](https://pgecd.ufba.br), the first of its kind in Brazil</dd>
