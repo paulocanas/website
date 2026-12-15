@@ -85,6 +85,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
 ## Past conferences
 
-The 194 conferences where I have given invited, contributed or poster presentations, from 2004 to today. Choose a year to see its list.
+The 187 conferences where I have given invited, contributed or poster presentations, from 2004 to today. Choose a year to see its list.
 
 {{< include _past-conferences.md >}}
