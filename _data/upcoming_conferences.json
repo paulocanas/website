@@ -7,5 +7,14 @@
   "place": "Taipei and Taichung, Taiwan",
   "url": "https://www3.stat.sinica.edu.tw/swt2026/",
   "end": "2026-12-18"
+ },
+ {
+  "year": 2026,
+  "short": "DaSET 2026",
+  "name": "The 5th International Conference on Data Science and Emerging Technologies",
+  "date": "December 16–17",
+  "place": "Kuala Lumpur, Malaysia",
+  "url": "https://www.daset.org/daset2026/",
+  "end": "2026-12-17"
  }
 ]
