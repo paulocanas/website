@@ -47,8 +47,6 @@ website:
   page-footer:
     left: "© 2026 Paulo Canas Rodrigues"
     right: "Built with [Quarto](https://quarto.org)"
-    center: |
-      <a href="https://s11.flagcounter.com/more/k7G/" target="_blank" rel="noopener"><img src="https://s11.flagcounter.com/count2/k7G/bg_FFFFFF/txt_000000/border_CCCCCC/columns_5/maxflags_50/viewers_1/labels_0/pageviews_1/flags_1/percent_0/" alt="Flag Counter" class="flag-counter" loading="lazy"></a>
 
 format:
   html:
