@@ -15,7 +15,7 @@ title: "Teaching & supervision"
 
 ## Teaching at UFBA
 
-I have taught in the Department of Statistics of the [Federal University of Bahia](https://www.ufba.br) since 2013, in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics, as well as statistics courses for other degree programs. I co-founded the [**Specialization in Data Science and Big Data**](https://ecd.ufba.br) and was its vice-coordinator until 2021. Since November 2026 I have been vice-coordinator of the **Specialization in Data Science and Artificial Intelligence**. I also coordinated the proposal that created UFBA's **MSc and PhD program in Statistics and Data Science** (approved in 2023).
+I have taught in the Department of Statistics of the [Federal University of Bahia](https://www.ufba.br) since 2013, in the BSc in Statistics, the MSc/PhD in Statistics and Data Science and the MSc in Mathematics, as well as statistics courses for other degree programs. I co-founded the [Specialization in Data Science and Big Data](https://ecd.ufba.br) and was its vice-coordinator until 2021. Since November 2026 I have been vice-coordinator of the Specialization in Data Science and Artificial Intelligence. I also coordinated the proposal that created UFBA's [MSc and PhD program in Statistics and Data Science](https://pgecd.ufba.br) (approved in 2023).
 
 **Graduate courses**
 
