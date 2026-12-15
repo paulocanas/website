@@ -21,17 +21,39 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 
 ## Editorial work
 
+### Editor
+
 <dl class="timeline">
 <dt>2021–</dt><dd>Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180) (Associate Editor 2018–2020)</dd>
 <dt>2021–</dt><dd>Co-Editor, [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ)</dd>
-<dt>2013–</dt><dd>Co-Editor, [*Biometrical Letters*](https://reference-global.com/journal/BILE)</dd>
+<dt>2013–</dt><dd>Co-Editor, [*Biometrical Letters*](https://reference-global.com/journal/BILE), official journal of the Polish Biometric Society</dd>
 <dt>2013–</dt><dd>Managing Editor, [*Statistics, Optimization and Information Computing*](http://www.iapress.org/index.php/soic)</dd>
-<dt>2021–</dt><dd>Associate Editor, [*Brazilian Journal of Probability and Statistics*](https://imstat.org/journals-and-publications/brazilian-journal-of-probability-and-statistics/)</dd>
-<dt>2024–</dt><dd>Associate Editor, [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org)</dd>
-<dt>2020–</dt><dd>Editorial board member of [*Stats*](https://www.mdpi.com/journal/stats), [*Journal of Applied Statistics: Environmental Statistics and Data Science*](https://www.tandfonline.com/tjes) and several other journals</dd>
 </dl>
 
-Guest editor of special issues of [*Entropy*](https://www.mdpi.com/journal/entropy), [*Stats*](https://www.mdpi.com/journal/stats), [*JDSSV*](https://jdssv.org), [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025) and the [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ).
+### Associate editor and editorial boards
+
+<dl class="timeline">
+<dt>2021–</dt><dd>Associate Editor, [*Brazilian Journal of Probability and Statistics*](https://imstat.org/journals-and-publications/brazilian-journal-of-probability-and-statistics/)</dd>
+<dt>2023–</dt><dd>Editorial Board, [*Measurement: Interdisciplinary Research and Perspectives*](https://www.tandfonline.com/journals/hmes20)</dd>
+<dt>2020–</dt><dd>Editorial Board, [*Stats*](https://www.mdpi.com/journal/stats)</dd>
+<dt>2018–</dt><dd>Review Editor, Artificial Intelligence in Finance section, [*Frontiers in Artificial Intelligence*](https://www.frontiersin.org/journals/artificial-intelligence)</dd>
+<dt>2020–</dt><dd>Other journals: Associate Editor of the [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org) (2024–), the *International Journal of Intelligent Technologies & Innovative Practices* (2026–) and the *Biometrics & Biostatistics International Journal* (2014–2020); Editorial Board of the [*Journal of Applied Statistics: Environmental Statistics and Data Science*](https://www.tandfonline.com/tjes) (2024–), the [*Indonesian Journal of Applied Statistics*](https://jurnal.uns.ac.id/ijas) (2022–), *Bahia Análise & Dados* (2022–), the *International Journal of Epidemiology and Health Sciences* (2020–) and *Current Research in Biostatistics* (2015–); Advisory Board of the *Journal of Multidisciplinary Applications in Statistical Science* (2025–)</dd>
+</dl>
+
+### Guest editor of special issues
+
+<dl class="timeline">
+<dt>2023–2024</dt><dd>“Bayesianism”, [*Entropy*](https://www.mdpi.com/journal/entropy) (with C.A.B. Pereira and M.A. Gannon)</dd>
+<dt>2022–2023</dt><dd>“Statistical learning for high-dimensional data”, [*Stats*](https://www.mdpi.com/journal/stats)</dd>
+<dt>2022–2023</dt><dd>Special issue of the [*Journal of Data Science, Statistics, and Visualisation*](https://jdssv.org) (with J. Symanzik)</dd>
+<dt>2020–2021</dt><dd>Special issue on the 65th Annual Meeting of the Brazilian Region of the International Biometric Society, [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ) (with C.A.B. Pereira and L. Nakamura)</dd>
+<dt>2020–2021</dt><dd>“Big Data e Políticas Públicas”, *Bahia Análise & Dados* (with E. de Deus and G. Barbosa)</dd>
+<dt>2019–2020</dt><dd>“Business Analytics and Data Science”, [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025) (with T. Ekin and G. Puggioni)</dd>
+<dt>2016–2017</dt><dd>Special issue on the 2nd Latin American Conference on Statistical Computing, [*Chilean Journal of Statistics*](https://soche.cl/chjs) (guest associate editor)</dd>
+<dt>2016–2017</dt><dd>Special issue on the 2nd Latin American Conference on Statistical Computing, [*Journal of Statistical Computation and Simulation*](https://www.tandfonline.com/journals/gscs20) (guest associate editor)</dd>
+<dt>2012–2015</dt><dd>Special issue on the Joint Meeting of y-BIS and jSPE, [*Communications in Statistics – Simulation and Computation*](https://www.tandfonline.com/journals/lssp20)</dd>
+<dt>2011–2013</dt><dd>Special issue on the 17th European Young Statisticians Meeting, [*Communications in Statistics – Theory and Methods*](https://www.tandfonline.com/journals/lsta20)</dd>
+</dl>
 
 ## Academic leadership at UFBA
 
