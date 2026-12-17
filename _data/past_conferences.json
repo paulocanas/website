@@ -2,6 +2,22 @@
  {
   "year": 2026,
   "short": null,
+  "name": "Statistics Week Taiwan 2026",
+  "date": "December 14–18",
+  "place": "Taipei and Taichung, Taiwan",
+  "url": "https://www3.stat.sinica.edu.tw/swt2026/"
+ },
+ {
+  "year": 2026,
+  "short": "DaSET 2026",
+  "name": "The 5th International Conference on Data Science and Emerging Technologies",
+  "date": "December 16–17",
+  "place": "Kuala Lumpur, Malaysia",
+  "url": "https://www.daset.org/daset2026/"
+ },
+ {
+  "year": 2026,
+  "short": null,
   "name": "Joint Research Meeting of StatFin and ISBIS 2026",
   "date": "December 7–11",
   "place": "Chennai, India",

@@ -1,20 +1,11 @@
 [
  {
-  "year": 2026,
-  "short": null,
-  "name": "Statistics Week Taiwan 2026",
-  "date": "December 14–18",
-  "place": "Taipei and Taichung, Taiwan",
-  "url": "https://www3.stat.sinica.edu.tw/swt2026/",
-  "end": "2026-12-18"
- },
- {
-  "year": 2026,
-  "short": "DaSET 2026",
-  "name": "The 5th International Conference on Data Science and Emerging Technologies",
-  "date": "December 16–17",
-  "place": "Kuala Lumpur, Malaysia",
-  "url": "https://www.daset.org/daset2026/",
-  "end": "2026-12-17"
+  "year": 2027,
+  "short": "ISI WSC 2027",
+  "name": "World Statistics Congress of the International Statistical Institute",
+  "date": "July 11–15",
+  "place": "Lusaka, Zambia",
+  "url": "https://www.isi-next.org/conferences/isi-wsc2027/",
+  "end": "2027-07-15"
  }
 ]

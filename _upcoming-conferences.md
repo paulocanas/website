@@ -1,6 +1,6 @@
 ```{=html}
 <div class="past-confs">
-<ul id="upcoming"><li data-end="2026-12-17"><a href="https://www.daset.org/daset2026/" target="_blank" rel="noopener"><strong>DaSET 2026: The 5th International Conference on Data Science and Emerging Technologies</strong></a><br><span class="pc-meta">December 16–17, 2026 · Kuala Lumpur, Malaysia</span></li><li data-end="2026-12-18"><a href="https://www3.stat.sinica.edu.tw/swt2026/" target="_blank" rel="noopener"><strong>Statistics Week Taiwan 2026</strong></a><br><span class="pc-meta">December 14–18, 2026 · Taipei and Taichung, Taiwan</span></li></ul>
+<ul id="upcoming"><li data-end="2027-07-15"><a href="https://www.isi-next.org/conferences/isi-wsc2027/" target="_blank" rel="noopener"><strong>ISI WSC 2027: World Statistics Congress of the International Statistical Institute</strong></a><br><span class="pc-meta">July 11–15, 2027 · Lusaka, Zambia</span></li></ul>
 <p class="small-note" id="upcoming-none" hidden>New conferences will be listed here soon.</p>
 </div>
 <script>

@@ -47,7 +47,7 @@ Also: Australia, Belgium, Cambodia, Canada, Colombia, Costa Rica, Ecuador, Franc
 ## Recent invited talks
 
 <dl class="timeline">
-<dt>Dec 2026</dt><dd>*From Inference to Intelligence: Statistics, Data Science, and the Next Generation of AI*. 5th International Conference on Data Science and Emerging Technologies (DaSET 2026), Kuala Lumpur, Malaysia (online).</dd>
+<dt>Dec 2026</dt><dd>*From Inference to Intelligence: Statistics, Data Science, and the Next Generation of AI*. Keynote, 5th International Conference on Data Science and Emerging Technologies (DaSET 2026), Kuala Lumpur, Malaysia (online).</dd>
 <dt>Dec 2026</dt><dd>*From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*. Statistics Week Taiwan 2026, Taipei.</dd>
 <dt>Dec 2026</dt><dd>*Time Series Forecasting: From Classical Models to RNNs and Transformers*. Joint Research Meeting of StatFin and ISBIS 2026, Chennai, India.</dd>
 <dt>Oct 2026</dt><dd>*Statistics, Data Science, and Artificial Intelligence: New Tools for a Changing Data World*. Plenary, SPSTAt 2026, Iligan City, Philippines.</dd>
