@@ -44,7 +44,7 @@ Research stays are listed on the [Research](research.qmd#research-stays-and-visi
 
 <dl class="timeline">
 <dt>Publications</dt><dd>155 journal articles, 3 books, 7 book chapters and 25 refereed proceedings papers, with 240 co-authors from 105 institutions in 31 countries ([list](publications/index.qmd))</dd>
-<dt>Talks</dt><dd>137 invited conference talks, 91 invited seminars and 23 invited courses, in 43 countries and territories ([talks](talks.qmd))</dd>
+<dt>Talks</dt><dd>138 invited conference talks, 91 invited seminars and 23 invited courses, in 43 countries and territories ([talks](talks.qmd))</dd>
 <dt>Supervision</dt><dd>6 post-docs, 6 PhD and 27 MSc students, 8 specialization students, 14 final undergraduate theses (TCC) and 23 undergraduate research (PIBIC/PIBITI) students ([supervision](teaching.qmd#supervision))</dd>
 <dt>Grants</dt><dd>Principal investigator or member of 35 research projects funded in Brazil, Portugal, Chile, Poland and the European Union</dd>
 </dl>

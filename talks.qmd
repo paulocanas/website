@@ -4,8 +4,8 @@ title: "Talks"
 
 ```{=html}
 <div class="stat-row">
-  <div><div class="n">251</div><div class="l">invited talks, seminars &amp; courses</div></div>
-  <div><div class="n">137</div><div class="l">invited conference talks</div></div>
+  <div><div class="n">252</div><div class="l">invited talks, seminars &amp; courses</div></div>
+  <div><div class="n">138</div><div class="l">invited conference talks</div></div>
   <div><div class="n">91</div><div class="l">invited seminars</div></div>
   <div><div class="n">23</div><div class="l">invited courses &amp; workshops</div></div>
   <div><div class="n">43</div><div class="l">countries and territories</div></div>
@@ -34,7 +34,7 @@ Invited talks and seminars by country (courses not included):
 <div class="bar-row"><span class="bar-label">Philippines</span><span class="bar"><span style="width:11%"></span></span><span class="bar-n">6</span></div>
 <div class="bar-row"><span class="bar-label">Cameroon</span><span class="bar"><span style="width:11%"></span></span><span class="bar-n">6</span></div>
 <div class="bar-row"><span class="bar-label">Finland</span><span class="bar"><span style="width:11%"></span></span><span class="bar-n">6</span></div>
-<div class="bar-row"><span class="bar-label">China</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+<div class="bar-row"><span class="bar-label">China</span><span class="bar"><span style="width:11%"></span></span><span class="bar-n">6</span></div>
 <div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:7%"></span></span><span class="bar-n">4</span></div>
 <div class="bar-row"><span class="bar-label">South Africa</span><span class="bar"><span style="width:7%"></span></span><span class="bar-n">4</span></div>
 </div>
@@ -47,6 +47,7 @@ Also: Australia, Belgium, Cambodia, Canada, Colombia, Costa Rica, Ecuador, Franc
 ## Recent invited talks
 
 <dl class="timeline">
+<dt>Dec 2026</dt><dd>*From Data to Intelligence: The Evolving Role of Statistics in the AI Era*. Keynote, International Conference on Digital Economy and Information Technology (ICDEIT 2026), Wuhan, China (online).</dd>
 <dt>Dec 2026</dt><dd>*From Inference to Intelligence: Statistics, Data Science, and the Next Generation of AI*. Keynote, 5th International Conference on Data Science and Emerging Technologies (DaSET 2026), Kuala Lumpur, Malaysia (online).</dd>
 <dt>Dec 2026</dt><dd>*From Inference to Intelligence: The Evolving Role of Statistics in the Age of AI*. Statistics Week Taiwan 2026, Taipei.</dd>
 <dt>Dec 2026</dt><dd>*Time Series Forecasting: From Classical Models to RNNs and Transformers*. Joint Research Meeting of StatFin and ISBIS 2026, Chennai, India.</dd>
