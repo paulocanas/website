@@ -7,5 +7,24 @@
   "place": "Lusaka, Zambia",
   "url": "https://www.isi-next.org/conferences/isi-wsc2027/",
   "end": "2027-07-15"
+ },
+ {
+  "year": 2027,
+  "short": "EMR 2027",
+  "name": "13th International Conference of the International Biometric Society's Eastern Mediterranean Region",
+  "date": "May 30–June 3",
+  "place": "Sofia, Bulgaria",
+  "url": "https://emr2027.fmi.uni-sofia.bg/Home.html",
+  "end": "2027-06-03"
+ },
+ {
+  "year": 2027,
+  "short": null,
+  "name": "V Congreso Colombiano de Estadística",
+  "date": "May 31–June 4",
+  "place": "Cali, Colombia",
+  "url": "https://congresoestadistica.sce.org.co/v-congreso/",
+  "end": "2027-06-04",
+  "role": "Keynote speaker"
  }
 ]

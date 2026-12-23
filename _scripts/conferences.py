@@ -29,7 +29,7 @@ def item(r):
     if r.get("url"):
         t = f'<a href="{e(r["url"])}" target="_blank" rel="noopener">{t}</a>'
     when = f"{r['date']}, {r['year']}" if r.get("date") else str(r["year"])
-    meta = " · ".join(x for x in (when, r.get("place")) if x)
+    meta = " · ".join(x for x in (when, r.get("place"), r.get("role")) if x)
     end = f' data-end="{e(r["end"])}"' if r.get("end") else ""
     return f'<li{end}>{t}<br><span class="pc-meta">{e(meta)}</span></li>'
 
