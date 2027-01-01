@@ -10,7 +10,7 @@
    "France": 1,
    "Indonesia": 7,
    "Greece": 2,
-   "China": 4,
+   "China": 5,
    "Vietnam": 1,
    "Chile": 5,
    "Brazil": 40,
@@ -39,7 +39,7 @@
    "Hong Kong": 1,
    "South Korea": 1,
    "Thailand": 1,
-   "Slovenia": 1,
+   "Slovenia": 2,
    "Slovakia": 1,
    "Germany": 1,
    "Jordan": 2
@@ -53,7 +53,7 @@
    "Indonesia": 18,
    "China": 2,
    "Taiwan": 7,
-   "Portugal": 9,
+   "Portugal": 10,
    "Cambodia": 1,
    "Vietnam": 2,
    "South Africa": 3,
@@ -67,19 +67,20 @@
    "France": 1,
    "The Netherlands": 4,
    "Germany": 3,
-   "Belgium": 1
+   "Belgium": 1,
+   "USA": 1
   }
  ],
  "courses": [
   23,
   {
    "South Korea": 1,
-   "Brazil": 5,
+   "Brazil": 7,
    "Philippines": 2,
    "Cameroon": 2,
    "Indonesia": 5,
    "Finland": 1,
-   "Portugal": 3,
+   "Portugal": 4,
    "Poland": 1
   }
  ]
