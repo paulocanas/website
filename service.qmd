@@ -5,6 +5,7 @@ title: "Service"
 ## Scientific societies
 
 <dl class="timeline">
+<dt>2027</dt><dd>President-Elect, [International Biometric Society](https://www.biometricsociety.org) (IBS)</dd>
 <dt>2025–2027</dt><dd>President, [International Association for Statistical Computing](https://iasc-isi.org) (IASC); President-Elect 2023–2025</dd>
 <dt>2023–2025</dt><dd>President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
 <dt>2023–2027</dt><dd>Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI); also 2015–2019</dd>
