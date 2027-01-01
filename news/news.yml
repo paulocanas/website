@@ -98,7 +98,7 @@
   ]
  },
  {
-  "title": "Guest lecture (team teaching programme) at Universitas Negeri Padang, Padang, Indonesia: “K-Means Clustering”.",
+  "title": "Guest lecture (online, team teaching programme) at Universitas Negeri Padang, Padang, Indonesia: “K-Means Clustering”.",
   "date": "2026-10-29",
   "categories": [
    "Seminar"
@@ -357,7 +357,7 @@
   ]
  },
  {
-  "title": "Seminar at the Fraunhofer Center for Assistive Information and Communication Solutions, Portugal: “Statistics in the Age of AI: Hybrid Time Series Models and Real-World Applications”.",
+  "title": "Seminar at the Fraunhofer Center for Assistive Information and Communication Solutions, Porto, Portugal: “Statistics in the Age of AI: Hybrid Time Series Models and Real-World Applications”.",
   "date": "2026-04-09",
   "categories": [
    "Seminar"
@@ -371,7 +371,7 @@
   ]
  },
  {
-  "title": "New paper in *Symmetry*: [“A Decomposition-Driven Hybrid Approach to Forecasting Energy Market Dynamics”](https://doi.org/10.3390/sym18030465).",
+  "title": "New paper in *Symmetry*: [“A Decomposition-Driven Hybrid Approach to Forecasting Oil Market Dynamics”](https://doi.org/10.3390/sym18030465).",
   "date": "2026-03-09",
   "categories": [
    "Publication"
@@ -562,7 +562,7 @@
   ]
  },
  {
-  "title": "New paper in *Symmetry*: [“Unveiling Temporal Symmetry in Air Quality: A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting”](https://doi.org/10.3390/sym17111827).",
+  "title": "New paper in *Symmetry*: [“A Hybrid STL-Based Ensemble Model for PM2.5 Forecasting in Pakistani Cities”](https://doi.org/10.3390/sym17111827).",
   "date": "2025-10-31",
   "categories": [
    "Publication"
@@ -618,7 +618,7 @@
   ]
  },
  {
-  "title": "New paper in *AIMS Mathematics*: [“Flexible Estimators for Finite Population Variance in Two- and Three-Stage Sampling Designs: Theory and Applications to Health and Demographic Surveys”](https://doi.org/10.3934/math.20251041).",
+  "title": "New paper in *AIMS Mathematics*: [“Efficient Estimators of Finite Population Variance Using Raw Moments Under Two- and Three-Stage Cluster Sampling Schemes”](https://doi.org/10.3934/math.20251041).",
   "date": "2025-10-16",
   "categories": [
    "Publication"
@@ -758,7 +758,7 @@
   ]
  },
  {
-  "title": "New paper in *Economies*: [“Global Shocks, Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics”](https://doi.org/10.3390/economies13080243).",
+  "title": "New paper in *Economies*: [“Global Shocks and Local Fragilities: A Financial Stress Index Approach to Pakistan’s Monetary and Asset Market Dynamics”](https://doi.org/10.3390/economies13080243).",
   "date": "2025-08-19",
   "categories": [
    "Publication"
@@ -856,7 +856,7 @@
   ]
  },
  {
-  "title": "New paper in *Expert Systems With Applications*: [“Bootstrap Forecast Intervals for the Long Short Term Memory (LSTM) Recurrent Neural Network”](https://doi.org/10.1016/j.eswa.2025.127728).",
+  "title": "New paper in *Expert Systems With Applications*: [“Bootstrap Prediction Intervals for the Long Short Term Memory (LSTM) Recurrent Neural Network”](https://doi.org/10.1016/j.eswa.2025.127728).",
   "date": "2025-04-29",
   "categories": [
    "Publication"
@@ -870,7 +870,7 @@
   ]
  },
  {
-  "title": "New paper in *Ecological Informatics*: [“A hybrid robust-weighted AMMI modeling approach with generalized weighting schemes”](https://doi.org/10.1016/j.ecoinf.2025.103110).",
+  "title": "New paper in *Ecological Informatics*: [“A robust-weighted AMMI modeling approach with generalized weighting schemes”](https://doi.org/10.1016/j.ecoinf.2025.103110).",
   "date": "2025-04-11",
   "categories": [
    "Publication"
@@ -1285,7 +1285,7 @@
   ]
  },
  {
-  "title": "New paper in *World Journal of Microbiology and Biotechnology*: [“Bacillus as tools for biocontrol plant diseases: A meta-analysis of twenty years of research, 2000-2021”](https://doi.org/10.1007/s11274-024-03935-x).",
+  "title": "New paper in *World Journal of Microbiology and Biotechnology*: [“Bacillus species as tools for biocontrol of plant diseases: A meta-analysis of twenty-two years of research, 2000-2021”](https://doi.org/10.1007/s11274-024-03935-x).",
   "date": "2024-02-27",
   "categories": [
    "Publication"
@@ -1496,7 +1496,7 @@
   ]
  },
  {
-  "title": "New paper in *PLOS ONE*: [“Networks analysis of climate data in the Brazilian state capitals based on the ρDCCA”](https://doi.org/10.1371/journal.pone.0290838).",
+  "title": "New paper in *PLOS ONE*: [“Networks analysis of Brazilian climate data based on the DCCA cross-correlation coefficient”](https://doi.org/10.1371/journal.pone.0290838).",
   "date": "2023-09-15",
   "categories": [
    "Publication"
@@ -2106,7 +2106,7 @@
   "date": "2021-03-01"
  },
  {
-  "title": "Paper accepted for publication in *Crop Science*: [“An analysis of synthetic yield data for pepper shows how genotype by environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476).",
+  "title": "Paper accepted for publication in *Crop Science*: [“An analysis of simulated yield data for pepper shows how genotype × environment interaction in yield can be understood in terms of yield components and their QTLs”](https://doi.org/10.1002/csc2.20476).",
   "date": "2021-02-08",
   "categories": [
    "Publication"

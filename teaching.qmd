@@ -9,7 +9,7 @@ title: "Teaching & supervision"
   <div><div class="n">27</div><div class="l">MSc students</div></div>
   <div><div class="n">8</div><div class="l">specialization students</div></div>
   <div><div class="n">14</div><div class="l">undergraduate theses (TCC)</div></div>
-  <div><div class="n">23</div><div class="l">undergraduate research students</div></div>
+  <div><div class="n">25</div><div class="l">undergraduate research students</div></div>
 </div>
 ```
 
@@ -123,7 +123,7 @@ I have supervised students at 15 institutions in 8 countries: Brazil, Cameroon, 
 <dl class="timeline">
 <dt>8</dt><dd>**Specialization students**: 6 at [Universidad Peruana Unión](https://www.upeu.edu.pe), Peru, and 2 in [UFBA](https://www.ufba.br)'s [Specialization in Data Science and Big Data](https://ecd.ufba.br).</dd>
 <dt>14</dt><dd>**Final undergraduate theses (TCC)**: 11 at [UFBA](https://www.ufba.br) and 3 co-supervised in Indonesia, at [Universitas Islam Indonesia](https://www.uii.ac.id) and [Universitas Sebelas Maret](https://uns.ac.id). I also supervised several final projects at [ISLA Campus Lisbon](https://www.europeia.pt).</dd>
-<dt>23</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at [UFBA](https://www.ufba.br), who held 36 one-year scholarships between them.</dd>
+<dt>25</dt><dd>**Undergraduate research students** (scientific initiation, PIBIC/PIBITI) at [UFBA](https://www.ufba.br), who held 39 scholarships between them.</dd>
 <dt>4</dt><dd>**Other undergraduate projects** at [UFBA](https://www.ufba.br) (teaching assistantships and PERMANECER scholarships).</dd>
 </dl>
 
