@@ -1,14 +1,14 @@
 [
   {
+    "listing": "/publications/index.html",
+    "items": []
+  },
+  {
     "listing": "/index.html",
     "items": []
   },
   {
     "listing": "/news/index.html",
-    "items": []
-  },
-  {
-    "listing": "/publications/index.html",
     "items": []
   }
 ]
