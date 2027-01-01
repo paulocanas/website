@@ -10,7 +10,7 @@ title: "Service"
 <dt>2023–2025</dt><dd>President, [International Society for Business and Industrial Statistics](https://isbis.org) (ISBIS); now Past-President. Co-founder (2009) and first chair of y-BIS, the ISBIS young statisticians group</dd>
 <dt>2023–2027</dt><dd>Council Member, [International Statistical Institute](https://www.isi-web.org) (ISI); also 2015–2019</dd>
 <dt>2021–2023</dt><dd>Founding Chair, [ISI Special Interest Group on Data Science](https://isi-web.org/committee/special-interest-group-data-science) (2025 ISI Service Award)</dd>
-<dt>2021–2029</dt><dd>Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)</dd>
+<dt>2021–2026</dt><dd>Member of the Representative Council, [International Biometric Society](https://www.biometricsociety.org) (IBS)</dd>
 <dt>2018–2022</dt><dd>President, [Brazilian Region of the International Biometric Society](https://www.rbras.org.br) (RBras)</dd>
 <dt>2020–2024</dt><dd>Council Member, [Brazilian Statistical Association](https://www.redeabe.org.br) (ABE)</dd>
 <dt>2017–2019</dt><dd>Co-founder and Chair, [IASC Latin American Regional Section](https://iasc-isi.org/lars-mission/) (founding chair of its organizing committee, 2015–2016)</dd>
@@ -23,7 +23,7 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 ## Editorial work
 
 <dl class="timeline">
-<dt>2021–</dt><dd>Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180) (Associate Editor 2018–2020)</dd>
+<dt>2021–2026;<br>2027–2031</dt><dd style="min-height:3.1rem">Co-Editor, [*Computational Statistics*](https://link.springer.com/journal/180) (Associate Editor 2018–2020)</dd>
 <dt>2021–</dt><dd>Co-Editor, [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ)</dd>
 <dt>2013–</dt><dd>Co-Editor, [*Biometrical Letters*](https://reference-global.com/journal/BILE), official journal of the Polish Biometric Society</dd>
 <dt>2013–</dt><dd>Managing Editor, [*Statistics, Optimization and Information Computing*](http://www.iapress.org/index.php/soic)</dd>
