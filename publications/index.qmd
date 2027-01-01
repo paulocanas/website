@@ -20,7 +20,7 @@ listing:
 
 ## Where my co-authors are based
 
-240 co-authors from 105 institutions in 82 cities and 31 countries. Hover over or tap the maps for details.
+251 co-authors from 111 institutions in 87 cities and 31 countries. Hover over or tap the maps for details.
 
 ::: {.map-grid}
 
@@ -94,9 +94,9 @@ Number of co-authors by the country of their institution:
 ```{=html}
 <div class="bars">
 <div class="bar-row"><span class="bar-label">Brazil</span><span class="bar"><span style="width:100%"></span></span><span class="bar-n">58</span></div>
-<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:53%"></span></span><span class="bar-n">31</span></div>
-<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:36%"></span></span><span class="bar-n">21</span></div>
-<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:29%"></span></span><span class="bar-n">17</span></div>
+<div class="bar-row"><span class="bar-label">Pakistan</span><span class="bar"><span style="width:57%"></span></span><span class="bar-n">33</span></div>
+<div class="bar-row"><span class="bar-label">Peru</span><span class="bar"><span style="width:38%"></span></span><span class="bar-n">22</span></div>
+<div class="bar-row"><span class="bar-label">Indonesia</span><span class="bar"><span style="width:31%"></span></span><span class="bar-n">18</span></div>
 <div class="bar-row"><span class="bar-label">Iran</span><span class="bar"><span style="width:26%"></span></span><span class="bar-n">15</span></div>
 <div class="bar-row"><span class="bar-label">Saudi Arabia</span><span class="bar"><span style="width:24%"></span></span><span class="bar-n">14</span></div>
 <div class="bar-row"><span class="bar-label">The Netherlands</span><span class="bar"><span style="width:22%"></span></span><span class="bar-n">13</span></div>
@@ -105,13 +105,15 @@ Number of co-authors by the country of their institution:
 <div class="bar-row"><span class="bar-label">United States</span><span class="bar"><span style="width:16%"></span></span><span class="bar-n">9</span></div>
 <div class="bar-row"><span class="bar-label">Chile</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
 <div class="bar-row"><span class="bar-label">Cameroon</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+<div class="bar-row"><span class="bar-label">India</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
+<div class="bar-row"><span class="bar-label">Italy</span><span class="bar"><span style="width:9%"></span></span><span class="bar-n">5</span></div>
 </div>
 ```
 
-Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, India, Italy, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
+Also: Australia, Austria, Belgium, China, Colombia, France, Germany, Greece, Hungary, Kenya, Malaysia, Mauritius, Nigeria, South Africa, Spain, Turkey, United Kingdom.
 
 ::: {.pub-note}
-**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Newsletters, reviews and similar outputs are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (December 2026). Each person is counted once, with their main institution. That gives 240 co-authors from 105 institutions (92 universities and colleges, plus 13 research centres, agencies and companies) in 82 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
+**How the numbers are built.** The list contains every item in the *published and accepted* sections of my CV: journal articles, books, book chapters, refereed proceedings and theses, plus one magazine article. Newsletters, reviews and similar outputs are left out. Topic tags come from words in each title, so they are approximate. Co-author figures come from my own record of co-authors on my journal papers and books (January 2027). Each person is counted once, with their main institution. That gives 251 co-authors from 111 institutions (98 universities and colleges, plus 13 research centres, agencies and companies) in 87 cities and 31 countries. Citation counts are on [Google Scholar](https://scholar.google.com/citations?user=KBtSLIEAAAAJ&hl=en).
 :::
 
 ```{=html}
@@ -173,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
       [n("Proceedings"), "proceedings papers"],
     ];
     if (!filtered) {
-      stats.push([240, "co-authors"], [105, "co-author institutions"], [31, "co-author countries"]);
+      stats.push([251, "co-authors"], [111, "co-author institutions"], [31, "co-author countries"]);
     }
     document.getElementById("pub-stats").innerHTML = stats
       .map(([v, l]) => `<div><div class="n">${v}</div><div class="l">${l}</div></div>`).join("");
