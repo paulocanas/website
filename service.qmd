@@ -36,6 +36,8 @@ I co-founded the **Latin American Conference on Statistical Computing (LACSC)**.
 
 **Guest editor of special issues in** [*Entropy*](https://www.mdpi.com/journal/entropy), [*Stats*](https://www.mdpi.com/journal/stats), [*Frontiers in Artificial Intelligence*](https://www.frontiersin.org/journals/artificial-intelligence), [*Brazilian Journal of Biometrics*](https://biometria.ufla.br/index.php/BBJ), [*Bahia Análise & Dados*](https://www.ba.gov.br/sei), [*Applied Stochastic Models in Business and Industry*](https://onlinelibrary.wiley.com/journal/15264025), [*Chilean Journal of Statistics*](https://soche.cl/chjs), [*Journal of Statistical Computation and Simulation*](https://www.tandfonline.com/journals/gscs20), [*Communications in Statistics – Simulation and Computation*](https://www.tandfonline.com/journals/lssp20) and [*Communications in Statistics – Theory and Methods*](https://www.tandfonline.com/journals/lsta20).
 
+**Open calls for papers:** [Advances in Time Series Analysis and Forecasting](https://www.mdpi.com/journal/stats/special_issues/58CTG29K93) in *Stats* (until 25 May 2027) and [AI and Data Analytics for Renewable Energy Forecasting](https://www.frontiersin.org/research-topics/86574/ai-and-data-analytics-for-renewable-energy-forecasting) in *Frontiers in Artificial Intelligence* (until 31 May 2027).
+
 ## Academic leadership at [UFBA](https://www.ufba.br)
 
 <dl class="timeline">
